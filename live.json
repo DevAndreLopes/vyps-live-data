@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
   "source": "Bling MCP (bling:read, official hosted MCP server)",
-  "fetched_at": "2026-12-11T19:31:07.847950-03:00",
+  "fetched_at": "2026-12-11T19:58:01.494922-03:00",
   "poll_interval_seconds": 900,
   "today": {
     "date": "2026-12-11",
-    "orders": 6,
-    "total": 413.11,
-    "ticket_medio": 68.85,
+    "orders": 7,
+    "total": 424.52,
+    "ticket_medio": 60.65,
     "atendido": {
       "orders": 1,
       "total": 12.0
     },
     "by_situacao": {
       "Em aberto": {
-        "orders": 5,
-        "total": 401.11
+        "orders": 6,
+        "total": 412.52
       },
       "Atendido": {
         "orders": 1,
@@ -23,6 +23,10 @@
       }
     },
     "by_loja": {
+      "Shopee": {
+        "orders": 2,
+        "total": 23.41
+      },
       "Mercado Livre — 2ª conta": {
         "orders": 2,
         "total": 119.43
@@ -30,10 +34,6 @@
       "Mercado Livre — conta VYPS": {
         "orders": 3,
         "total": 281.68
-      },
-      "Shopee": {
-        "orders": 1,
-        "total": 12.0
       }
     }
   },
@@ -73,17 +73,17 @@
   },
   "month_to_date": {
     "period": "2026-12-01..2026-12-11",
-    "orders": 100,
-    "total": 8028.2,
-    "ticket_medio": 80.28,
+    "orders": 101,
+    "total": 8039.61,
+    "ticket_medio": 79.6,
     "atendido": {
       "orders": 85,
       "total": 6294.7
     },
     "by_situacao": {
       "Em aberto": {
-        "orders": 9,
-        "total": 626.54
+        "orders": 10,
+        "total": 637.95
       },
       "Atendido": {
         "orders": 85,
@@ -95,6 +95,10 @@
       }
     },
     "by_loja": {
+      "Shopee": {
+        "orders": 49,
+        "total": 1555.16
+      },
       "Mercado Livre — 2ª conta": {
         "orders": 37,
         "total": 2338.32
@@ -103,10 +107,6 @@
         "orders": 14,
         "total": 4126.11
       },
-      "Shopee": {
-        "orders": 48,
-        "total": 1543.75
-      },
       "Venda direta": {
         "orders": 1,
         "total": 20.02
@@ -114,6 +114,23 @@
     }
   },
   "last_orders": [
+    {
+      "numero": 2635,
+      "numeroLoja": "261212N6SE9JEX",
+      "data": "2026-12-11",
+      "total": 11.41,
+      "situacao": "Em aberto",
+      "loja": "Shopee",
+      "visto_em": "2026-12-11T19:58:01.493335-03:00",
+      "itens": [
+        {
+          "descricao": "Mouse com fio USB Hoopson MS-035P Preto com LED Vermelho",
+          "codigo": "MS-035P",
+          "quantidade": 1,
+          "valor": 14.91
+        }
+      ]
+    },
     {
       "numero": 2634,
       "numeroLoja": "2000016597804961",
@@ -266,15 +283,17 @@
           "valor": 69.91
         }
       ]
-    },
+    }
+  ],
+  "feed": [
     {
-      "numero": 2625,
-      "numeroLoja": "261211JE0K82FV",
-      "data": "2026-12-10",
+      "numero": 2635,
+      "numeroLoja": "261212N6SE9JEX",
+      "data": "2026-12-11",
       "total": 11.41,
-      "situacao": "Atendido",
+      "situacao": "Em aberto",
       "loja": "Shopee",
-      "visto_em": "2026-12-11T18:49:24.833121-03:00",
+      "visto_em": "2026-12-11T19:58:01.493335-03:00",
       "itens": [
         {
           "descricao": "Mouse com fio USB Hoopson MS-035P Preto com LED Vermelho",
@@ -283,9 +302,7 @@
           "valor": 14.91
         }
       ]
-    }
-  ],
-  "feed": [
+    },
     {
       "numero": 2634,
       "numeroLoja": "2000016597804961",
@@ -404,6 +421,12 @@
         "valor": 119.43
       },
       {
+        "descricao": "Mouse com fio USB Hoopson MS-035P Preto com LED Vermelho",
+        "codigo": "MS-035P",
+        "quantidade": 2,
+        "valor": 29.82
+      },
+      {
         "descricao": "Fonte de Alimentação ATX 500W PC Bivolt Fortrek CRUSADER PT",
         "codigo": "76955",
         "quantidade": 1,
@@ -414,12 +437,6 @@
         "codigo": "PST-101",
         "quantidade": 1,
         "valor": 30.56
-      },
-      {
-        "descricao": "Mouse com fio USB Hoopson MS-035P Preto com LED Vermelho",
-        "codigo": "MS-035P",
-        "quantidade": 1,
-        "valor": 14.91
       }
     ],
     "by_value": [
@@ -450,8 +467,8 @@
       {
         "descricao": "Mouse com fio USB Hoopson MS-035P Preto com LED Vermelho",
         "codigo": "MS-035P",
-        "quantidade": 1,
-        "valor": 14.91
+        "quantidade": 2,
+        "valor": 29.82
       }
     ]
   },
@@ -594,10 +611,10 @@
     ],
     "zero_stock_all_products": 85
   },
-  "max_numero": 2634,
+  "max_numero": 2635,
   "last_error": null,
-  "digest": "509d60ebb77b5953",
-  "poll_count": 53,
+  "digest": "b9d54df5d42c8be2",
+  "poll_count": 55,
   "changed": true,
-  "changed_since": "2026-12-11T19:05:09.570121-03:00"
+  "changed_since": "2026-12-11T19:47:10.166643-03:00"
 }
