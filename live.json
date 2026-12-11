@@ -1,24 +1,28 @@
 {
   "schema_version": 1,
   "source": "Bling MCP (bling:read, official hosted MCP server)",
-  "fetched_at": "2026-12-11T12:04:19.467993-03:00",
+  "fetched_at": "2026-12-11T15:01:33.313-03:00",
   "poll_interval_seconds": 900,
   "today": {
     "date": "2026-12-11",
-    "orders": 3,
-    "total": 263.12,
-    "ticket_medio": 87.71,
+    "orders": 4,
+    "total": 342.74,
+    "ticket_medio": 85.69,
     "atendido": {
       "orders": 0,
       "total": 0.0
     },
     "by_situacao": {
       "Em aberto": {
-        "orders": 3,
-        "total": 263.12
+        "orders": 4,
+        "total": 342.74
       }
     },
     "by_loja": {
+      "Mercado Livre — 2ª conta": {
+        "orders": 1,
+        "total": 79.62
+      },
       "Mercado Livre — conta VYPS": {
         "orders": 2,
         "total": 251.12
@@ -65,17 +69,17 @@
   },
   "month_to_date": {
     "period": "2026-12-01..2026-12-11",
-    "orders": 97,
-    "total": 7878.21,
-    "ticket_medio": 81.22,
+    "orders": 98,
+    "total": 7957.83,
+    "ticket_medio": 81.2,
     "atendido": {
       "orders": 80,
       "total": 6145.38
     },
     "by_situacao": {
       "Em aberto": {
-        "orders": 11,
-        "total": 625.87
+        "orders": 12,
+        "total": 705.49
       },
       "Atendido": {
         "orders": 80,
@@ -96,8 +100,8 @@
         "total": 1543.75
       },
       "Mercado Livre — 2ª conta": {
-        "orders": 35,
-        "total": 2218.89
+        "orders": 36,
+        "total": 2298.51
       },
       "Venda direta": {
         "orders": 1,
@@ -106,6 +110,22 @@
     }
   },
   "last_orders": [
+    {
+      "numero": 2632,
+      "numeroLoja": "2000016592989391",
+      "data": "2026-12-11",
+      "total": 79.62,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — 2ª conta",
+      "itens": [
+        {
+          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+          "codigo": "1810",
+          "quantidade": 2,
+          "valor": 39.81
+        }
+      ]
+    },
     {
       "numero": 2631,
       "numeroLoja": "2000016586950571",
@@ -249,22 +269,6 @@
           "valor": 69.91
         }
       ]
-    },
-    {
-      "numero": 2622,
-      "numeroLoja": "261210HVSFW02V",
-      "data": "2026-12-10",
-      "total": 22.85,
-      "situacao": "Atendido",
-      "loja": "Shopee",
-      "itens": [
-        {
-          "descricao": "Mouse com fio USB Hoopson MS-035P Preto com LED Vermelho",
-          "codigo": "MS-035P",
-          "quantidade": 1,
-          "valor": 14.91
-        }
-      ]
     }
   ],
   "top_products_today": {
@@ -274,6 +278,12 @@
         "codigo": "1000330000001",
         "quantidade": 8,
         "valor": 133.6
+      },
+      {
+        "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+        "codigo": "1810",
+        "quantidade": 2,
+        "valor": 79.62
       },
       {
         "descricao": "Fonte de Alimentação ATX 500W PC Bivolt Fortrek CRUSADER PT",
@@ -300,6 +310,12 @@
         "codigo": "76955",
         "quantidade": 1,
         "valor": 117.52
+      },
+      {
+        "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+        "codigo": "1810",
+        "quantidade": 2,
+        "valor": 79.62
       },
       {
         "descricao": "Mouse com fio USB Hoopson MS-035P Preto com LED Vermelho",
@@ -448,10 +464,10 @@
     ],
     "zero_stock_all_products": 85
   },
-  "max_numero": 2631,
+  "max_numero": 2632,
   "last_error": null,
-  "digest": "b83e1b59c65b1db9",
-  "poll_count": 48,
-  "changed": false,
-  "changed_since": null
+  "digest": "ea9d47feec5e64d1",
+  "poll_count": 49,
+  "changed": true,
+  "changed_since": "2026-12-11T15:01:33.313-03:00"
 }
