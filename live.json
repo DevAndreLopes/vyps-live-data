@@ -1,0 +1,405 @@
+{
+  "schema_version": 1,
+  "source": "Bling MCP (bling:read, official hosted MCP server)",
+  "fetched_at": "2026-12-11T00:01:31.790330-03:00",
+  "poll_interval_seconds": 900,
+  "today": {
+    "date": "2026-12-11",
+    "orders": 0,
+    "total": 0.0,
+    "ticket_medio": null,
+    "atendido": {
+      "orders": 0,
+      "total": 0.0
+    },
+    "by_situacao": {},
+    "by_loja": {}
+  },
+  "yesterday": {
+    "date": "2026-12-10",
+    "orders": 11,
+    "total": 437.35,
+    "ticket_medio": 39.76,
+    "atendido": {
+      "orders": 6,
+      "total": 224.13
+    },
+    "by_situacao": {
+      "Em aberto": {
+        "orders": 5,
+        "total": 213.22
+      },
+      "Atendido": {
+        "orders": 6,
+        "total": 224.13
+      }
+    },
+    "by_loja": {
+      "Shopee": {
+        "orders": 5,
+        "total": 69.43
+      },
+      "Mercado Livre — conta VYPS": {
+        "orders": 1,
+        "total": 44.59
+      },
+      "Mercado Livre — 2ª conta": {
+        "orders": 5,
+        "total": 323.33
+      }
+    }
+  },
+  "month_to_date": {
+    "period": "2026-12-01..2026-12-11",
+    "orders": 94,
+    "total": 7615.09,
+    "ticket_medio": 81.01,
+    "atendido": {
+      "orders": 80,
+      "total": 6145.38
+    },
+    "by_situacao": {
+      "Em aberto": {
+        "orders": 8,
+        "total": 362.75
+      },
+      "Atendido": {
+        "orders": 80,
+        "total": 6145.38
+      },
+      "Cancelado": {
+        "orders": 6,
+        "total": 1106.96
+      }
+    },
+    "by_loja": {
+      "Shopee": {
+        "orders": 47,
+        "total": 1531.75
+      },
+      "Mercado Livre — conta VYPS": {
+        "orders": 11,
+        "total": 3844.43
+      },
+      "Mercado Livre — 2ª conta": {
+        "orders": 35,
+        "total": 2218.89
+      },
+      "Venda direta": {
+        "orders": 1,
+        "total": 20.02
+      }
+    }
+  },
+  "last_orders": [
+    {
+      "numero": 2628,
+      "numeroLoja": "261211JRBY59XU",
+      "data": "2026-12-10",
+      "total": 11.41,
+      "situacao": "Em aberto",
+      "loja": "Shopee",
+      "itens": [
+        {
+          "descricao": "Mouse com fio USB Hoopson MS-035P Preto com LED Vermelho",
+          "codigo": "MS-035P",
+          "quantidade": 1,
+          "valor": 14.91
+        }
+      ]
+    },
+    {
+      "numero": 2627,
+      "numeroLoja": "2000016578193827",
+      "data": "2026-12-10",
+      "total": 44.59,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — conta VYPS",
+      "itens": [
+        {
+          "descricao": "Mini Fonte De Alimentacao 12V 2A Cftv e Fita Led cabo 30cm",
+          "codigo": "1000330000002",
+          "quantidade": 2,
+          "valor": 19.3
+        }
+      ]
+    },
+    {
+      "numero": 2626,
+      "numeroLoja": "2000016578192535",
+      "data": "2026-12-10",
+      "total": 75.9,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — 2ª conta",
+      "itens": [
+        {
+          "descricao": "Kit Teclado e Mouse com fio Gamer Branco Hoopson TPC-096KB",
+          "codigo": "TPC-096KB",
+          "quantidade": 1,
+          "valor": 69.91
+        }
+      ]
+    },
+    {
+      "numero": 2625,
+      "numeroLoja": "261211JE0K82FV",
+      "data": "2026-12-10",
+      "total": 11.41,
+      "situacao": "Em aberto",
+      "loja": "Shopee",
+      "itens": [
+        {
+          "descricao": "Mouse com fio USB Hoopson MS-035P Preto com LED Vermelho",
+          "codigo": "MS-035P",
+          "quantidade": 1,
+          "valor": 14.91
+        }
+      ]
+    },
+    {
+      "numero": 2624,
+      "numeroLoja": "2000016569936791",
+      "data": "2026-12-10",
+      "total": 69.91,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — 2ª conta",
+      "itens": [
+        {
+          "descricao": "Fonte de Alimentação ATX 200W PC Bivolt Fortrek PWS-2003",
+          "codigo": "62849",
+          "quantidade": 1,
+          "valor": 69.91
+        }
+      ]
+    },
+    {
+      "numero": 2623,
+      "numeroLoja": "2000016569088063",
+      "data": "2026-12-10",
+      "total": 69.91,
+      "situacao": "Atendido",
+      "loja": "Mercado Livre — 2ª conta",
+      "itens": [
+        {
+          "descricao": "Kit Teclado e Mouse com fio Gamer Branco Hoopson TPC-096KB",
+          "codigo": "TPC-096KB",
+          "quantidade": 1,
+          "valor": 69.91
+        }
+      ]
+    },
+    {
+      "numero": 2622,
+      "numeroLoja": "261210HVSFW02V",
+      "data": "2026-12-10",
+      "total": 22.85,
+      "situacao": "Atendido",
+      "loja": "Shopee",
+      "itens": [
+        {
+          "descricao": "Mouse com fio USB Hoopson MS-035P Preto com LED Vermelho",
+          "codigo": "MS-035P",
+          "quantidade": 1,
+          "valor": 14.91
+        }
+      ]
+    },
+    {
+      "numero": 2621,
+      "numeroLoja": "2000020120459440",
+      "data": "2026-12-10",
+      "total": 67.8,
+      "situacao": "Atendido",
+      "loja": "Mercado Livre — 2ª conta",
+      "itens": [
+        {
+          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+          "codigo": "1810",
+          "quantidade": 1,
+          "valor": 39.81
+        }
+      ]
+    },
+    {
+      "numero": 2620,
+      "numeroLoja": "261210HP5GCD1B",
+      "data": "2026-12-10",
+      "total": 12.0,
+      "situacao": "Atendido",
+      "loja": "Shopee",
+      "itens": [
+        {
+          "descricao": "Mouse com fio USB Hoopson MS-035P Preto com LED Vermelho",
+          "codigo": "MS-035P",
+          "quantidade": 1,
+          "valor": 14.91
+        }
+      ]
+    },
+    {
+      "numero": 2619,
+      "numeroLoja": "2000020116723478",
+      "data": "2026-12-10",
+      "total": 39.81,
+      "situacao": "Atendido",
+      "loja": "Mercado Livre — 2ª conta",
+      "itens": [
+        {
+          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+          "codigo": "1810",
+          "quantidade": 1,
+          "valor": 39.81
+        }
+      ]
+    }
+  ],
+  "top_products_today": {
+    "by_quantity": [],
+    "by_value": []
+  },
+  "stock": {
+    "category": "Câmeras (CFTV)",
+    "category_id": 6051314,
+    "total": 29,
+    "zero_stock": 14,
+    "low_stock_1_5": 7,
+    "in_stock": 8,
+    "zero_stock_items": [
+      {
+        "nome": "Câmera de Segurança CFTV Bullet Hikvision 1MP 2CE16C0T 2.8mm",
+        "codigo": "DS-2CE16C0T-IR2.8mm",
+        "preco": 169.91,
+        "saldo": 0
+      },
+      {
+        "nome": "Câmera de Segurança CFTV Bullet Hikvision 1MP 2CE16C0T 3.6mm",
+        "codigo": "DS-2CE16C0T-IR3.6mm",
+        "preco": 169.91,
+        "saldo": 0
+      },
+      {
+        "nome": "Camera de Segurança CFTV Bullet Intelbras HDCVI 1120b",
+        "codigo": "1120b",
+        "preco": 169.91,
+        "saldo": 0
+      },
+      {
+        "nome": "Câmera de Segurança CFTV Dome Hikvision THC-T110C-P(2.8mm)",
+        "codigo": "THC-T110C-P",
+        "preco": 169.91,
+        "saldo": 0
+      },
+      {
+        "nome": "Câmera de Segurança CFTV Dome Hilook THC-T120-PIC(2.8mm)",
+        "codigo": "THC-T120-PIC(2.8mm)",
+        "preco": 169.91,
+        "saldo": 0
+      },
+      {
+        "nome": "Câmera de Segurança IP Speed Dome Wifi Full HD Ípega CA193",
+        "codigo": "KP-CA193",
+        "preco": 239.91,
+        "saldo": 0
+      },
+      {
+        "nome": "Câmera de Segurança IP Wifi Full HD 3MP Ípega KP-CA200",
+        "codigo": "KP-CA200",
+        "preco": 139.91,
+        "saldo": 0
+      },
+      {
+        "nome": "Camera de Segurança IP Wifi Full HD 3MP Ipega KP-CA211",
+        "codigo": "KP-CA211",
+        "preco": 159.91,
+        "saldo": 0
+      },
+      {
+        "nome": "Camera IP Bullet  Hikvision 2MP DS-2CD1023G2-LIUF/SL",
+        "codigo": "DS-2CD1023G2-LIUF-SL",
+        "preco": 599.91,
+        "saldo": 0
+      },
+      {
+        "nome": "Câmera IP Bullet Hikvision 4M iDS-2CD7A46G0-IZHS Varifocal",
+        "codigo": "iDS-2CD7A46G0-IZHS",
+        "preco": 4999.91,
+        "saldo": 0
+      },
+      {
+        "nome": "Camera IP Bullet Hikvision 4MP Poe H.265 Exir DS-2CD1043G2-I",
+        "codigo": "DS-2CD1043G2-I",
+        "preco": 699.91,
+        "saldo": 0
+      },
+      {
+        "nome": "Camera IP Dome Hikvision 2MP DS-2CD2121G0-I",
+        "codigo": "DS-2CD2121G0-I",
+        "preco": 849.91,
+        "saldo": 0
+      },
+      {
+        "nome": "Camera IP Dome Hikvision 2MP DS-2CD2121G0-IS 2.8mm",
+        "codigo": "DS-2CD2121G0-IS",
+        "preco": 849.91,
+        "saldo": 0
+      },
+      {
+        "nome": "Câmera IP Dome Hikvision 2MP DS-2CD2721G0-IZS  Varifocal",
+        "codigo": "DS-2CD2721G0-IZS",
+        "preco": 1499.91,
+        "saldo": 0
+      }
+    ],
+    "low_stock_items": [
+      {
+        "nome": "Camera IP Bullet Dahua 4M DH-IPC-PFW5849P-A180-E2-ASTE-0360B",
+        "codigo": "DH-IPC-PFW5849P-A180-E2-ASTE-0360B",
+        "preco": 7999.91,
+        "saldo": 4
+      },
+      {
+        "nome": "Camera IP Bullet Dahua 8+4MP Dual DH-IPC-MFW7849Y-Z4-T44",
+        "codigo": "DH-IPC-MFW7849Y-Z4-T44",
+        "preco": 24999.91,
+        "saldo": 5
+      },
+      {
+        "nome": "Camera IP Bullet Hikvision Termica Hibrida  DS-2TD2617-6/QA",
+        "codigo": "DS-2TD2617-6QA",
+        "preco": 3799.91,
+        "saldo": 1
+      },
+      {
+        "nome": "Camera IP Dome Hikvision 4MP Acusense 2.8 DS-2CD2143G2-LIS2U",
+        "codigo": "DS-2CD2143G2-LIS2U",
+        "preco": 1499.91,
+        "saldo": 2
+      },
+      {
+        "nome": "Camera IP PTZ Dahua 2MP zoom de 16x DH-SD49216DB-HNY",
+        "codigo": "DH-SD49216DB-HNY",
+        "preco": 4299.91,
+        "saldo": 4
+      },
+      {
+        "nome": "NVR Gravador de Video 8 canais Hikvision DS-7108NI-Q1/M",
+        "codigo": "DS-7108NI-Q1",
+        "preco": 799.91,
+        "saldo": 3
+      },
+      {
+        "nome": "NVR Gravador de Vídeo em Rede com IA Avigilon AINVR-VAL-12TB",
+        "codigo": "AINVR-VAL-12TB",
+        "preco": 99999.91,
+        "saldo": 1
+      }
+    ],
+    "zero_stock_all_products": 85
+  },
+  "max_numero": 2628,
+  "last_error": null,
+  "digest": "95f6a39aa0b231e7",
+  "poll_count": 39,
+  "changed": true,
+  "changed_since": "2026-12-10T23:47:11.859071-03:00"
+}
