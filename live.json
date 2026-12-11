@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "Bling MCP (bling:read, official hosted MCP server)",
-  "fetched_at": "2026-12-11T15:01:33.313-03:00",
+  "fetched_at": "2026-12-11T16:31:47.186533-03:00",
   "poll_interval_seconds": 900,
   "today": {
     "date": "2026-12-11",
@@ -9,13 +9,17 @@
     "total": 342.74,
     "ticket_medio": 85.69,
     "atendido": {
-      "orders": 0,
-      "total": 0.0
+      "orders": 1,
+      "total": 12.0
     },
     "by_situacao": {
       "Em aberto": {
-        "orders": 4,
-        "total": 342.74
+        "orders": 3,
+        "total": 330.74
+      },
+      "Atendido": {
+        "orders": 1,
+        "total": 12.0
       }
     },
     "by_loja": {
@@ -39,17 +43,17 @@
     "total": 437.35,
     "ticket_medio": 39.76,
     "atendido": {
-      "orders": 6,
-      "total": 224.13
+      "orders": 9,
+      "total": 291.54
     },
     "by_situacao": {
-      "Em aberto": {
-        "orders": 5,
-        "total": 213.22
-      },
       "Atendido": {
-        "orders": 6,
-        "total": 224.13
+        "orders": 9,
+        "total": 291.54
+      },
+      "Em aberto": {
+        "orders": 2,
+        "total": 145.81
       }
     },
     "by_loja": {
@@ -73,17 +77,17 @@
     "total": 7957.83,
     "ticket_medio": 81.2,
     "atendido": {
-      "orders": 80,
-      "total": 6145.38
+      "orders": 85,
+      "total": 6294.7
     },
     "by_situacao": {
       "Em aberto": {
-        "orders": 12,
-        "total": 705.49
+        "orders": 7,
+        "total": 556.17
       },
       "Atendido": {
-        "orders": 80,
-        "total": 6145.38
+        "orders": 85,
+        "total": 6294.7
       },
       "Cancelado": {
         "orders": 6,
@@ -91,6 +95,10 @@
       }
     },
     "by_loja": {
+      "Mercado Livre — 2ª conta": {
+        "orders": 36,
+        "total": 2298.51
+      },
       "Mercado Livre — conta VYPS": {
         "orders": 13,
         "total": 4095.55
@@ -98,10 +106,6 @@
       "Shopee": {
         "orders": 48,
         "total": 1543.75
-      },
-      "Mercado Livre — 2ª conta": {
-        "orders": 36,
-        "total": 2298.51
       },
       "Venda direta": {
         "orders": 1,
@@ -163,7 +167,7 @@
       "numeroLoja": "261211JVMX6YQ1",
       "data": "2026-12-11",
       "total": 12.0,
-      "situacao": "Em aberto",
+      "situacao": "Atendido",
       "loja": "Shopee",
       "itens": [
         {
@@ -179,7 +183,7 @@
       "numeroLoja": "261211JRBY59XU",
       "data": "2026-12-10",
       "total": 11.41,
-      "situacao": "Em aberto",
+      "situacao": "Atendido",
       "loja": "Shopee",
       "itens": [
         {
@@ -195,7 +199,7 @@
       "numeroLoja": "2000016578193827",
       "data": "2026-12-10",
       "total": 44.59,
-      "situacao": "Em aberto",
+      "situacao": "Atendido",
       "loja": "Mercado Livre — conta VYPS",
       "itens": [
         {
@@ -227,7 +231,7 @@
       "numeroLoja": "261211JE0K82FV",
       "data": "2026-12-10",
       "total": 11.41,
-      "situacao": "Em aberto",
+      "situacao": "Atendido",
       "loja": "Shopee",
       "itens": [
         {
@@ -466,8 +470,8 @@
   },
   "max_numero": 2632,
   "last_error": null,
-  "digest": "ea9d47feec5e64d1",
-  "poll_count": 49,
+  "digest": "1925dd6a74c9549e",
+  "poll_count": 50,
   "changed": true,
   "changed_since": "2026-12-11T15:01:33.313-03:00"
 }
