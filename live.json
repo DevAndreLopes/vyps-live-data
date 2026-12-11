@@ -1,24 +1,28 @@
 {
   "schema_version": 1,
   "source": "Bling MCP (bling:read, official hosted MCP server)",
-  "fetched_at": "2026-12-11T07:32:05.988280-03:00",
+  "fetched_at": "2026-12-11T12:04:19.467993-03:00",
   "poll_interval_seconds": 900,
   "today": {
     "date": "2026-12-11",
-    "orders": 1,
-    "total": 12.0,
-    "ticket_medio": 12.0,
+    "orders": 3,
+    "total": 263.12,
+    "ticket_medio": 87.71,
     "atendido": {
       "orders": 0,
       "total": 0.0
     },
     "by_situacao": {
       "Em aberto": {
-        "orders": 1,
-        "total": 12.0
+        "orders": 3,
+        "total": 263.12
       }
     },
     "by_loja": {
+      "Mercado Livre — conta VYPS": {
+        "orders": 2,
+        "total": 251.12
+      },
       "Shopee": {
         "orders": 1,
         "total": 12.0
@@ -61,17 +65,17 @@
   },
   "month_to_date": {
     "period": "2026-12-01..2026-12-11",
-    "orders": 95,
-    "total": 7627.09,
-    "ticket_medio": 80.29,
+    "orders": 97,
+    "total": 7878.21,
+    "ticket_medio": 81.22,
     "atendido": {
       "orders": 80,
       "total": 6145.38
     },
     "by_situacao": {
       "Em aberto": {
-        "orders": 9,
-        "total": 374.75
+        "orders": 11,
+        "total": 625.87
       },
       "Atendido": {
         "orders": 80,
@@ -83,13 +87,13 @@
       }
     },
     "by_loja": {
+      "Mercado Livre — conta VYPS": {
+        "orders": 13,
+        "total": 4095.55
+      },
       "Shopee": {
         "orders": 48,
         "total": 1543.75
-      },
-      "Mercado Livre — conta VYPS": {
-        "orders": 11,
-        "total": 3844.43
       },
       "Mercado Livre — 2ª conta": {
         "orders": 35,
@@ -102,6 +106,38 @@
     }
   },
   "last_orders": [
+    {
+      "numero": 2631,
+      "numeroLoja": "2000016586950571",
+      "data": "2026-12-11",
+      "total": 133.6,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — conta VYPS",
+      "itens": [
+        {
+          "descricao": "Fonte de Alimentação 12V 2A Bivolt Para Fitas Led Cameras",
+          "codigo": "1000330000001",
+          "quantidade": 8,
+          "valor": 16.7
+        }
+      ]
+    },
+    {
+      "numero": 2630,
+      "numeroLoja": "2000016585920517",
+      "data": "2026-12-11",
+      "total": 117.52,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — conta VYPS",
+      "itens": [
+        {
+          "descricao": "Fonte de Alimentação ATX 500W PC Bivolt Fortrek CRUSADER PT",
+          "codigo": "76955",
+          "quantidade": 1,
+          "valor": 117.52
+        }
+      ]
+    },
     {
       "numero": 2629,
       "numeroLoja": "261211JVMX6YQ1",
@@ -229,42 +265,22 @@
           "valor": 14.91
         }
       ]
-    },
-    {
-      "numero": 2621,
-      "numeroLoja": "2000020120459440",
-      "data": "2026-12-10",
-      "total": 67.8,
-      "situacao": "Atendido",
-      "loja": "Mercado Livre — 2ª conta",
-      "itens": [
-        {
-          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
-          "codigo": "1810",
-          "quantidade": 1,
-          "valor": 39.81
-        }
-      ]
-    },
-    {
-      "numero": 2620,
-      "numeroLoja": "261210HP5GCD1B",
-      "data": "2026-12-10",
-      "total": 12.0,
-      "situacao": "Atendido",
-      "loja": "Shopee",
-      "itens": [
-        {
-          "descricao": "Mouse com fio USB Hoopson MS-035P Preto com LED Vermelho",
-          "codigo": "MS-035P",
-          "quantidade": 1,
-          "valor": 14.91
-        }
-      ]
     }
   ],
   "top_products_today": {
     "by_quantity": [
+      {
+        "descricao": "Fonte de Alimentação 12V 2A Bivolt Para Fitas Led Cameras",
+        "codigo": "1000330000001",
+        "quantidade": 8,
+        "valor": 133.6
+      },
+      {
+        "descricao": "Fonte de Alimentação ATX 500W PC Bivolt Fortrek CRUSADER PT",
+        "codigo": "76955",
+        "quantidade": 1,
+        "valor": 117.52
+      },
       {
         "descricao": "Mouse com fio USB Hoopson MS-035P Preto com LED Vermelho",
         "codigo": "MS-035P",
@@ -273,6 +289,18 @@
       }
     ],
     "by_value": [
+      {
+        "descricao": "Fonte de Alimentação 12V 2A Bivolt Para Fitas Led Cameras",
+        "codigo": "1000330000001",
+        "quantidade": 8,
+        "valor": 133.6
+      },
+      {
+        "descricao": "Fonte de Alimentação ATX 500W PC Bivolt Fortrek CRUSADER PT",
+        "codigo": "76955",
+        "quantidade": 1,
+        "valor": 117.52
+      },
       {
         "descricao": "Mouse com fio USB Hoopson MS-035P Preto com LED Vermelho",
         "codigo": "MS-035P",
@@ -420,10 +448,10 @@
     ],
     "zero_stock_all_products": 85
   },
-  "max_numero": 2629,
+  "max_numero": 2631,
   "last_error": null,
-  "digest": "b1da05d73ac27986",
-  "poll_count": 41,
+  "digest": "b83e1b59c65b1db9",
+  "poll_count": 48,
   "changed": false,
   "changed_since": null
 }
