@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
   "source": "Bling MCP (bling:read, official hosted MCP server)",
-  "fetched_at": "2026-12-11T18:49:14.688973-03:00",
+  "fetched_at": "2026-12-11T19:31:07.847950-03:00",
   "poll_interval_seconds": 900,
   "today": {
     "date": "2026-12-11",
-    "orders": 5,
-    "total": 373.3,
-    "ticket_medio": 74.66,
+    "orders": 6,
+    "total": 413.11,
+    "ticket_medio": 68.85,
     "atendido": {
       "orders": 1,
       "total": 12.0
     },
     "by_situacao": {
       "Em aberto": {
-        "orders": 4,
-        "total": 361.3
+        "orders": 5,
+        "total": 401.11
       },
       "Atendido": {
         "orders": 1,
@@ -23,13 +23,13 @@
       }
     },
     "by_loja": {
+      "Mercado Livre — 2ª conta": {
+        "orders": 2,
+        "total": 119.43
+      },
       "Mercado Livre — conta VYPS": {
         "orders": 3,
         "total": 281.68
-      },
-      "Mercado Livre — 2ª conta": {
-        "orders": 1,
-        "total": 79.62
       },
       "Shopee": {
         "orders": 1,
@@ -73,17 +73,17 @@
   },
   "month_to_date": {
     "period": "2026-12-01..2026-12-11",
-    "orders": 99,
-    "total": 7988.39,
-    "ticket_medio": 80.69,
+    "orders": 100,
+    "total": 8028.2,
+    "ticket_medio": 80.28,
     "atendido": {
       "orders": 85,
       "total": 6294.7
     },
     "by_situacao": {
       "Em aberto": {
-        "orders": 8,
-        "total": 586.73
+        "orders": 9,
+        "total": 626.54
       },
       "Atendido": {
         "orders": 85,
@@ -95,13 +95,13 @@
       }
     },
     "by_loja": {
+      "Mercado Livre — 2ª conta": {
+        "orders": 37,
+        "total": 2338.32
+      },
       "Mercado Livre — conta VYPS": {
         "orders": 14,
         "total": 4126.11
-      },
-      "Mercado Livre — 2ª conta": {
-        "orders": 36,
-        "total": 2298.51
       },
       "Shopee": {
         "orders": 48,
@@ -114,6 +114,23 @@
     }
   },
   "last_orders": [
+    {
+      "numero": 2634,
+      "numeroLoja": "2000016597804961",
+      "data": "2026-12-11",
+      "total": 39.81,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — 2ª conta",
+      "visto_em": "2026-12-11T19:31:19.245666-03:00",
+      "itens": [
+        {
+          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+          "codigo": "1810",
+          "quantidade": 1,
+          "valor": 39.81
+        }
+      ]
+    },
     {
       "numero": 2633,
       "numeroLoja": "2000016595858409",
@@ -266,26 +283,26 @@
           "valor": 14.91
         }
       ]
-    },
-    {
-      "numero": 2624,
-      "numeroLoja": "2000016569936791",
-      "data": "2026-12-10",
-      "total": 69.91,
-      "situacao": "Em aberto",
-      "loja": "Mercado Livre — 2ª conta",
-      "visto_em": "2026-12-11T18:49:24.833121-03:00",
-      "itens": [
-        {
-          "descricao": "Fonte de Alimentação ATX 200W PC Bivolt Fortrek PWS-2003",
-          "codigo": "62849",
-          "quantidade": 1,
-          "valor": 69.91
-        }
-      ]
     }
   ],
   "feed": [
+    {
+      "numero": 2634,
+      "numeroLoja": "2000016597804961",
+      "data": "2026-12-11",
+      "total": 39.81,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — 2ª conta",
+      "visto_em": "2026-12-11T19:31:19.245666-03:00",
+      "itens": [
+        {
+          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+          "codigo": "1810",
+          "quantidade": 1,
+          "valor": 39.81
+        }
+      ]
+    },
     {
       "numero": 2633,
       "numeroLoja": "2000016595858409",
@@ -383,8 +400,8 @@
       {
         "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
         "codigo": "1810",
-        "quantidade": 2,
-        "valor": 79.62
+        "quantidade": 3,
+        "valor": 119.43
       },
       {
         "descricao": "Fonte de Alimentação ATX 500W PC Bivolt Fortrek CRUSADER PT",
@@ -413,16 +430,16 @@
         "valor": 133.6
       },
       {
+        "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+        "codigo": "1810",
+        "quantidade": 3,
+        "valor": 119.43
+      },
+      {
         "descricao": "Fonte de Alimentação ATX 500W PC Bivolt Fortrek CRUSADER PT",
         "codigo": "76955",
         "quantidade": 1,
         "valor": 117.52
-      },
-      {
-        "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
-        "codigo": "1810",
-        "quantidade": 2,
-        "valor": 79.62
       },
       {
         "descricao": "Filtro de Linha com 6 Tomadas Fortrek PST101 cabo de 1 Metro",
@@ -577,10 +594,10 @@
     ],
     "zero_stock_all_products": 85
   },
-  "max_numero": 2633,
+  "max_numero": 2634,
   "last_error": null,
-  "digest": "d095c016ac779f3f",
-  "poll_count": 51,
+  "digest": "509d60ebb77b5953",
+  "poll_count": 53,
   "changed": true,
-  "changed_since": "2026-12-11T16:31:47.186533-03:00"
+  "changed_since": "2026-12-11T19:05:09.570121-03:00"
 }
