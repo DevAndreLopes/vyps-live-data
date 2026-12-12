@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "Bling MCP (bling:read, official hosted MCP server)",
-  "fetched_at": "2026-12-12T00:31:52.670043-03:00",
+  "fetched_at": "2026-12-12T10:45:59.844279-03:00",
   "poll_interval_seconds": 900,
   "today": {
     "date": "2026-12-12",
@@ -21,17 +21,17 @@
     "total": 435.93,
     "ticket_medio": 54.49,
     "atendido": {
-      "orders": 1,
-      "total": 12.0
+      "orders": 3,
+      "total": 34.82
     },
     "by_situacao": {
-      "Em aberto": {
-        "orders": 7,
-        "total": 423.93
-      },
       "Atendido": {
-        "orders": 1,
-        "total": 12.0
+        "orders": 3,
+        "total": 34.82
+      },
+      "Em aberto": {
+        "orders": 5,
+        "total": 401.11
       }
     },
     "by_loja": {
@@ -55,17 +55,17 @@
     "total": 8051.02,
     "ticket_medio": 78.93,
     "atendido": {
-      "orders": 85,
-      "total": 6294.7
+      "orders": 87,
+      "total": 6317.52
     },
     "by_situacao": {
-      "Em aberto": {
-        "orders": 11,
-        "total": 649.36
-      },
       "Atendido": {
-        "orders": 85,
-        "total": 6294.7
+        "orders": 87,
+        "total": 6317.52
+      },
+      "Em aberto": {
+        "orders": 9,
+        "total": 626.54
       },
       "Cancelado": {
         "orders": 6,
@@ -97,7 +97,7 @@
       "numeroLoja": "261212N8W27S2K",
       "data": "2026-12-11",
       "total": 11.41,
-      "situacao": "Em aberto",
+      "situacao": "Atendido",
       "loja": "Shopee",
       "visto_em": "2026-12-11T20:32:37.761757-03:00",
       "itens": [
@@ -114,7 +114,7 @@
       "numeroLoja": "261212N6SE9JEX",
       "data": "2026-12-11",
       "total": 11.41,
-      "situacao": "Em aberto",
+      "situacao": "Atendido",
       "loja": "Shopee",
       "visto_em": "2026-12-11T19:58:01.493335-03:00",
       "itens": [
@@ -409,8 +409,8 @@
   },
   "max_numero": 2636,
   "last_error": null,
-  "digest": "ec8645d96e395a77",
-  "poll_count": 71,
-  "changed": false,
-  "changed_since": null
+  "digest": "885ccdc3878de0b9",
+  "poll_count": 94,
+  "changed": true,
+  "changed_since": "2026-12-12T10:21:23.062709-03:00"
 }
