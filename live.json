@@ -1,24 +1,28 @@
 {
   "schema_version": 1,
   "source": "Bling MCP (bling:read, official hosted MCP server)",
-  "fetched_at": "2026-12-12T15:32:12.656312-03:00",
+  "fetched_at": "2026-12-12T17:36:09.635904-03:00",
   "poll_interval_seconds": 900,
   "today": {
     "date": "2026-12-12",
-    "orders": 2,
-    "total": 156.3,
-    "ticket_medio": 78.15,
+    "orders": 3,
+    "total": 168.3,
+    "ticket_medio": 56.1,
     "atendido": {
       "orders": 0,
       "total": 0.0
     },
     "by_situacao": {
       "Em aberto": {
-        "orders": 2,
-        "total": 156.3
+        "orders": 3,
+        "total": 168.3
       }
     },
     "by_loja": {
+      "Shopee": {
+        "orders": 1,
+        "total": 12.0
+      },
       "Mercado Livre — conta VYPS": {
         "orders": 1,
         "total": 56.39
@@ -65,17 +69,17 @@
   },
   "month_to_date": {
     "period": "2026-12-01..2026-12-12",
-    "orders": 105,
-    "total": 8387.32,
-    "ticket_medio": 79.88,
+    "orders": 106,
+    "total": 8399.32,
+    "ticket_medio": 79.24,
     "atendido": {
       "orders": 88,
       "total": 6497.52
     },
     "by_situacao": {
       "Em aberto": {
-        "orders": 11,
-        "total": 782.84
+        "orders": 12,
+        "total": 794.84
       },
       "Atendido": {
         "orders": 88,
@@ -87,6 +91,10 @@
       }
     },
     "by_loja": {
+      "Shopee": {
+        "orders": 51,
+        "total": 1578.57
+      },
       "Mercado Livre — conta VYPS": {
         "orders": 15,
         "total": 4182.5
@@ -95,10 +103,6 @@
         "orders": 38,
         "total": 2438.23
       },
-      "Shopee": {
-        "orders": 50,
-        "total": 1566.57
-      },
       "Venda direta": {
         "orders": 2,
         "total": 200.02
@@ -106,6 +110,23 @@
     }
   },
   "last_orders": [
+    {
+      "numero": 2640,
+      "numeroLoja": "261213QF9VANPN",
+      "data": "2026-12-12",
+      "total": 12.0,
+      "situacao": "Em aberto",
+      "loja": "Shopee",
+      "visto_em": "2026-12-12T17:36:09.626929-03:00",
+      "itens": [
+        {
+          "descricao": "Mouse com fio USB Hoopson MS-035P Preto com LED Vermelho",
+          "codigo": "MS-035P",
+          "quantidade": 1,
+          "valor": 14.91
+        }
+      ]
+    },
     {
       "numero": 2639,
       "numeroLoja": "2000016612537641",
@@ -258,26 +279,26 @@
           "valor": 16.7
         }
       ]
-    },
-    {
-      "numero": 2630,
-      "numeroLoja": "2000016585920517",
-      "data": "2026-12-11",
-      "total": 117.52,
-      "situacao": "Em aberto",
-      "loja": "Mercado Livre — conta VYPS",
-      "visto_em": "2026-12-11T18:49:24.833121-03:00",
-      "itens": [
-        {
-          "descricao": "Fonte de Alimentação ATX 500W PC Bivolt Fortrek CRUSADER PT",
-          "codigo": "76955",
-          "quantidade": 1,
-          "valor": 117.52
-        }
-      ]
     }
   ],
   "feed": [
+    {
+      "numero": 2640,
+      "numeroLoja": "261213QF9VANPN",
+      "data": "2026-12-12",
+      "total": 12.0,
+      "situacao": "Em aberto",
+      "loja": "Shopee",
+      "visto_em": "2026-12-12T17:36:09.626929-03:00",
+      "itens": [
+        {
+          "descricao": "Mouse com fio USB Hoopson MS-035P Preto com LED Vermelho",
+          "codigo": "MS-035P",
+          "quantidade": 1,
+          "valor": 14.91
+        }
+      ]
+    },
     {
       "numero": 2639,
       "numeroLoja": "2000016612537641",
@@ -326,6 +347,12 @@
         "codigo": "TVS-1000H",
         "quantidade": 1,
         "valor": 56.39
+      },
+      {
+        "descricao": "Mouse com fio USB Hoopson MS-035P Preto com LED Vermelho",
+        "codigo": "MS-035P",
+        "quantidade": 1,
+        "valor": 14.91
       }
     ],
     "by_value": [
@@ -340,6 +367,12 @@
         "codigo": "TVS-1000H",
         "quantidade": 1,
         "valor": 56.39
+      },
+      {
+        "descricao": "Mouse com fio USB Hoopson MS-035P Preto com LED Vermelho",
+        "codigo": "MS-035P",
+        "quantidade": 1,
+        "valor": 14.91
       }
     ]
   },
@@ -482,10 +515,10 @@
     ],
     "zero_stock_all_products": 85
   },
-  "max_numero": 2639,
+  "max_numero": 2640,
   "last_error": null,
-  "digest": "c0bc2d8d54b3d262",
-  "poll_count": 108,
-  "changed": false,
-  "changed_since": null
+  "digest": "79f245817ede23fb",
+  "poll_count": 116,
+  "changed": true,
+  "changed_since": "2026-12-12T17:28:29.851752-03:00"
 }
