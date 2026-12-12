@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "Bling MCP (bling:read, official hosted MCP server)",
-  "fetched_at": "2026-12-12T10:45:59.844279-03:00",
+  "fetched_at": "2026-12-12T11:01:50.658609-03:00",
   "poll_interval_seconds": 900,
   "today": {
     "date": "2026-12-12",
@@ -51,17 +51,17 @@
   },
   "month_to_date": {
     "period": "2026-12-01..2026-12-12",
-    "orders": 102,
-    "total": 8051.02,
-    "ticket_medio": 78.93,
+    "orders": 103,
+    "total": 8231.02,
+    "ticket_medio": 79.91,
     "atendido": {
-      "orders": 87,
-      "total": 6317.52
+      "orders": 88,
+      "total": 6497.52
     },
     "by_situacao": {
       "Atendido": {
-        "orders": 87,
-        "total": 6317.52
+        "orders": 88,
+        "total": 6497.52
       },
       "Em aberto": {
         "orders": 9,
@@ -86,12 +86,29 @@
         "total": 4126.11
       },
       "Venda direta": {
-        "orders": 1,
-        "total": 20.02
+        "orders": 2,
+        "total": 200.02
       }
     }
   },
   "last_orders": [
+    {
+      "numero": 2637,
+      "numeroLoja": "",
+      "data": "2026-12-04",
+      "total": 180.0,
+      "situacao": "Atendido",
+      "loja": "Venda direta",
+      "visto_em": "2026-12-12T11:02:04.853229-03:00",
+      "itens": [
+        {
+          "descricao": "Caixa de Som Bluetooth Speaker 20W AIWA SP-01 15h IP65 TWS",
+          "codigo": "AWS-SP-01",
+          "quantidade": 1,
+          "valor": 180.0
+        }
+      ]
+    },
     {
       "numero": 2636,
       "numeroLoja": "261212N8W27S2K",
@@ -244,23 +261,6 @@
           "valor": 14.91
         }
       ]
-    },
-    {
-      "numero": 2627,
-      "numeroLoja": "2000016578193827",
-      "data": "2026-12-10",
-      "total": 44.59,
-      "situacao": "Atendido",
-      "loja": "Mercado Livre — conta VYPS",
-      "visto_em": "2026-12-11T18:49:24.833121-03:00",
-      "itens": [
-        {
-          "descricao": "Mini Fonte De Alimentacao 12V 2A Cftv e Fita Led cabo 30cm",
-          "codigo": "1000330000002",
-          "quantidade": 2,
-          "valor": 19.3
-        }
-      ]
     }
   ],
   "feed": [],
@@ -407,10 +407,10 @@
     ],
     "zero_stock_all_products": 85
   },
-  "max_numero": 2636,
+  "max_numero": 2637,
   "last_error": null,
-  "digest": "885ccdc3878de0b9",
-  "poll_count": 94,
+  "digest": "d1d20f1f087ab53d",
+  "poll_count": 95,
   "changed": true,
-  "changed_since": "2026-12-12T10:21:23.062709-03:00"
+  "changed_since": "2026-12-12T10:45:59.844279-03:00"
 }
