@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "source": "Bling MCP (bling:read, official hosted MCP server)",
-  "fetched_at": "2026-12-12T17:36:09.635904-03:00",
+  "source": "Bling API v3 (OAuth2, somente leitura)",
+  "fetched_at": "2026-12-12T19:06:44.453177-03:00",
   "poll_interval_seconds": 900,
   "today": {
     "date": "2026-12-12",
@@ -385,63 +385,9 @@
     "in_stock": 8,
     "zero_stock_items": [
       {
-        "nome": "Câmera de Segurança CFTV Bullet Hikvision 1MP 2CE16C0T 2.8mm",
-        "codigo": "DS-2CE16C0T-IR2.8mm",
-        "preco": 169.91,
-        "saldo": 0
-      },
-      {
-        "nome": "Câmera de Segurança CFTV Bullet Hikvision 1MP 2CE16C0T 3.6mm",
-        "codigo": "DS-2CE16C0T-IR3.6mm",
-        "preco": 169.91,
-        "saldo": 0
-      },
-      {
-        "nome": "Camera de Segurança CFTV Bullet Intelbras HDCVI 1120b",
-        "codigo": "1120b",
-        "preco": 169.91,
-        "saldo": 0
-      },
-      {
-        "nome": "Câmera de Segurança CFTV Dome Hikvision THC-T110C-P(2.8mm)",
-        "codigo": "THC-T110C-P",
-        "preco": 169.91,
-        "saldo": 0
-      },
-      {
         "nome": "Câmera de Segurança CFTV Dome Hilook THC-T120-PIC(2.8mm)",
         "codigo": "THC-T120-PIC(2.8mm)",
         "preco": 169.91,
-        "saldo": 0
-      },
-      {
-        "nome": "Câmera de Segurança IP Speed Dome Wifi Full HD Ípega CA193",
-        "codigo": "KP-CA193",
-        "preco": 239.91,
-        "saldo": 0
-      },
-      {
-        "nome": "Câmera de Segurança IP Wifi Full HD 3MP Ípega KP-CA200",
-        "codigo": "KP-CA200",
-        "preco": 139.91,
-        "saldo": 0
-      },
-      {
-        "nome": "Camera de Segurança IP Wifi Full HD 3MP Ipega KP-CA211",
-        "codigo": "KP-CA211",
-        "preco": 159.91,
-        "saldo": 0
-      },
-      {
-        "nome": "Camera IP Bullet  Hikvision 2MP DS-2CD1023G2-LIUF/SL",
-        "codigo": "DS-2CD1023G2-LIUF-SL",
-        "preco": 599.91,
-        "saldo": 0
-      },
-      {
-        "nome": "Câmera IP Bullet Hikvision 4M iDS-2CD7A46G0-IZHS Varifocal",
-        "codigo": "iDS-2CD7A46G0-IZHS",
-        "preco": 4999.91,
         "saldo": 0
       },
       {
@@ -451,9 +397,21 @@
         "saldo": 0
       },
       {
-        "nome": "Camera IP Dome Hikvision 2MP DS-2CD2121G0-I",
-        "codigo": "DS-2CD2121G0-I",
-        "preco": 849.91,
+        "nome": "Camera IP Bullet  Hikvision 2MP DS-2CD1023G2-LIUF/SL",
+        "codigo": "DS-2CD1023G2-LIUF-SL",
+        "preco": 599.91,
+        "saldo": 0
+      },
+      {
+        "nome": "Camera de Segurança IP Wifi Full HD 3MP Ipega KP-CA211",
+        "codigo": "KP-CA211",
+        "preco": 159.91,
+        "saldo": 0
+      },
+      {
+        "nome": "Câmera IP Bullet Hikvision 4M iDS-2CD7A46G0-IZHS Varifocal",
+        "codigo": "iDS-2CD7A46G0-IZHS",
+        "preco": 4999.91,
         "saldo": 0
       },
       {
@@ -467,6 +425,48 @@
         "codigo": "DS-2CD2721G0-IZS",
         "preco": 1499.91,
         "saldo": 0
+      },
+      {
+        "nome": "Camera IP Dome Hikvision 2MP DS-2CD2121G0-I",
+        "codigo": "DS-2CD2121G0-I",
+        "preco": 849.91,
+        "saldo": 0
+      },
+      {
+        "nome": "Câmera de Segurança CFTV Bullet Hikvision 1MP 2CE16C0T 2.8mm",
+        "codigo": "DS-2CE16C0T-IR2.8mm",
+        "preco": 169.91,
+        "saldo": 0
+      },
+      {
+        "nome": "Câmera de Segurança CFTV Bullet Hikvision 1MP 2CE16C0T 3.6mm",
+        "codigo": "DS-2CE16C0T-IR3.6mm",
+        "preco": 169.91,
+        "saldo": 0
+      },
+      {
+        "nome": "Câmera de Segurança IP Wifi Full HD 3MP Ípega KP-CA200",
+        "codigo": "KP-CA200",
+        "preco": 139.91,
+        "saldo": 0
+      },
+      {
+        "nome": "Câmera de Segurança IP Speed Dome Wifi Full HD Ípega CA193",
+        "codigo": "KP-CA193",
+        "preco": 239.91,
+        "saldo": 0
+      },
+      {
+        "nome": "Câmera de Segurança CFTV Dome Hikvision THC-T110C-P(2.8mm)",
+        "codigo": "THC-T110C-P",
+        "preco": 169.91,
+        "saldo": 0
+      },
+      {
+        "nome": "Camera de Segurança CFTV Bullet Intelbras HDCVI 1120b",
+        "codigo": "1120b",
+        "preco": 169.91,
+        "saldo": 0
       }
     ],
     "low_stock_items": [
@@ -477,28 +477,22 @@
         "saldo": 4
       },
       {
+        "nome": "Camera IP PTZ Dahua 2MP zoom de 16x DH-SD49216DB-HNY",
+        "codigo": "DH-SD49216DB-HNY",
+        "preco": 4299.91,
+        "saldo": 4
+      },
+      {
         "nome": "Camera IP Bullet Dahua 8+4MP Dual DH-IPC-MFW7849Y-Z4-T44",
         "codigo": "DH-IPC-MFW7849Y-Z4-T44",
         "preco": 24999.91,
         "saldo": 5
       },
       {
-        "nome": "Camera IP Bullet Hikvision Termica Hibrida  DS-2TD2617-6/QA",
-        "codigo": "DS-2TD2617-6QA",
-        "preco": 3799.91,
-        "saldo": 1
-      },
-      {
         "nome": "Camera IP Dome Hikvision 4MP Acusense 2.8 DS-2CD2143G2-LIS2U",
         "codigo": "DS-2CD2143G2-LIS2U",
         "preco": 1499.91,
         "saldo": 2
-      },
-      {
-        "nome": "Camera IP PTZ Dahua 2MP zoom de 16x DH-SD49216DB-HNY",
-        "codigo": "DH-SD49216DB-HNY",
-        "preco": 4299.91,
-        "saldo": 4
       },
       {
         "nome": "NVR Gravador de Video 8 canais Hikvision DS-7108NI-Q1/M",
@@ -511,6 +505,12 @@
         "codigo": "AINVR-VAL-12TB",
         "preco": 99999.91,
         "saldo": 1
+      },
+      {
+        "nome": "Camera IP Bullet Hikvision Termica Hibrida  DS-2TD2617-6/QA",
+        "codigo": "DS-2TD2617-6QA",
+        "preco": 3799.91,
+        "saldo": 1
       }
     ],
     "zero_stock_all_products": 85
@@ -518,7 +518,7 @@
   "max_numero": 2640,
   "last_error": null,
   "digest": "79f245817ede23fb",
-  "poll_count": 116,
-  "changed": true,
-  "changed_since": "2026-12-12T17:28:29.851752-03:00"
+  "poll_count": 117,
+  "changed": false,
+  "changed_since": null
 }
