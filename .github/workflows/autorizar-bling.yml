@@ -1,0 +1,173 @@
+name: Autorizar Bling (uma vez)
+
+# Autorização inicial do Bling SEM computador: o André autoriza no
+# navegador do celular, cai na página autorizar.html (GitHub Pages),
+# que mostra o `code` e tem um botão para disparar este workflow com
+# o code já preenchido (ou ele cola o code aqui manualmente).
+#
+# ATENÇÃO AO RELÓGIO: segundo a documentação oficial do Bling, o code
+# expira em ~30 segundos. Por isso a troca do code é o primeiro passo
+# útil deste workflow (sem setup-python: o python3 do runner basta) e
+# a página envia direto, sem copiar/colar.
+#
+# O que ele faz:
+#   1. mascara o code no log;
+#   2. troca o code por tokens (trocar_codigo.py) e grava o estado
+#      temporário do runner — nenhum token é impresso;
+#   3. grava o refresh_token inicial no segredo BLING_REFRESH_TOKEN
+#      usando o GH_PAT;
+#   4. roda o poller.py uma vez para validar de ponta a ponta (ele
+#      renova e ROTACIONA o refresh_token);
+#   5. grava no segredo o refresh_token final, já rotacionado (mesma
+#      lógica do publicar-live.yml; roda mesmo se o poll falhar);
+#   6. commita o live.json gerado, se mudou.
+#
+# Segredos necessários ANTES de rodar (Settings > Secrets and
+# variables > Actions): BLING_CLIENT_ID, BLING_CLIENT_SECRET, GH_PAT.
+# O BLING_REFRESH_TOKEN nasce aqui — não precisa cadastrar antes.
+# O GH_PAT é um token fino SÓ deste repositório, com "Secrets: Read
+# and write" (e "Actions: Read and write" para o botão de envio
+# direto da página autorizar.html).
+#
+# Repositório público: o code colado/disparado fica visível no
+# histórico da rodada (inputs do workflow_dispatch). Ele é de uso
+# único, vale ~30 segundos e morre na troca. Os segredos de verdade
+# (client_secret, refresh_token, GH_PAT) nunca aparecem no log.
+#
+# Mesmo grupo de concurrency do publicar-live.yml: autorização e
+# publicação nunca rodam ao mesmo tempo disputando o refresh_token.
+
+on:
+  workflow_dispatch:
+    inputs:
+      code:
+        description: "Código de autorização do Bling (vale ~30 segundos)"
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publicar-live-bling
+  cancel-in-progress: false
+
+jobs:
+  autorizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      # Primeiro passo: mascarar o code e conferir (sem imprimir
+      # valores) que os segredos existem — se faltar algum, falha
+      # ANTES de consumir o code.
+      - name: Mascarar code e conferir segredos
+        env:
+          INPUT_CODE: ${{ inputs.code }}
+          BLING_CLIENT_ID: ${{ secrets.BLING_CLIENT_ID }}
+          BLING_CLIENT_SECRET: ${{ secrets.BLING_CLIENT_SECRET }}
+          GH_PAT: ${{ secrets.GH_PAT }}
+        run: |
+          echo "::add-mask::$INPUT_CODE"
+          faltando=""
+          [ -z "$BLING_CLIENT_ID" ] && faltando="$faltando BLING_CLIENT_ID"
+          [ -z "$BLING_CLIENT_SECRET" ] && faltando="$faltando BLING_CLIENT_SECRET"
+          [ -z "$GH_PAT" ] && faltando="$faltando GH_PAT"
+          if [ -n "$faltando" ]; then
+            echo "::error::Faltam segredos no repositório:$faltando. Cadastre em Settings > Secrets and variables > Actions e gere um código novo na página autorizar.html (este já expirou)."
+            exit 1
+          fi
+          echo "Segredos presentes. Trocando o código agora (ele vale ~30s)."
+
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      # Troca imediata, com o python3 que já vem no runner.
+      - name: Trocar code por tokens
+        env:
+          BLING_CLIENT_ID: ${{ secrets.BLING_CLIENT_ID }}
+          BLING_CLIENT_SECRET: ${{ secrets.BLING_CLIENT_SECRET }}
+          BLING_AUTH_CODE: ${{ inputs.code }}
+          STATE_PATH: ${{ runner.temp }}/vyps-state.json
+        run: python3 trocar_codigo.py
+
+      # Grava já o refresh_token inicial: se algo falhar depois, o
+      # segredo existe e a recuperação é mais simples. O valor nunca
+      # é impresso.
+      - name: Gravar segredo BLING_REFRESH_TOKEN (inicial)
+        env:
+          GH_TOKEN: ${{ secrets.GH_PAT }}
+          STATE_PATH: ${{ runner.temp }}/vyps-state.json
+        run: |
+          TOKEN_FILE="$RUNNER_TEMP/refresh-token.txt"
+          python3 - <<'PY'
+          import json, os
+          state = json.load(open(os.environ["STATE_PATH"], encoding="utf-8"))
+          token = state.get("refresh_token") or ""
+          if not token:
+              raise SystemExit("estado sem refresh_token")
+          path = os.path.join(os.environ["RUNNER_TEMP"], "refresh-token.txt")
+          fd = os.open(path, os.O_WRONLY | os.O_CREAT | os.O_TRUNC, 0o600)
+          with os.fdopen(fd, "w", encoding="utf-8") as handle:
+              handle.write(token)
+          PY
+          gh secret set BLING_REFRESH_TOKEN --repo "$GITHUB_REPOSITORY" < "$TOKEN_FILE"
+          rm -f "$TOKEN_FILE"
+          echo "Segredo BLING_REFRESH_TOKEN gravado (token inicial)."
+
+      # Validação de ponta a ponta: o estado não tem access_token
+      # válido, então o poller renova e rotaciona o refresh_token.
+      - name: Validar com uma rodada do poller
+        id: poller
+        env:
+          BLING_CLIENT_ID: ${{ secrets.BLING_CLIENT_ID }}
+          BLING_CLIENT_SECRET: ${{ secrets.BLING_CLIENT_SECRET }}
+          STATE_PATH: ${{ runner.temp }}/vyps-state.json
+          LIVE_JSON_PATH: ${{ github.workspace }}/live.json
+        run: python3 poller.py
+
+      # Grava o refresh_token FINAL (já rotacionado pelo poller).
+      # Roda mesmo se o poll falhou após a rotação — mesma lógica do
+      # publicar-live.yml. O valor nunca é impresso.
+      - name: Atualizar segredo BLING_REFRESH_TOKEN (final)
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GH_PAT }}
+          STATE_PATH: ${{ runner.temp }}/vyps-state.json
+        run: |
+          if [ ! -f "$STATE_PATH" ]; then
+            echo "Sem arquivo de estado; nada para atualizar."
+            exit 0
+          fi
+          TOKEN_FILE="$RUNNER_TEMP/refresh-token.txt"
+          python3 - <<'PY'
+          import json, os, sys
+          state = json.load(open(os.environ["STATE_PATH"], encoding="utf-8"))
+          token = state.get("refresh_token") or ""
+          if not token:
+              print("Estado sem refresh_token; nada para atualizar.")
+              sys.exit(0)
+          path = os.path.join(os.environ["RUNNER_TEMP"], "refresh-token.txt")
+          fd = os.open(path, os.O_WRONLY | os.O_CREAT | os.O_TRUNC, 0o600)
+          with os.fdopen(fd, "w", encoding="utf-8") as handle:
+              handle.write(token)
+          PY
+          if [ -f "$TOKEN_FILE" ]; then
+            gh secret set BLING_REFRESH_TOKEN --repo "$GITHUB_REPOSITORY" < "$TOKEN_FILE"
+            rm -f "$TOKEN_FILE"
+            echo "Segredo BLING_REFRESH_TOKEN atualizado (token final)."
+          fi
+
+      - name: Commitar live.json
+        if: steps.poller.outcome == 'success'
+        run: |
+          git config user.name "vyps-poller"
+          git config user.email "vyps-poller@users.noreply.github.com"
+          git add live.json
+          if git diff --cached --quiet; then
+            echo "live.json sem mudanças; nada para commitar."
+            exit 0
+          fi
+          git commit -m "Dados ao vivo VYPS — $(TZ=America/Sao_Paulo date '+%Y-%m-%d %H:%M')"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
