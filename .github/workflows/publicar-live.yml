@@ -1,0 +1,108 @@
+name: Publicar live.json (Bling)
+
+# Roda o poller externo a cada 15 minutos e commita o live.json neste
+# repositório. O app/painel/APK leem o arquivo pela URL raw do GitHub.
+#
+# Segredos necessários (Settings > Secrets and variables > Actions):
+#   BLING_CLIENT_ID      client_id do aplicativo no Bling
+#   BLING_CLIENT_SECRET  client_secret do aplicativo no Bling
+#   BLING_REFRESH_TOKEN  refresh_token vigente (rotaciona a cada rodada;
+#                        este workflow atualiza o segredo ao final)
+#   GH_PAT               token fino (fine-grained) SÓ deste repositório,
+#                        com permissão "Secrets: Read and write", usado
+#                        para gravar o refresh_token rotacionado.
+#
+# ATENÇÃO — ponto frágil: como o runner é efêmero, toda rodada renova o
+# token e o refresh_token antigo morre. Se a atualização do segredo
+# falhar depois da renovação, a próxima rodada recebe invalid_grant e é
+# preciso reautorizar (workflow "Autorizar Bling (uma vez)", pelo
+# celular, ou autorizar.py no computador). Por isso a atualização do
+# segredo roda mesmo se o poll falhar, e o concurrency abaixo impede
+# duas rodadas simultâneas disputando o token.
+#
+# Antes da autorização inicial (sem o segredo BLING_REFRESH_TOKEN),
+# este workflow falha no poller SEM tocar em token nenhum — é o
+# comportamento esperado até o workflow de autorização rodar.
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publicar-live-bling
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Rodar poller
+        id: poller
+        env:
+          BLING_CLIENT_ID: ${{ secrets.BLING_CLIENT_ID }}
+          BLING_CLIENT_SECRET: ${{ secrets.BLING_CLIENT_SECRET }}
+          BLING_REFRESH_TOKEN: ${{ secrets.BLING_REFRESH_TOKEN }}
+          STATE_PATH: ${{ runner.temp }}/vyps-state.json
+          LIVE_JSON_PATH: ${{ github.workspace }}/live.json
+        run: python3 poller.py
+
+      # Grava o refresh_token rotacionado de volta no segredo do repo.
+      # Roda mesmo se o poll falhou (o token pode ter rotacionado antes
+      # da falha). O valor nunca é impresso no log.
+      - name: Atualizar segredo BLING_REFRESH_TOKEN
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GH_PAT }}
+          STATE_PATH: ${{ runner.temp }}/vyps-state.json
+        run: |
+          if [ ! -f "$STATE_PATH" ]; then
+            echo "Sem arquivo de estado; nada para atualizar."
+            exit 0
+          fi
+          TOKEN_FILE="$RUNNER_TEMP/refresh-token.txt"
+          python3 - <<'PY'
+          import json, os, sys
+          state = json.load(open(os.environ["STATE_PATH"], encoding="utf-8"))
+          token = state.get("refresh_token") or ""
+          if not token:
+              # Rodada anterior à autorização inicial: o poller falhou
+              # antes de tocar em qualquer token. Nada para gravar.
+              print("Estado sem refresh_token (autorização inicial "
+                    "ainda não feita?); nada para atualizar.")
+              sys.exit(0)
+          path = os.path.join(os.environ["RUNNER_TEMP"], "refresh-token.txt")
+          fd = os.open(path, os.O_WRONLY | os.O_CREAT | os.O_TRUNC, 0o600)
+          with os.fdopen(fd, "w", encoding="utf-8") as handle:
+              handle.write(token)
+          PY
+          if [ -f "$TOKEN_FILE" ]; then
+            gh secret set BLING_REFRESH_TOKEN --repo "$GITHUB_REPOSITORY" < "$TOKEN_FILE"
+            rm -f "$TOKEN_FILE"
+            echo "Segredo BLING_REFRESH_TOKEN atualizado."
+          fi
+
+      - name: Commitar live.json
+        if: steps.poller.outcome == 'success'
+        run: |
+          git config user.name "vyps-poller"
+          git config user.email "vyps-poller@users.noreply.github.com"
+          git add live.json
+          if git diff --cached --quiet; then
+            echo "live.json sem mudanças; nada para commitar."
+            exit 0
+          fi
+          git commit -m "Dados ao vivo VYPS — $(TZ=America/Sao_Paulo date '+%Y-%m-%d %H:%M')"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
