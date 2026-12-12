@@ -1,24 +1,28 @@
 {
   "schema_version": 1,
   "source": "Bling MCP (bling:read, official hosted MCP server)",
-  "fetched_at": "2026-12-12T13:17:36.160772-03:00",
+  "fetched_at": "2026-12-12T15:16:09.754552-03:00",
   "poll_interval_seconds": 900,
   "today": {
     "date": "2026-12-12",
-    "orders": 1,
-    "total": 99.91,
-    "ticket_medio": 99.91,
+    "orders": 2,
+    "total": 156.3,
+    "ticket_medio": 78.15,
     "atendido": {
       "orders": 0,
       "total": 0.0
     },
     "by_situacao": {
       "Em aberto": {
-        "orders": 1,
-        "total": 99.91
+        "orders": 2,
+        "total": 156.3
       }
     },
     "by_loja": {
+      "Mercado Livre — conta VYPS": {
+        "orders": 1,
+        "total": 56.39
+      },
       "Mercado Livre — 2ª conta": {
         "orders": 1,
         "total": 99.91
@@ -61,17 +65,17 @@
   },
   "month_to_date": {
     "period": "2026-12-01..2026-12-12",
-    "orders": 104,
-    "total": 8330.93,
-    "ticket_medio": 80.11,
+    "orders": 105,
+    "total": 8387.32,
+    "ticket_medio": 79.88,
     "atendido": {
       "orders": 88,
       "total": 6497.52
     },
     "by_situacao": {
       "Em aberto": {
-        "orders": 10,
-        "total": 726.45
+        "orders": 11,
+        "total": 782.84
       },
       "Atendido": {
         "orders": 88,
@@ -83,6 +87,10 @@
       }
     },
     "by_loja": {
+      "Mercado Livre — conta VYPS": {
+        "orders": 15,
+        "total": 4182.5
+      },
       "Mercado Livre — 2ª conta": {
         "orders": 38,
         "total": 2438.23
@@ -91,10 +99,6 @@
         "orders": 50,
         "total": 1566.57
       },
-      "Mercado Livre — conta VYPS": {
-        "orders": 14,
-        "total": 4126.11
-      },
       "Venda direta": {
         "orders": 2,
         "total": 200.02
@@ -102,6 +106,23 @@
     }
   },
   "last_orders": [
+    {
+      "numero": 2639,
+      "numeroLoja": "2000016612537641",
+      "data": "2026-12-12",
+      "total": 56.39,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — conta VYPS",
+      "visto_em": "2026-12-12T15:16:21.082375-03:00",
+      "itens": [
+        {
+          "descricao": "Travesseiro de Cama Ergonômico Elegante Comfort TVS-1000H",
+          "codigo": "TVS-1000H",
+          "quantidade": 1,
+          "valor": 56.39
+        }
+      ]
+    },
     {
       "numero": 2638,
       "numeroLoja": "2000016610226205",
@@ -254,26 +275,26 @@
           "valor": 117.52
         }
       ]
-    },
-    {
-      "numero": 2629,
-      "numeroLoja": "261211JVMX6YQ1",
-      "data": "2026-12-11",
-      "total": 12.0,
-      "situacao": "Atendido",
-      "loja": "Shopee",
-      "visto_em": "2026-12-11T18:49:24.833121-03:00",
-      "itens": [
-        {
-          "descricao": "Mouse com fio USB Hoopson MS-035P Preto com LED Vermelho",
-          "codigo": "MS-035P",
-          "quantidade": 1,
-          "valor": 14.91
-        }
-      ]
     }
   ],
   "feed": [
+    {
+      "numero": 2639,
+      "numeroLoja": "2000016612537641",
+      "data": "2026-12-12",
+      "total": 56.39,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — conta VYPS",
+      "visto_em": "2026-12-12T15:16:21.082375-03:00",
+      "itens": [
+        {
+          "descricao": "Travesseiro de Cama Ergonômico Elegante Comfort TVS-1000H",
+          "codigo": "TVS-1000H",
+          "quantidade": 1,
+          "valor": 56.39
+        }
+      ]
+    },
     {
       "numero": 2638,
       "numeroLoja": "2000016610226205",
@@ -299,6 +320,12 @@
         "codigo": "THC-B120-PIC(2.8mm)",
         "quantidade": 1,
         "valor": 99.91
+      },
+      {
+        "descricao": "Travesseiro de Cama Ergonômico Elegante Comfort TVS-1000H",
+        "codigo": "TVS-1000H",
+        "quantidade": 1,
+        "valor": 56.39
       }
     ],
     "by_value": [
@@ -307,6 +334,12 @@
         "codigo": "THC-B120-PIC(2.8mm)",
         "quantidade": 1,
         "valor": 99.91
+      },
+      {
+        "descricao": "Travesseiro de Cama Ergonômico Elegante Comfort TVS-1000H",
+        "codigo": "TVS-1000H",
+        "quantidade": 1,
+        "valor": 56.39
       }
     ]
   },
@@ -449,10 +482,10 @@
     ],
     "zero_stock_all_products": 85
   },
-  "max_numero": 2638,
+  "max_numero": 2639,
   "last_error": null,
-  "digest": "535e1b759810bad8",
-  "poll_count": 102,
+  "digest": "c0bc2d8d54b3d262",
+  "poll_count": 107,
   "changed": true,
-  "changed_since": "2026-12-12T13:16:00.624050-03:00"
+  "changed_since": "2026-12-12T14:45:59.965528-03:00"
 }
