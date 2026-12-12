@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "Bling MCP (bling:read, official hosted MCP server)",
-  "fetched_at": "2026-12-12T15:16:09.754552-03:00",
+  "fetched_at": "2026-12-12T15:32:12.656312-03:00",
   "poll_interval_seconds": 900,
   "today": {
     "date": "2026-12-12",
@@ -485,7 +485,7 @@
   "max_numero": 2639,
   "last_error": null,
   "digest": "c0bc2d8d54b3d262",
-  "poll_count": 107,
-  "changed": true,
-  "changed_since": "2026-12-12T14:45:59.965528-03:00"
+  "poll_count": 108,
+  "changed": false,
+  "changed_since": null
 }
