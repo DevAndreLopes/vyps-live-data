@@ -1,0 +1,504 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>VYPS — Autorizar Bling</title>
+<style>
+  :root {
+    --fundo: #111111;
+    --cartao: #ffffff;
+    --texto: #1a1a1a;
+    --suave: #555555;
+    --vermelho: #d92323;
+    --verde: #157347;
+    --borda: #dddddd;
+    --fundo-codigo: #f4f4f4;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+      Helvetica, Arial, sans-serif;
+    background: var(--fundo);
+    color: var(--texto);
+    line-height: 1.45;
+  }
+  header {
+    padding: 20px 16px 4px;
+    text-align: center;
+    color: #ffffff;
+  }
+  header .logo {
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: 2px;
+  }
+  header .logo .v, header .logo .p { color: #ffffff; }
+  header .logo .y, header .logo .s { color: var(--vermelho); }
+  header p { margin: 4px 0 12px; color: #cccccc; font-size: 15px; }
+  main { padding: 8px 12px 32px; max-width: 560px; margin: 0 auto; }
+  section {
+    background: var(--cartao);
+    border-radius: 14px;
+    padding: 18px 16px;
+    margin-bottom: 14px;
+  }
+  h1 { font-size: 20px; margin: 0 0 8px; }
+  h2 { font-size: 17px; margin: 0 0 8px; }
+  p { margin: 8px 0; }
+  .suave { color: var(--suave); font-size: 14px; }
+  .alerta {
+    background: #fff3f3;
+    border: 1px solid #f3c2c2;
+    border-radius: 10px;
+    padding: 10px 12px;
+    font-size: 15px;
+  }
+  .ok {
+    background: #eef7f1;
+    border: 1px solid #bfe3cf;
+    border-radius: 10px;
+    padding: 10px 12px;
+    font-size: 15px;
+  }
+  label { display: block; font-weight: 600; margin: 14px 0 6px; }
+  input[type="text"], input[type="password"] {
+    width: 100%;
+    font-size: 16px; /* >=16px evita zoom automático no iPhone */
+    padding: 12px;
+    border: 1px solid var(--borda);
+    border-radius: 10px;
+    background: #ffffff;
+    color: var(--texto);
+  }
+  button, .botao {
+    display: block;
+    width: 100%;
+    margin-top: 14px;
+    padding: 15px 16px;
+    font-size: 17px;
+    font-weight: 700;
+    text-align: center;
+    text-decoration: none;
+    border: 0;
+    border-radius: 12px;
+    background: var(--vermelho);
+    color: #ffffff;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+  }
+  button.secundario, .botao.secundario {
+    background: #222222;
+  }
+  button:disabled { background: #999999; }
+  .codigo {
+    background: var(--fundo-codigo);
+    border: 1px dashed #bbbbbb;
+    border-radius: 10px;
+    padding: 14px 10px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 20px;
+    font-weight: 700;
+    text-align: center;
+    word-break: break-all;
+    user-select: all;
+    -webkit-user-select: all;
+  }
+  .contagem {
+    text-align: center;
+    font-size: 17px;
+    font-weight: 700;
+    margin: 10px 0 0;
+  }
+  .contagem.expirado { color: var(--vermelho); }
+  ol { margin: 8px 0; padding-left: 22px; }
+  ol li { margin: 6px 0; }
+  .oculto { display: none; }
+  footer {
+    color: #999999;
+    font-size: 13px;
+    text-align: center;
+    padding: 0 16px 28px;
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="logo"><span class="v">V</span><span class="y">Y</span><span class="p">P</span><span class="s">S</span></div>
+  <p>Autorização do Bling para o painel de vendas</p>
+</header>
+
+<main>
+  <!-- Estado 1: início (sem code na URL) -->
+  <section id="estado-inicio" class="oculto">
+    <h1>Autorizar o Bling (uma vez)</h1>
+    <p>Esta página faz a autorização inicial do painel de vendas
+       <strong>sem computador</strong>. Você autoriza no Bling, volta
+       para cá com um código e envia o código para o GitHub, que troca
+       o código pelo acesso definitivo.</p>
+    <div class="alerta">
+      <strong>Prepare-se antes de tocar no botão:</strong> o código que
+      o Bling devolve vale só <strong>~30 segundos</strong> e é de uso
+      único. Deixe o token do GitHub colado no campo abaixo para
+      conseguir enviar com um toque só quando voltar.
+    </div>
+
+    <label for="client-id">Client ID do aplicativo no Bling</label>
+    <input id="client-id" type="text" autocomplete="off"
+           autocapitalize="none" spellcheck="false"
+           placeholder="cole o client_id">
+
+    <label for="pat">Token do GitHub (GH_PAT) — para enviar com um toque</label>
+    <input id="pat" type="password" autocomplete="off"
+           autocapitalize="none" spellcheck="false"
+           placeholder="cole o token fino do GitHub">
+    <p class="suave">O token fica só nesta aba do seu celular e é
+       enviado apenas para a API do GitHub (api.github.com), para
+       disparar o workflow de autorização. Esta página não manda nada
+       para nenhum outro lugar e não tem rastreadores. Se preferir,
+       deixe o campo vazio e faça o envio manual depois — mas aí o
+       código pode expirar no caminho.</p>
+
+    <button id="btn-autorizar" type="button">Autorizar no Bling</button>
+    <p id="inicio-erro" class="alerta oculto"></p>
+
+    <h2 style="margin-top:20px">Como vai ser</h2>
+    <ol>
+      <li>Você toca em <strong>Autorizar no Bling</strong>, entra na
+          conta da VYPS e autoriza o aplicativo.</li>
+      <li>O Bling devolve você para esta página com um código.</li>
+      <li>Você toca em <strong>Enviar direto para o GitHub</strong>
+          (rápido: o código vale ~30 segundos).</li>
+      <li>O GitHub troca o código pelo acesso, guarda o segredo e
+          publica a primeira rodada de dados. Daí em diante roda
+          sozinho a cada 15 minutos.</li>
+    </ol>
+  </section>
+
+  <!-- Estado 2: code recebido -->
+  <section id="estado-codigo" class="oculto">
+    <h1>Código recebido — envie agora</h1>
+    <p class="contagem" id="contagem"></p>
+    <div class="codigo" id="codigo"></div>
+    <p id="aviso-state" class="alerta oculto"></p>
+
+    <button id="btn-enviar" type="button">Enviar direto para o GitHub</button>
+    <p id="envio-status"></p>
+
+    <label for="pat-codigo">Token do GitHub (GH_PAT)</label>
+    <input id="pat-codigo" type="password" autocomplete="off"
+           autocapitalize="none" spellcheck="false"
+           placeholder="cole o token fino do GitHub">
+    <p class="suave">Usado só para disparar o workflow
+       “Autorizar Bling (uma vez)” neste repositório, direto do seu
+       celular para a API do GitHub.</p>
+
+    <h2 style="margin-top:20px">Ou envie manualmente</h2>
+    <button id="btn-copiar" class="secundario" type="button">Copiar o código</button>
+    <ol>
+      <li>Toque em <strong>Copiar o código</strong>.</li>
+      <li>Abra o repositório no GitHub e vá em
+          <strong>Actions → Autorizar Bling (uma vez) →
+          Run workflow</strong>.</li>
+      <li>Cole o código no campo, toque em <strong>Run workflow</strong>
+          e acompanhe a rodada ficar verde.</li>
+    </ol>
+    <p class="suave">Se a rodada falhar dizendo que o código expirou,
+       não tem problema: volte ao início desta página e autorize de
+       novo para gerar um código fresco. O código é de uso único e
+       morre na troca; os segredos de verdade nunca passam por aqui.</p>
+    <a class="botao secundario" id="link-actions" href="#" target="_blank"
+       rel="noopener">Abrir o GitHub Actions</a>
+    <a class="botao secundario" id="link-recomecar" href="#">Recomeçar a autorização</a>
+  </section>
+
+  <!-- Estado 3: erro vindo do Bling -->
+  <section id="estado-erro" class="oculto">
+    <h1>A autorização não foi concluída</h1>
+    <p id="erro-texto"></p>
+    <p>Isso acontece se você tocou em cancelar no Bling ou se algo
+       divergiu no aplicativo cadastrado (por exemplo, o link de
+       redirecionamento). Confira o cadastro do aplicativo e tente de
+       novo.</p>
+    <a class="botao" id="link-tentar" href="#">Tentar de novo</a>
+  </section>
+</main>
+
+<footer>
+  Página estática do repositório vyps-live-data. Nenhum dado é enviado
+  para terceiros: o código vai só para o GitHub, pelo seu toque.
+</footer>
+
+<script>
+"use strict";
+
+/* ---------- lógica pura (testável sem navegador) ---------- */
+
+var BLING_AUTHORIZE_URL = "https://www.bling.com.br/Api/v3/oauth/authorize";
+var WORKFLOW_ARQUIVO = "autorizar-bling.yml";
+// Reserva caso a página seja aberta fora do GitHub Pages.
+var REPO_RESERVA = { owner: "DevAndreLopes", repo: "vyps-live-data" };
+
+function extrairParametros(search) {
+  var params = new URLSearchParams(search || "");
+  return {
+    code: params.get("code") || "",
+    error: params.get("error") || "",
+    errorDescription: params.get("error_description") || "",
+    state: params.get("state") || ""
+  };
+}
+
+function montarUrlAutorizacao(clientId, redirectUri, state) {
+  var params = new URLSearchParams({
+    response_type: "code",
+    client_id: clientId,
+    redirect_uri: redirectUri,
+    state: state
+  });
+  return BLING_AUTHORIZE_URL + "?" + params.toString();
+}
+
+function derivarRepo(hostname, pathname) {
+  // devandrelopes.github.io/vyps-live-data/autorizar.html
+  //   -> { owner: "devandrelopes", repo: "vyps-live-data" }
+  var m = /^([^.]+)\.github\.io$/i.exec(hostname || "");
+  var partes = (pathname || "").split("/").filter(function (p) { return p; });
+  if (m && partes.length >= 1) {
+    return { owner: m[1], repo: partes[0] };
+  }
+  return null;
+}
+
+function urlDispatch(owner, repo) {
+  return "https://api.github.com/repos/" + owner + "/" + repo +
+    "/actions/workflows/" + WORKFLOW_ARQUIVO + "/dispatches";
+}
+
+function urlActions(owner, repo) {
+  return "https://github.com/" + owner + "/" + repo + "/actions";
+}
+
+if (typeof module !== "undefined" && module.exports) {
+  module.exports = {
+    extrairParametros: extrairParametros,
+    montarUrlAutorizacao: montarUrlAutorizacao,
+    derivarRepo: derivarRepo,
+    urlDispatch: urlDispatch,
+    urlActions: urlActions
+  };
+}
+
+/* ---------- comportamento da página ---------- */
+
+if (typeof document !== "undefined") {
+  (function () {
+    var CHAVES = {
+      clientId: "vyps_client_id",
+      pat: "vyps_gh_pat",
+      state: "vyps_oauth_state"
+    };
+    var repo = derivarRepo(location.hostname, location.pathname) ||
+      REPO_RESERVA;
+    var redirectUri = location.origin + location.pathname;
+    var params = extrairParametros(location.search);
+
+    function $(id) { return document.getElementById(id); }
+    function mostrar(id) { $(id).classList.remove("oculto"); }
+    function guardar(chave, valor) {
+      try { sessionStorage.setItem(chave, valor); } catch (e) { /* ok */ }
+    }
+    function ler(chave) {
+      try { return sessionStorage.getItem(chave) || ""; }
+      catch (e) { return ""; }
+    }
+    function apagar(chave) {
+      try { sessionStorage.removeItem(chave); } catch (e) { /* ok */ }
+    }
+    function estadoAleatorio() {
+      var bytes = new Uint8Array(16);
+      (window.crypto || {}).getRandomValues
+        ? crypto.getRandomValues(bytes)
+        : bytes.forEach(function (_, i) {
+            bytes[i] = Math.floor(Math.random() * 256);
+          });
+      return Array.prototype.map.call(bytes, function (b) {
+        return ("0" + b.toString(16)).slice(-2);
+      }).join("");
+    }
+
+    if (params.code) {
+      /* ----- código recebido ----- */
+      mostrar("estado-codigo");
+      $("codigo").textContent = params.code;
+      $("link-actions").href = urlActions(repo.owner, repo.repo);
+      $("link-recomecar").href = redirectUri;
+      $("pat-codigo").value = ler(CHAVES.pat);
+
+      var stateGuardado = ler(CHAVES.state);
+      if (stateGuardado && params.state &&
+          stateGuardado !== params.state) {
+        var aviso = $("aviso-state");
+        aviso.textContent =
+          "Atenção: o retorno não bate com a autorização iniciada " +
+          "nesta aba. Se não foi você que acabou de autorizar no " +
+          "Bling, não envie este código — recomece a autorização.";
+        aviso.classList.remove("oculto");
+      }
+
+      // Contagem regressiva da validade (~30s segundo o Bling).
+      var restante = 30;
+      var elContagem = $("contagem");
+      function tick() {
+        if (restante > 0) {
+          elContagem.textContent =
+            "Envie em até ~" + restante + "s — o código expira rápido.";
+          restante -= 1;
+          setTimeout(tick, 1000);
+        } else {
+          elContagem.textContent =
+            "O prazo de ~30s passou: o código provavelmente expirou. " +
+            "Você ainda pode tentar enviar; se falhar, recomece a " +
+            "autorização para gerar um código novo.";
+          elContagem.classList.add("expirado");
+        }
+      }
+      tick();
+
+      function copiar() {
+        var texto = params.code;
+        function feito() {
+          $("btn-copiar").textContent = "Código copiado ✓";
+        }
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(texto).then(feito, function () {
+            copiarFallback(texto, feito);
+          });
+        } else {
+          copiarFallback(texto, feito);
+        }
+      }
+      function copiarFallback(texto, feito) {
+        var ta = document.createElement("textarea");
+        ta.value = texto;
+        ta.setAttribute("readonly", "");
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand("copy"); feito(); } catch (e) { /* ok */ }
+        document.body.removeChild(ta);
+      }
+      $("btn-copiar").addEventListener("click", copiar);
+      copiar(); // tenta já deixar copiado; sem gesto pode falhar, tudo bem
+
+      $("btn-enviar").addEventListener("click", function () {
+        var pat = $("pat-codigo").value.trim();
+        var status = $("envio-status");
+        if (!pat) {
+          status.className = "alerta";
+          status.textContent =
+            "Cole o token do GitHub (GH_PAT) no campo abaixo para " +
+            "enviar com um toque — ou copie o código e rode o " +
+            "workflow manualmente, bem rápido.";
+          $("pat-codigo").focus();
+          return;
+        }
+        guardar(CHAVES.pat, pat);
+        var btn = $("btn-enviar");
+        btn.disabled = true;
+        btn.textContent = "Enviando…";
+        status.className = "";
+        status.textContent = "";
+        fetch(urlDispatch(repo.owner, repo.repo), {
+          method: "POST",
+          headers: {
+            "Authorization": "Bearer " + pat,
+            "Accept": "application/vnd.github+json",
+            "X-GitHub-Api-Version": "2022-11-28",
+            "Content-Type": "application/json"
+          },
+          body: JSON.stringify({
+            ref: "main",
+            inputs: { code: params.code }
+          })
+        }).then(function (resp) {
+          if (resp.status === 204) {
+            apagar(CHAVES.pat);
+            apagar(CHAVES.state);
+            btn.textContent = "Enviado ✓";
+            status.className = "ok";
+            status.textContent =
+              "Código enviado. Abra o GitHub Actions e acompanhe a " +
+              "rodada “Autorizar Bling (uma vez)” ficar verde. Se ela " +
+              "falhar dizendo que o código expirou, recomece a " +
+              "autorização e envie de novo, sem demora.";
+          } else {
+            btn.disabled = false;
+            btn.textContent = "Enviar direto para o GitHub";
+            status.className = "alerta";
+            if (resp.status === 401 || resp.status === 403) {
+              status.textContent =
+                "O GitHub recusou o token (HTTP " + resp.status + "). " +
+                "Confira se o token é o GH_PAT deste repositório, com " +
+                "permissão de Actions (leitura e escrita), e tente de " +
+                "novo — rápido, o código está expirando.";
+            } else if (resp.status === 404) {
+              status.textContent =
+                "Workflow não encontrado (HTTP 404). Confira se os " +
+                "arquivos já estão no repositório e se o token tem " +
+                "acesso a este repositório.";
+            } else {
+              status.textContent =
+                "O GitHub respondeu HTTP " + resp.status + ". Tente de " +
+                "novo ou copie o código e rode o workflow manualmente.";
+            }
+          }
+        }).catch(function () {
+          btn.disabled = false;
+          btn.textContent = "Enviar direto para o GitHub";
+          status.className = "alerta";
+          status.textContent =
+            "Falha de rede ao falar com o GitHub. Tente de novo ou " +
+            "copie o código e rode o workflow manualmente, bem rápido.";
+        });
+      });
+    } else if (params.error) {
+      /* ----- erro vindo do Bling ----- */
+      mostrar("estado-erro");
+      $("erro-texto").textContent =
+        "O Bling retornou: " + params.error +
+        (params.errorDescription ? " — " + params.errorDescription : "");
+      $("link-tentar").href = redirectUri;
+    } else {
+      /* ----- início ----- */
+      mostrar("estado-inicio");
+      $("client-id").value = ler(CHAVES.clientId);
+      $("pat").value = ler(CHAVES.pat);
+      $("btn-autorizar").addEventListener("click", function () {
+        var clientId = $("client-id").value.trim();
+        var pat = $("pat").value.trim();
+        var erro = $("inicio-erro");
+        if (!clientId) {
+          erro.textContent =
+            "Cole o Client ID do aplicativo criado no Bling para " +
+            "continuar.";
+          erro.classList.remove("oculto");
+          $("client-id").focus();
+          return;
+        }
+        guardar(CHAVES.clientId, clientId);
+        if (pat) { guardar(CHAVES.pat, pat); } else { apagar(CHAVES.pat); }
+        var state = estadoAleatorio();
+        guardar(CHAVES.state, state);
+        location.href =
+          montarUrlAutorizacao(clientId, redirectUri, state);
+      });
+    }
+  })();
+}
+</script>
+</body>
+</html>
