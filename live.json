@@ -1,19 +1,29 @@
 {
   "schema_version": 1,
   "source": "Bling MCP (bling:read, official hosted MCP server)",
-  "fetched_at": "2026-12-12T11:01:50.658609-03:00",
+  "fetched_at": "2026-12-12T13:17:36.160772-03:00",
   "poll_interval_seconds": 900,
   "today": {
     "date": "2026-12-12",
-    "orders": 0,
-    "total": 0.0,
-    "ticket_medio": null,
+    "orders": 1,
+    "total": 99.91,
+    "ticket_medio": 99.91,
     "atendido": {
       "orders": 0,
       "total": 0.0
     },
-    "by_situacao": {},
-    "by_loja": {}
+    "by_situacao": {
+      "Em aberto": {
+        "orders": 1,
+        "total": 99.91
+      }
+    },
+    "by_loja": {
+      "Mercado Livre — 2ª conta": {
+        "orders": 1,
+        "total": 99.91
+      }
+    }
   },
   "yesterday": {
     "date": "2026-12-11",
@@ -51,21 +61,21 @@
   },
   "month_to_date": {
     "period": "2026-12-01..2026-12-12",
-    "orders": 103,
-    "total": 8231.02,
-    "ticket_medio": 79.91,
+    "orders": 104,
+    "total": 8330.93,
+    "ticket_medio": 80.11,
     "atendido": {
       "orders": 88,
       "total": 6497.52
     },
     "by_situacao": {
+      "Em aberto": {
+        "orders": 10,
+        "total": 726.45
+      },
       "Atendido": {
         "orders": 88,
         "total": 6497.52
-      },
-      "Em aberto": {
-        "orders": 9,
-        "total": 626.54
       },
       "Cancelado": {
         "orders": 6,
@@ -73,13 +83,13 @@
       }
     },
     "by_loja": {
+      "Mercado Livre — 2ª conta": {
+        "orders": 38,
+        "total": 2438.23
+      },
       "Shopee": {
         "orders": 50,
         "total": 1566.57
-      },
-      "Mercado Livre — 2ª conta": {
-        "orders": 37,
-        "total": 2338.32
       },
       "Mercado Livre — conta VYPS": {
         "orders": 14,
@@ -92,6 +102,23 @@
     }
   },
   "last_orders": [
+    {
+      "numero": 2638,
+      "numeroLoja": "2000016610226205",
+      "data": "2026-12-12",
+      "total": 99.91,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — 2ª conta",
+      "visto_em": "2026-12-12T13:17:36.159682-03:00",
+      "itens": [
+        {
+          "descricao": "Câmera de Segurança CFTV Bullet Hilook THC-B120-PIC(2.8mm)",
+          "codigo": "THC-B120-PIC(2.8mm)",
+          "quantidade": 1,
+          "valor": 99.91
+        }
+      ]
+    },
     {
       "numero": 2637,
       "numeroLoja": "",
@@ -244,29 +271,44 @@
           "valor": 14.91
         }
       ]
-    },
+    }
+  ],
+  "feed": [
     {
-      "numero": 2628,
-      "numeroLoja": "261211JRBY59XU",
-      "data": "2026-12-10",
-      "total": 11.41,
-      "situacao": "Atendido",
-      "loja": "Shopee",
-      "visto_em": "2026-12-11T18:49:24.833121-03:00",
+      "numero": 2638,
+      "numeroLoja": "2000016610226205",
+      "data": "2026-12-12",
+      "total": 99.91,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — 2ª conta",
+      "visto_em": "2026-12-12T13:17:36.159682-03:00",
       "itens": [
         {
-          "descricao": "Mouse com fio USB Hoopson MS-035P Preto com LED Vermelho",
-          "codigo": "MS-035P",
+          "descricao": "Câmera de Segurança CFTV Bullet Hilook THC-B120-PIC(2.8mm)",
+          "codigo": "THC-B120-PIC(2.8mm)",
           "quantidade": 1,
-          "valor": 14.91
+          "valor": 99.91
         }
       ]
     }
   ],
-  "feed": [],
   "top_products_today": {
-    "by_quantity": [],
-    "by_value": []
+    "by_quantity": [
+      {
+        "descricao": "Câmera de Segurança CFTV Bullet Hilook THC-B120-PIC(2.8mm)",
+        "codigo": "THC-B120-PIC(2.8mm)",
+        "quantidade": 1,
+        "valor": 99.91
+      }
+    ],
+    "by_value": [
+      {
+        "descricao": "Câmera de Segurança CFTV Bullet Hilook THC-B120-PIC(2.8mm)",
+        "codigo": "THC-B120-PIC(2.8mm)",
+        "quantidade": 1,
+        "valor": 99.91
+      }
+    ]
   },
   "stock": {
     "category": "Câmeras (CFTV)",
@@ -407,10 +449,10 @@
     ],
     "zero_stock_all_products": 85
   },
-  "max_numero": 2637,
+  "max_numero": 2638,
   "last_error": null,
-  "digest": "d1d20f1f087ab53d",
-  "poll_count": 95,
+  "digest": "535e1b759810bad8",
+  "poll_count": 102,
   "changed": true,
-  "changed_since": "2026-12-12T10:45:59.844279-03:00"
+  "changed_since": "2026-12-12T13:16:00.624050-03:00"
 }
