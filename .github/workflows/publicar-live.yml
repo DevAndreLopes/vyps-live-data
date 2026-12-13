@@ -26,7 +26,7 @@ name: Publicar live.json (Bling)
 
 on:
   schedule:
-    - cron: "4,19,34,49* * * *"
+    - cron: "4,19,34,49 * * * *"
   workflow_dispatch:
 
 permissions:
