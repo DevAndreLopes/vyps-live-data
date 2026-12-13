@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
   "source": "Bling API v3 (OAuth2, somente leitura)",
-  "fetched_at": "2026-12-13T06:18:10.978173-03:00",
+  "fetched_at": "2026-12-13T15:01:07.783059-03:00",
   "poll_interval_seconds": 900,
   "today": {
     "date": "2026-12-13",
-    "orders": 1,
-    "total": 12.0,
-    "ticket_medio": 12.0,
+    "orders": 4,
+    "total": 46.81,
+    "ticket_medio": 11.7,
     "atendido": {
       "orders": 0,
       "total": 0.0
     },
     "by_situacao": {
       "Em aberto": {
-        "orders": 1,
-        "total": 12.0
+        "orders": 4,
+        "total": 46.81
       }
     },
     "by_loja": {
       "Shopee": {
-        "orders": 1,
-        "total": 12.0
+        "orders": 4,
+        "total": 46.81
       }
     }
   },
@@ -61,17 +61,17 @@
   },
   "month_to_date": {
     "period": "2026-12-01..2026-12-13",
-    "orders": 112,
-    "total": 8503.32,
-    "ticket_medio": 75.92,
+    "orders": 115,
+    "total": 8538.13,
+    "ticket_medio": 74.24,
     "atendido": {
       "orders": 88,
       "total": 6497.52
     },
     "by_situacao": {
       "Em aberto": {
-        "orders": 17,
-        "total": 874.85
+        "orders": 20,
+        "total": 909.66
       },
       "Cancelado": {
         "orders": 7,
@@ -84,8 +84,8 @@
     },
     "by_loja": {
       "Shopee": {
-        "orders": 56,
-        "total": 1648.67
+        "orders": 59,
+        "total": 1683.48
       },
       "Mercado Livre — conta VYPS": {
         "orders": 16,
@@ -102,6 +102,57 @@
     }
   },
   "last_orders": [
+    {
+      "numero": 2649,
+      "numeroLoja": "261214SHUNQ7R2",
+      "data": "2026-12-13",
+      "total": 12.0,
+      "situacao": "Em aberto",
+      "loja": "Shopee",
+      "visto_em": "2026-12-13T15:01:12.089590-03:00",
+      "itens": [
+        {
+          "descricao": "Mouse com fio USB Hoopson MS-035P Preto com LED Vermelho",
+          "codigo": "MS-035P",
+          "quantidade": 1,
+          "valor": 14.91
+        }
+      ]
+    },
+    {
+      "numero": 2648,
+      "numeroLoja": "261213S7Y8KVCQ",
+      "data": "2026-12-13",
+      "total": 12.0,
+      "situacao": "Em aberto",
+      "loja": "Shopee",
+      "visto_em": "2026-12-13T15:01:12.089590-03:00",
+      "itens": [
+        {
+          "descricao": "Mouse com fio USB Hoopson MS-035P Preto com LED Vermelho",
+          "codigo": "MS-035P",
+          "quantidade": 1,
+          "valor": 14.91
+        }
+      ]
+    },
+    {
+      "numero": 2647,
+      "numeroLoja": "261213S5PQB8P1",
+      "data": "2026-12-13",
+      "total": 10.81,
+      "situacao": "Em aberto",
+      "loja": "Shopee",
+      "visto_em": "2026-12-13T15:01:12.089590-03:00",
+      "itens": [
+        {
+          "descricao": "Mouse com fio USB Hoopson MS-035P Preto com LED Vermelho",
+          "codigo": "MS-035P",
+          "quantidade": 1,
+          "valor": 14.91
+        }
+      ]
+    },
     {
       "numero": 2646,
       "numeroLoja": "261213RN8PXE3U",
@@ -220,60 +271,60 @@
           "valor": 14.91
         }
       ]
-    },
-    {
-      "numero": 2639,
-      "numeroLoja": "2000016612537641",
-      "data": "2026-12-12",
-      "total": 56.39,
-      "situacao": "Em aberto",
-      "loja": "Mercado Livre — conta VYPS",
-      "visto_em": "2026-12-12T15:16:21.082375-03:00",
-      "itens": [
-        {
-          "descricao": "Travesseiro de Cama Ergonômico Elegante Comfort TVS-1000H",
-          "codigo": "TVS-1000H",
-          "quantidade": 1,
-          "valor": 56.39
-        }
-      ]
-    },
-    {
-      "numero": 2638,
-      "numeroLoja": "2000016610226205",
-      "data": "2026-12-12",
-      "total": 99.91,
-      "situacao": "Em aberto",
-      "loja": "Mercado Livre — 2ª conta",
-      "visto_em": "2026-12-12T13:17:36.159682-03:00",
-      "itens": [
-        {
-          "descricao": "Câmera de Segurança CFTV Bullet Hilook THC-B120-PIC(2.8mm)",
-          "codigo": "THC-B120-PIC(2.8mm)",
-          "quantidade": 1,
-          "valor": 99.91
-        }
-      ]
-    },
-    {
-      "numero": 2637,
-      "numeroLoja": "",
-      "data": "2026-12-04",
-      "total": 180.0,
-      "situacao": "Atendido",
-      "loja": "Venda direta",
-      "visto_em": "2026-12-12T11:02:04.853229-03:00",
-      "itens": [
-        {
-          "descricao": "Caixa de Som Bluetooth Speaker 20W AIWA SP-01 15h IP65 TWS",
-          "codigo": "AWS-SP-01",
-          "quantidade": 1,
-          "valor": 180.0
-        }
-      ]
     }
   ],
   "feed": [
+    {
+      "numero": 2649,
+      "numeroLoja": "261214SHUNQ7R2",
+      "data": "2026-12-13",
+      "total": 12.0,
+      "situacao": "Em aberto",
+      "loja": "Shopee",
+      "visto_em": "2026-12-13T15:01:12.089590-03:00",
+      "itens": [
+        {
+          "descricao": "Mouse com fio USB Hoopson MS-035P Preto com LED Vermelho",
+          "codigo": "MS-035P",
+          "quantidade": 1,
+          "valor": 14.91
+        }
+      ]
+    },
+    {
+      "numero": 2648,
+      "numeroLoja": "261213S7Y8KVCQ",
+      "data": "2026-12-13",
+      "total": 12.0,
+      "situacao": "Em aberto",
+      "loja": "Shopee",
+      "visto_em": "2026-12-13T15:01:12.089590-03:00",
+      "itens": [
+        {
+          "descricao": "Mouse com fio USB Hoopson MS-035P Preto com LED Vermelho",
+          "codigo": "MS-035P",
+          "quantidade": 1,
+          "valor": 14.91
+        }
+      ]
+    },
+    {
+      "numero": 2647,
+      "numeroLoja": "261213S5PQB8P1",
+      "data": "2026-12-13",
+      "total": 10.81,
+      "situacao": "Em aberto",
+      "loja": "Shopee",
+      "visto_em": "2026-12-13T15:01:12.089590-03:00",
+      "itens": [
+        {
+          "descricao": "Mouse com fio USB Hoopson MS-035P Preto com LED Vermelho",
+          "codigo": "MS-035P",
+          "quantidade": 1,
+          "valor": 14.91
+        }
+      ]
+    },
     {
       "numero": 2646,
       "numeroLoja": "261213RN8PXE3U",
@@ -297,16 +348,16 @@
       {
         "descricao": "Mouse com fio USB Hoopson MS-035P Preto com LED Vermelho",
         "codigo": "MS-035P",
-        "quantidade": 1,
-        "valor": 14.91
+        "quantidade": 4,
+        "valor": 59.64
       }
     ],
     "by_value": [
       {
         "descricao": "Mouse com fio USB Hoopson MS-035P Preto com LED Vermelho",
         "codigo": "MS-035P",
-        "quantidade": 1,
-        "valor": 14.91
+        "quantidade": 4,
+        "valor": 59.64
       }
     ]
   },
@@ -449,10 +500,10 @@
     ],
     "zero_stock_all_products": 85
   },
-  "max_numero": 2646,
+  "max_numero": 2649,
   "last_error": null,
-  "digest": "220e3a9f6b4e4e83",
-  "poll_count": 118,
+  "digest": "0026e9e15621f1ed",
+  "poll_count": 119,
   "changed": true,
-  "changed_since": "2026-12-12T19:06:44.453177-03:00"
+  "changed_since": "2026-12-13T06:18:10.978173-03:00"
 }
