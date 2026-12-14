@@ -1,81 +1,71 @@
 {
   "schema_version": 1,
   "source": "Bling API v3 (OAuth2, somente leitura)",
-  "fetched_at": "2026-12-13T15:01:07.783059-03:00",
+  "fetched_at": "2026-12-14T06:57:17.762298-03:00",
   "poll_interval_seconds": 900,
   "today": {
-    "date": "2026-12-13",
-    "orders": 4,
-    "total": 46.81,
-    "ticket_medio": 11.7,
+    "date": "2026-12-14",
+    "orders": 0,
+    "total": 0.0,
+    "ticket_medio": null,
     "atendido": {
       "orders": 0,
       "total": 0.0
     },
-    "by_situacao": {
-      "Em aberto": {
-        "orders": 4,
-        "total": 46.81
-      }
-    },
-    "by_loja": {
-      "Shopee": {
-        "orders": 4,
-        "total": 46.81
-      }
-    }
+    "by_situacao": {},
+    "by_loja": {}
   },
   "yesterday": {
-    "date": "2026-12-12",
-    "orders": 8,
-    "total": 260.3,
-    "ticket_medio": 32.54,
+    "date": "2026-12-13",
+    "orders": 10,
+    "total": 311.53,
+    "ticket_medio": 31.15,
     "atendido": {
       "orders": 0,
       "total": 0.0
     },
     "by_situacao": {
       "Em aberto": {
-        "orders": 7,
-        "total": 236.31
+        "orders": 9,
+        "total": 299.53
       },
       "Cancelado": {
         "orders": 1,
-        "total": 23.99
+        "total": 12.0
       }
     },
     "by_loja": {
+      "Mercado Livre — 2ª conta": {
+        "orders": 2,
+        "total": 199.82
+      },
       "Shopee": {
-        "orders": 5,
-        "total": 70.1
+        "orders": 7,
+        "total": 82.81
       },
       "Mercado Livre — conta VYPS": {
-        "orders": 2,
-        "total": 90.29
-      },
-      "Mercado Livre — 2ª conta": {
         "orders": 1,
-        "total": 99.91
+        "total": 28.9
       }
     }
   },
   "month_to_date": {
-    "period": "2026-12-01..2026-12-13",
-    "orders": 115,
-    "total": 8538.13,
-    "ticket_medio": 74.24,
+    "period": "2026-12-01..2026-12-14",
+    "orders": 121,
+    "total": 8802.85,
+    "ticket_medio": 72.75,
     "atendido": {
       "orders": 88,
       "total": 6497.52
     },
     "by_situacao": {
       "Em aberto": {
-        "orders": 20,
-        "total": 909.66
+        "orders": 25,
+        "total": 1162.38
       },
       "Cancelado": {
-        "orders": 7,
-        "total": 1130.95
+        "orders": 8,
+        "total": 1142.95
       },
       "Atendido": {
         "orders": 88,
@@ -83,17 +73,17 @@
       }
     },
     "by_loja": {
+      "Mercado Livre — 2ª conta": {
+        "orders": 40,
+        "total": 2638.05
+      },
       "Shopee": {
-        "orders": 59,
-        "total": 1683.48
+        "orders": 62,
+        "total": 1719.48
       },
       "Mercado Livre — conta VYPS": {
-        "orders": 16,
-        "total": 4216.4
-      },
-      "Mercado Livre — 2ª conta": {
-        "orders": 38,
-        "total": 2438.23
+        "orders": 17,
+        "total": 4245.3
       },
       "Venda direta": {
         "orders": 2,
@@ -103,132 +93,98 @@
   },
   "last_orders": [
     {
-      "numero": 2649,
-      "numeroLoja": "261214SHUNQ7R2",
+      "numero": 2655,
+      "numeroLoja": "2000016638509717",
+      "data": "2026-12-13",
+      "total": 129.91,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — 2ª conta",
+      "visto_em": "2026-12-14T06:57:22.225803-03:00",
+      "itens": [
+        {
+          "descricao": "Kit 2 Controle Joystick Gamepad Bluetooth Video Game R8 GP05",
+          "codigo": "GP05-2",
+          "quantidade": 1,
+          "valor": 129.91
+        }
+      ]
+    },
+    {
+      "numero": 2654,
+      "numeroLoja": "2000016637979693",
+      "data": "2026-12-13",
+      "total": 69.91,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — 2ª conta",
+      "visto_em": "2026-12-14T06:57:22.225803-03:00",
+      "itens": [
+        {
+          "descricao": "Kit Teclado Mouse com fio Gamer Preto Hoopson TPC-096KP",
+          "codigo": "TPC-096KP",
+          "quantidade": 1,
+          "valor": 69.91
+        }
+      ]
+    },
+    {
+      "numero": 2653,
+      "numeroLoja": "261213QM68A1QA",
       "data": "2026-12-13",
       "total": 12.0,
-      "situacao": "Em aberto",
-      "loja": "Shopee",
-      "visto_em": "2026-12-13T15:01:12.089590-03:00",
-      "itens": [
-        {
-          "descricao": "Mouse com fio USB Hoopson MS-035P Preto com LED Vermelho",
-          "codigo": "MS-035P",
-          "quantidade": 1,
-          "valor": 14.91
-        }
-      ]
-    },
-    {
-      "numero": 2648,
-      "numeroLoja": "261213S7Y8KVCQ",
-      "data": "2026-12-13",
-      "total": 12.0,
-      "situacao": "Em aberto",
-      "loja": "Shopee",
-      "visto_em": "2026-12-13T15:01:12.089590-03:00",
-      "itens": [
-        {
-          "descricao": "Mouse com fio USB Hoopson MS-035P Preto com LED Vermelho",
-          "codigo": "MS-035P",
-          "quantidade": 1,
-          "valor": 14.91
-        }
-      ]
-    },
-    {
-      "numero": 2647,
-      "numeroLoja": "261213S5PQB8P1",
-      "data": "2026-12-13",
-      "total": 10.81,
-      "situacao": "Em aberto",
-      "loja": "Shopee",
-      "visto_em": "2026-12-13T15:01:12.089590-03:00",
-      "itens": [
-        {
-          "descricao": "Mouse com fio USB Hoopson MS-035P Preto com LED Vermelho",
-          "codigo": "MS-035P",
-          "quantidade": 1,
-          "valor": 14.91
-        }
-      ]
-    },
-    {
-      "numero": 2646,
-      "numeroLoja": "261213RN8PXE3U",
-      "data": "2026-12-13",
-      "total": 12.0,
-      "situacao": "Em aberto",
-      "loja": "Shopee",
-      "visto_em": "2026-12-13T06:18:14.928072-03:00",
-      "itens": [
-        {
-          "descricao": "Mouse com fio USB Hoopson MS-035P Preto com LED Vermelho",
-          "codigo": "MS-035P",
-          "quantidade": 1,
-          "valor": 14.91
-        }
-      ]
-    },
-    {
-      "numero": 2645,
-      "numeroLoja": "261213R4URXMQA",
-      "data": "2026-12-12",
-      "total": 12.0,
-      "situacao": "Em aberto",
-      "loja": "Shopee",
-      "visto_em": "2026-12-13T06:18:14.928072-03:00",
-      "itens": [
-        {
-          "descricao": "Mouse com fio USB Hoopson MS-035P Preto com LED Vermelho",
-          "codigo": "MS-035P",
-          "quantidade": 1,
-          "valor": 14.91
-        }
-      ]
-    },
-    {
-      "numero": 2644,
-      "numeroLoja": "261213R0B0YH6D",
-      "data": "2026-12-12",
-      "total": 23.99,
       "situacao": "Cancelado",
       "loja": "Shopee",
-      "visto_em": "2026-12-13T06:18:14.928072-03:00",
+      "visto_em": "2026-12-14T06:57:22.225803-03:00",
       "itens": [
         {
           "descricao": "Mouse com fio USB Hoopson MS-035P Preto com LED Vermelho",
           "codigo": "MS-035P",
-          "quantidade": 2,
+          "quantidade": 1,
           "valor": 14.91
         }
       ]
     },
     {
-      "numero": 2643,
-      "numeroLoja": "2000020177719020",
-      "data": "2026-12-12",
-      "total": 33.9,
+      "numero": 2652,
+      "numeroLoja": "261214SQP30T06",
+      "data": "2026-12-13",
+      "total": 12.0,
+      "situacao": "Em aberto",
+      "loja": "Shopee",
+      "visto_em": "2026-12-14T06:57:22.225803-03:00",
+      "itens": [
+        {
+          "descricao": "Mouse com fio USB Hoopson MS-035P Preto com LED Vermelho",
+          "codigo": "MS-035P",
+          "quantidade": 1,
+          "valor": 14.91
+        }
+      ]
+    },
+    {
+      "numero": 2651,
+      "numeroLoja": "2000016631892545",
+      "data": "2026-12-13",
+      "total": 28.9,
       "situacao": "Em aberto",
       "loja": "Mercado Livre — conta VYPS",
-      "visto_em": "2026-12-13T06:18:14.928072-03:00",
+      "visto_em": "2026-12-14T06:57:22.225803-03:00",
       "itens": [
         {
-          "descricao": "Fone de Ouvido com fio P2 Dobrável Knup KP-313 Cor:Branco",
-          "codigo": "KP-313B",
+          "descricao": "Filtro de Linha com 6 Tomadas Fortrek PST101 cabo de 1 Metro",
+          "codigo": "PST-101",
           "quantidade": 1,
-          "valor": 27.91
+          "valor": 28.9
         }
       ]
     },
     {
-      "numero": 2642,
-      "numeroLoja": "261213QVAJKBC4",
-      "data": "2026-12-12",
+      "numero": 2650,
+      "numeroLoja": "261214STA76B44",
+      "data": "2026-12-13",
       "total": 12.0,
       "situacao": "Em aberto",
       "loja": "Shopee",
-      "visto_em": "2026-12-13T06:18:14.928072-03:00",
+      "visto_em": "2026-12-14T06:57:22.225803-03:00",
       "itens": [
         {
           "descricao": "Mouse com fio USB Hoopson MS-035P Preto com LED Vermelho",
@@ -238,42 +194,6 @@
         }
       ]
     },
-    {
-      "numero": 2641,
-      "numeroLoja": "261213QMY6J6H3",
-      "data": "2026-12-12",
-      "total": 10.11,
-      "situacao": "Em aberto",
-      "loja": "Shopee",
-      "visto_em": "2026-12-13T06:18:14.928072-03:00",
-      "itens": [
-        {
-          "descricao": "Mouse com fio USB Hoopson MS-035P Preto com LED Vermelho",
-          "codigo": "MS-035P",
-          "quantidade": 1,
-          "valor": 14.91
-        }
-      ]
-    },
-    {
-      "numero": 2640,
-      "numeroLoja": "261213QF9VANPN",
-      "data": "2026-12-12",
-      "total": 12.0,
-      "situacao": "Em aberto",
-      "loja": "Shopee",
-      "visto_em": "2026-12-12T17:36:09.626929-03:00",
-      "itens": [
-        {
-          "descricao": "Mouse com fio USB Hoopson MS-035P Preto com LED Vermelho",
-          "codigo": "MS-035P",
-          "quantidade": 1,
-          "valor": 14.91
-        }
-      ]
-    }
-  ],
-  "feed": [
     {
       "numero": 2649,
       "numeroLoja": "261214SHUNQ7R2",
@@ -343,23 +263,10 @@
       ]
     }
   ],
+  "feed": [],
   "top_products_today": {
-    "by_quantity": [
-      {
-        "descricao": "Mouse com fio USB Hoopson MS-035P Preto com LED Vermelho",
-        "codigo": "MS-035P",
-        "quantidade": 4,
-        "valor": 59.64
-      }
-    ],
-    "by_value": [
-      {
-        "descricao": "Mouse com fio USB Hoopson MS-035P Preto com LED Vermelho",
-        "codigo": "MS-035P",
-        "quantidade": 4,
-        "valor": 59.64
-      }
-    ]
+    "by_quantity": [],
+    "by_value": []
   },
   "stock": {
     "category": "Câmeras (CFTV)",
@@ -500,10 +407,10 @@
     ],
     "zero_stock_all_products": 85
   },
-  "max_numero": 2649,
+  "max_numero": 2655,
   "last_error": null,
-  "digest": "0026e9e15621f1ed",
-  "poll_count": 119,
+  "digest": "62179805687bcb74",
+  "poll_count": 120,
   "changed": true,
-  "changed_since": "2026-12-13T06:18:10.978173-03:00"
+  "changed_since": "2026-12-13T15:01:07.783059-03:00"
 }
