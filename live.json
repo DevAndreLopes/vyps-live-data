@@ -1,19 +1,33 @@
 {
   "schema_version": 1,
   "source": "Bling API v3 (OAuth2, somente leitura)",
-  "fetched_at": "2026-12-15T04:30:16.980605-03:00",
+  "fetched_at": "2026-12-15T11:11:16.865390-03:00",
   "poll_interval_seconds": 900,
   "today": {
     "date": "2026-12-15",
-    "orders": 0,
-    "total": 0.0,
-    "ticket_medio": null,
+    "orders": 2,
+    "total": 124.95,
+    "ticket_medio": 62.48,
     "atendido": {
       "orders": 0,
       "total": 0.0
     },
-    "by_situacao": {},
-    "by_loja": {}
+    "by_situacao": {
+      "Em aberto": {
+        "orders": 2,
+        "total": 124.95
+      }
+    },
+    "by_loja": {
+      "Mercado Livre — 2ª conta": {
+        "orders": 1,
+        "total": 38.0
+      },
+      "Mercado Livre — conta VYPS": {
+        "orders": 1,
+        "total": 86.95
+      }
+    }
   },
   "yesterday": {
     "date": "2026-12-14",
@@ -51,17 +65,17 @@
   },
   "month_to_date": {
     "period": "2026-12-01..2026-12-15",
-    "orders": 128,
-    "total": 8912.36,
-    "ticket_medio": 69.63,
+    "orders": 130,
+    "total": 9037.31,
+    "ticket_medio": 69.52,
     "atendido": {
       "orders": 108,
       "total": 7193.87
     },
     "by_situacao": {
       "Em aberto": {
-        "orders": 10,
-        "total": 552.03
+        "orders": 12,
+        "total": 676.98
       },
       "Atendido": {
         "orders": 108,
@@ -74,16 +88,16 @@
     },
     "by_loja": {
       "Mercado Livre — 2ª conta": {
-        "orders": 41,
-        "total": 2676.05
+        "orders": 42,
+        "total": 2714.05
+      },
+      "Mercado Livre — conta VYPS": {
+        "orders": 18,
+        "total": 4332.25
       },
       "Shopee": {
         "orders": 68,
         "total": 1790.99
-      },
-      "Mercado Livre — conta VYPS": {
-        "orders": 17,
-        "total": 4245.3
       },
       "Venda direta": {
         "orders": 2,
@@ -92,6 +106,40 @@
     }
   },
   "last_orders": [
+    {
+      "numero": 2664,
+      "numeroLoja": "2000016669489323",
+      "data": "2026-12-15",
+      "total": 38.0,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — 2ª conta",
+      "visto_em": "2026-12-15T11:11:19.598377-03:00",
+      "itens": [
+        {
+          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+          "codigo": "1810",
+          "quantidade": 1,
+          "valor": 38.0
+        }
+      ]
+    },
+    {
+      "numero": 2663,
+      "numeroLoja": "2000016667212999",
+      "data": "2026-12-15",
+      "total": 86.95,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — conta VYPS",
+      "visto_em": "2026-12-15T11:11:19.598377-03:00",
+      "itens": [
+        {
+          "descricao": "Fone de Ouvido Sem Fio Bluetooth ST-129 StarMega Cor:Verde",
+          "codigo": "Verde",
+          "quantidade": 1,
+          "valor": 74.96
+        }
+      ]
+    },
     {
       "numero": 2662,
       "numeroLoja": "2000016662716897",
@@ -227,46 +275,73 @@
           "valor": 129.91
         }
       ]
-    },
+    }
+  ],
+  "feed": [
     {
-      "numero": 2654,
-      "numeroLoja": "2000016637979693",
-      "data": "2026-12-13",
-      "total": 69.91,
-      "situacao": "Atendido",
+      "numero": 2664,
+      "numeroLoja": "2000016669489323",
+      "data": "2026-12-15",
+      "total": 38.0,
+      "situacao": "Em aberto",
       "loja": "Mercado Livre — 2ª conta",
-      "visto_em": "2026-12-14T06:57:22.225803-03:00",
+      "visto_em": "2026-12-15T11:11:19.598377-03:00",
       "itens": [
         {
-          "descricao": "Kit Teclado Mouse com fio Gamer Preto Hoopson TPC-096KP",
-          "codigo": "TPC-096KP",
+          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+          "codigo": "1810",
           "quantidade": 1,
-          "valor": 69.91
+          "valor": 38.0
         }
       ]
     },
     {
-      "numero": 2653,
-      "numeroLoja": "261213QM68A1QA",
-      "data": "2026-12-13",
-      "total": 12.0,
-      "situacao": "Cancelado",
-      "loja": "Shopee",
-      "visto_em": "2026-12-14T06:57:22.225803-03:00",
+      "numero": 2663,
+      "numeroLoja": "2000016667212999",
+      "data": "2026-12-15",
+      "total": 86.95,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — conta VYPS",
+      "visto_em": "2026-12-15T11:11:19.598377-03:00",
       "itens": [
         {
-          "descricao": "Mouse com fio USB Hoopson MS-035P Preto com LED Vermelho",
-          "codigo": "MS-035P",
+          "descricao": "Fone de Ouvido Sem Fio Bluetooth ST-129 StarMega Cor:Verde",
+          "codigo": "Verde",
           "quantidade": 1,
-          "valor": 14.91
+          "valor": 74.96
         }
       ]
     }
   ],
-  "feed": [],
   "top_products_today": {
-    "by_quantity": [],
-    "by_value": []
+    "by_quantity": [
+      {
+        "descricao": "Fone de Ouvido Sem Fio Bluetooth ST-129 StarMega Cor:Verde",
+        "codigo": "Verde",
+        "quantidade": 1,
+        "valor": 74.96
+      },
+      {
+        "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+        "codigo": "1810",
+        "quantidade": 1,
+        "valor": 38.0
+      }
+    ],
+    "by_value": [
+      {
+        "descricao": "Fone de Ouvido Sem Fio Bluetooth ST-129 StarMega Cor:Verde",
+        "codigo": "Verde",
+        "quantidade": 1,
+        "valor": 74.96
+      },
+      {
+        "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+        "codigo": "1810",
+        "quantidade": 1,
+        "valor": 38.0
+      }
+    ]
   },
   "stock": {
     "category": "Câmeras (CFTV)",
@@ -405,12 +480,12 @@
         "saldo": 1
       }
     ],
-    "zero_stock_all_products": 85
+    "zero_stock_all_products": 86
   },
-  "max_numero": 2662,
+  "max_numero": 2664,
   "last_error": null,
-  "digest": "2ca616840b130986",
-  "poll_count": 121,
+  "digest": "df1d4d15c5661658",
+  "poll_count": 122,
   "changed": true,
-  "changed_since": "2026-12-14T06:57:17.762298-03:00"
+  "changed_since": "2026-12-15T04:30:16.980605-03:00"
 }
