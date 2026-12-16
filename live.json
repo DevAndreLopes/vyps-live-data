@@ -1,27 +1,43 @@
 {
   "schema_version": 1,
   "source": "Bling API v3 (OAuth2, somente leitura)",
-  "fetched_at": "2026-12-16T11:29:25.549858-03:00",
+  "fetched_at": "2026-12-16T19:18:38.698158-03:00",
   "poll_interval_seconds": 900,
   "today": {
     "date": "2026-12-16",
-    "orders": 1,
-    "total": 47.99,
-    "ticket_medio": 47.99,
+    "orders": 5,
+    "total": 2742.99,
+    "ticket_medio": 548.6,
     "atendido": {
-      "orders": 0,
-      "total": 0.0
+      "orders": 2,
+      "total": 129.1
     },
     "by_situacao": {
+      "Atendido": {
+        "orders": 2,
+        "total": 129.1
+      },
       "Em aberto": {
+        "orders": 2,
+        "total": 525.99
+      },
+      "Cancelado": {
         "orders": 1,
-        "total": 47.99
+        "total": 2087.9
       }
     },
     "by_loja": {
       "Mercado Livre — 2ª conta": {
+        "orders": 2,
+        "total": 85.99
+      },
+      "Mercado Livre — conta VYPS": {
+        "orders": 2,
+        "total": 569.1
+      },
+      "Shopee": {
         "orders": 1,
-        "total": 47.99
+        "total": 2087.9
       }
     }
   },
@@ -31,21 +47,21 @@
     "total": 428.05,
     "ticket_medio": 26.75,
     "atendido": {
-      "orders": 3,
-      "total": 171.35
+      "orders": 8,
+      "total": 292.75
     },
     "by_situacao": {
       "Cancelado": {
         "orders": 6,
         "total": 71.41
       },
-      "Em aberto": {
-        "orders": 7,
-        "total": 185.29
-      },
       "Atendido": {
-        "orders": 3,
-        "total": 171.35
+        "orders": 8,
+        "total": 292.75
+      },
+      "Em aberto": {
+        "orders": 2,
+        "total": 63.89
       }
     },
     "by_loja": {
@@ -65,39 +81,39 @@
   },
   "month_to_date": {
     "period": "2026-12-01..2026-12-16",
-    "orders": 145,
-    "total": 9388.4,
-    "ticket_medio": 64.75,
+    "orders": 149,
+    "total": 12083.4,
+    "ticket_medio": 81.1,
     "atendido": {
-      "orders": 116,
-      "total": 7664.73
+      "orders": 126,
+      "total": 8052.04
     },
     "by_situacao": {
+      "Atendido": {
+        "orders": 126,
+        "total": 8052.04
+      },
       "Em aberto": {
-        "orders": 13,
-        "total": 485.8
+        "orders": 6,
+        "total": 705.59
       },
       "Cancelado": {
-        "orders": 16,
-        "total": 1237.87
-      },
-      "Atendido": {
-        "orders": 116,
-        "total": 7664.73
+        "orders": 17,
+        "total": 3325.77
       }
     },
     "by_loja": {
       "Mercado Livre — 2ª conta": {
-        "orders": 46,
-        "total": 2921.02
-      },
-      "Shopee": {
-        "orders": 78,
-        "total": 1909.22
+        "orders": 47,
+        "total": 2959.02
       },
       "Mercado Livre — conta VYPS": {
-        "orders": 19,
-        "total": 4358.14
+        "orders": 21,
+        "total": 4927.24
+      },
+      "Shopee": {
+        "orders": 79,
+        "total": 3997.12
       },
       "Venda direta": {
         "orders": 2,
@@ -106,6 +122,74 @@
     }
   },
   "last_orders": [
+    {
+      "numero": 2683,
+      "numeroLoja": "2000020261681678",
+      "data": "2026-12-16",
+      "total": 38.0,
+      "situacao": "Atendido",
+      "loja": "Mercado Livre — 2ª conta",
+      "visto_em": "2026-12-16T19:18:41.712855-03:00",
+      "itens": [
+        {
+          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+          "codigo": "1810",
+          "quantidade": 1,
+          "valor": 38.0
+        }
+      ]
+    },
+    {
+      "numero": 2682,
+      "numeroLoja": "2000016696397737",
+      "data": "2026-12-16",
+      "total": 478.0,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — conta VYPS",
+      "visto_em": "2026-12-16T19:18:41.712855-03:00",
+      "itens": [
+        {
+          "descricao": "NVR Gravador de Video 8 canais Hikvision DS-7108NI-Q1/M",
+          "codigo": "DS-7108NI-Q1",
+          "quantidade": 1,
+          "valor": 498.0
+        }
+      ]
+    },
+    {
+      "numero": 2681,
+      "numeroLoja": "2612161J4W2NT4",
+      "data": "2026-12-16",
+      "total": 2087.9,
+      "situacao": "Cancelado",
+      "loja": "Shopee",
+      "visto_em": "2026-12-16T19:18:41.712855-03:00",
+      "itens": [
+        {
+          "descricao": "Caixa de Som Bluetooth Boombox Plus 200W AIWA BBS-01-LBL 30h",
+          "codigo": "AWS-BBS-01-LBL",
+          "quantidade": 1,
+          "valor": 2299.91
+        }
+      ]
+    },
+    {
+      "numero": 2680,
+      "numeroLoja": "2000020261009182",
+      "data": "2026-12-16",
+      "total": 91.1,
+      "situacao": "Atendido",
+      "loja": "Mercado Livre — conta VYPS",
+      "visto_em": "2026-12-16T19:18:41.712855-03:00",
+      "itens": [
+        {
+          "descricao": "Gabinete Office Fortrek GO12 Compact",
+          "codigo": "85738",
+          "quantidade": 1,
+          "valor": 95.89
+        }
+      ]
+    },
     {
       "numero": 2679,
       "numeroLoja": "2000016693284849",
@@ -162,7 +246,7 @@
       "numeroLoja": "26121629U0NTV2",
       "data": "2026-12-15",
       "total": 12.0,
-      "situacao": "Em aberto",
+      "situacao": "Atendido",
       "loja": "Shopee",
       "visto_em": "2026-12-16T00:06:24.020634-03:00",
       "itens": [
@@ -179,7 +263,7 @@
       "numeroLoja": "26121624WTY5CS",
       "data": "2026-12-15",
       "total": 11.41,
-      "situacao": "Em aberto",
+      "situacao": "Atendido",
       "loja": "Shopee",
       "visto_em": "2026-12-16T00:06:24.020634-03:00",
       "itens": [
@@ -207,77 +291,77 @@
           "valor": 14.91
         }
       ]
-    },
-    {
-      "numero": 2673,
-      "numeroLoja": "26121623HGVB73",
-      "data": "2026-12-15",
-      "total": 12.0,
-      "situacao": "Em aberto",
-      "loja": "Shopee",
-      "visto_em": "2026-12-16T00:06:24.020634-03:00",
-      "itens": [
-        {
-          "descricao": "Mouse com fio USB Hoopson MS-035P Preto com LED Vermelho",
-          "codigo": "MS-035P",
-          "quantidade": 1,
-          "valor": 14.91
-        }
-      ]
-    },
-    {
-      "numero": 2672,
-      "numeroLoja": "261215VCK97YS0",
-      "data": "2026-12-15",
-      "total": 12.0,
-      "situacao": "Cancelado",
-      "loja": "Shopee",
-      "visto_em": "2026-12-16T00:06:24.020634-03:00",
-      "itens": [
-        {
-          "descricao": "Mouse com fio USB Hoopson MS-035P Preto com LED Vermelho",
-          "codigo": "MS-035P",
-          "quantidade": 1,
-          "valor": 14.91
-        }
-      ]
-    },
-    {
-      "numero": 2671,
-      "numeroLoja": "2612161S10YW0A",
-      "data": "2026-12-15",
-      "total": 11.41,
-      "situacao": "Atendido",
-      "loja": "Shopee",
-      "visto_em": "2026-12-16T00:06:24.020634-03:00",
-      "itens": [
-        {
-          "descricao": "Mouse com fio USB Hoopson MS-035P Preto com LED Vermelho",
-          "codigo": "MS-035P",
-          "quantidade": 1,
-          "valor": 14.91
-        }
-      ]
-    },
-    {
-      "numero": 2670,
-      "numeroLoja": "2000016674014717",
-      "data": "2026-12-15",
-      "total": 25.89,
-      "situacao": "Em aberto",
-      "loja": "Mercado Livre — conta VYPS",
-      "visto_em": "2026-12-16T00:06:24.020634-03:00",
-      "itens": [
-        {
-          "descricao": "Mouse Sem Fio USB Office Hoopson MS-037W",
-          "codigo": "MS-037W",
-          "quantidade": 1,
-          "valor": 25.89
-        }
-      ]
     }
   ],
   "feed": [
+    {
+      "numero": 2683,
+      "numeroLoja": "2000020261681678",
+      "data": "2026-12-16",
+      "total": 38.0,
+      "situacao": "Atendido",
+      "loja": "Mercado Livre — 2ª conta",
+      "visto_em": "2026-12-16T19:18:41.712855-03:00",
+      "itens": [
+        {
+          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+          "codigo": "1810",
+          "quantidade": 1,
+          "valor": 38.0
+        }
+      ]
+    },
+    {
+      "numero": 2682,
+      "numeroLoja": "2000016696397737",
+      "data": "2026-12-16",
+      "total": 478.0,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — conta VYPS",
+      "visto_em": "2026-12-16T19:18:41.712855-03:00",
+      "itens": [
+        {
+          "descricao": "NVR Gravador de Video 8 canais Hikvision DS-7108NI-Q1/M",
+          "codigo": "DS-7108NI-Q1",
+          "quantidade": 1,
+          "valor": 498.0
+        }
+      ]
+    },
+    {
+      "numero": 2681,
+      "numeroLoja": "2612161J4W2NT4",
+      "data": "2026-12-16",
+      "total": 2087.9,
+      "situacao": "Cancelado",
+      "loja": "Shopee",
+      "visto_em": "2026-12-16T19:18:41.712855-03:00",
+      "itens": [
+        {
+          "descricao": "Caixa de Som Bluetooth Boombox Plus 200W AIWA BBS-01-LBL 30h",
+          "codigo": "AWS-BBS-01-LBL",
+          "quantidade": 1,
+          "valor": 2299.91
+        }
+      ]
+    },
+    {
+      "numero": 2680,
+      "numeroLoja": "2000020261009182",
+      "data": "2026-12-16",
+      "total": 91.1,
+      "situacao": "Atendido",
+      "loja": "Mercado Livre — conta VYPS",
+      "visto_em": "2026-12-16T19:18:41.712855-03:00",
+      "itens": [
+        {
+          "descricao": "Gabinete Office Fortrek GO12 Compact",
+          "codigo": "85738",
+          "quantidade": 1,
+          "valor": 95.89
+        }
+      ]
+    },
     {
       "numero": 2679,
       "numeroLoja": "2000016693284849",
@@ -301,16 +385,52 @@
       {
         "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
         "codigo": "1810",
+        "quantidade": 2,
+        "valor": 76.0
+      },
+      {
+        "descricao": "Caixa de Som Bluetooth Boombox Plus 200W AIWA BBS-01-LBL 30h",
+        "codigo": "AWS-BBS-01-LBL",
         "quantidade": 1,
-        "valor": 38.0
+        "valor": 2299.91
+      },
+      {
+        "descricao": "NVR Gravador de Video 8 canais Hikvision DS-7108NI-Q1/M",
+        "codigo": "DS-7108NI-Q1",
+        "quantidade": 1,
+        "valor": 498.0
+      },
+      {
+        "descricao": "Gabinete Office Fortrek GO12 Compact",
+        "codigo": "85738",
+        "quantidade": 1,
+        "valor": 95.89
       }
     ],
     "by_value": [
       {
+        "descricao": "Caixa de Som Bluetooth Boombox Plus 200W AIWA BBS-01-LBL 30h",
+        "codigo": "AWS-BBS-01-LBL",
+        "quantidade": 1,
+        "valor": 2299.91
+      },
+      {
+        "descricao": "NVR Gravador de Video 8 canais Hikvision DS-7108NI-Q1/M",
+        "codigo": "DS-7108NI-Q1",
+        "quantidade": 1,
+        "valor": 498.0
+      },
+      {
+        "descricao": "Gabinete Office Fortrek GO12 Compact",
+        "codigo": "85738",
+        "quantidade": 1,
+        "valor": 95.89
+      },
+      {
         "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
         "codigo": "1810",
-        "quantidade": 1,
-        "valor": 38.0
+        "quantidade": 2,
+        "valor": 76.0
       }
     ]
   },
@@ -436,7 +556,7 @@
         "nome": "NVR Gravador de Video 8 canais Hikvision DS-7108NI-Q1/M",
         "codigo": "DS-7108NI-Q1",
         "preco": 799.91,
-        "saldo": 3
+        "saldo": 2
       },
       {
         "nome": "NVR Gravador de Vídeo em Rede com IA Avigilon AINVR-VAL-12TB",
@@ -453,10 +573,10 @@
     ],
     "zero_stock_all_products": 86
   },
-  "max_numero": 2679,
+  "max_numero": 2683,
   "last_error": null,
-  "digest": "bf2353da3734fbe8",
-  "poll_count": 124,
+  "digest": "41dab6c67ea2853d",
+  "poll_count": 125,
   "changed": true,
-  "changed_since": "2026-12-16T00:06:19.932870-03:00"
+  "changed_since": "2026-12-16T11:29:25.549858-03:00"
 }
