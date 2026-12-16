@@ -1,103 +1,93 @@
 {
   "schema_version": 1,
   "source": "Bling API v3 (OAuth2, somente leitura)",
-  "fetched_at": "2026-12-15T11:11:16.865390-03:00",
+  "fetched_at": "2026-12-16T00:06:19.932870-03:00",
   "poll_interval_seconds": 900,
   "today": {
-    "date": "2026-12-15",
-    "orders": 2,
-    "total": 124.95,
-    "ticket_medio": 62.48,
+    "date": "2026-12-16",
+    "orders": 0,
+    "total": 0.0,
+    "ticket_medio": null,
     "atendido": {
       "orders": 0,
       "total": 0.0
     },
-    "by_situacao": {
-      "Em aberto": {
-        "orders": 2,
-        "total": 124.95
-      }
-    },
-    "by_loja": {
-      "Mercado Livre — 2ª conta": {
-        "orders": 1,
-        "total": 38.0
-      },
-      "Mercado Livre — conta VYPS": {
-        "orders": 1,
-        "total": 86.95
-      }
-    }
+    "by_situacao": {},
+    "by_loja": {}
   },
   "yesterday": {
-    "date": "2026-12-14",
-    "orders": 7,
-    "total": 109.51,
-    "ticket_medio": 15.64,
+    "date": "2026-12-15",
+    "orders": 16,
+    "total": 428.05,
+    "ticket_medio": 26.75,
     "atendido": {
-      "orders": 1,
-      "total": 12.0
+      "orders": 3,
+      "total": 171.35
     },
     "by_situacao": {
+      "Cancelado": {
+        "orders": 6,
+        "total": 71.41
+      },
       "Em aberto": {
-        "orders": 4,
-        "total": 74.0
+        "orders": 7,
+        "total": 185.29
       },
       "Atendido": {
-        "orders": 1,
-        "total": 12.0
-      },
-      "Cancelado": {
-        "orders": 2,
-        "total": 23.51
+        "orders": 3,
+        "total": 171.35
       }
     },
     "by_loja": {
-      "Mercado Livre — 2ª conta": {
-        "orders": 1,
-        "total": 38.0
-      },
       "Shopee": {
-        "orders": 6,
-        "total": 71.51
+        "orders": 10,
+        "total": 118.23
+      },
+      "Mercado Livre — conta VYPS": {
+        "orders": 2,
+        "total": 112.84
+      },
+      "Mercado Livre — 2ª conta": {
+        "orders": 4,
+        "total": 196.98
       }
     }
   },
   "month_to_date": {
-    "period": "2026-12-01..2026-12-15",
-    "orders": 130,
-    "total": 9037.31,
-    "ticket_medio": 69.52,
+    "period": "2026-12-01..2026-12-16",
+    "orders": 144,
+    "total": 9340.41,
+    "ticket_medio": 64.86,
     "atendido": {
-      "orders": 108,
-      "total": 7193.87
+      "orders": 116,
+      "total": 7664.73
     },
     "by_situacao": {
+      "Cancelado": {
+        "orders": 16,
+        "total": 1237.87
+      },
       "Em aberto": {
         "orders": 12,
-        "total": 676.98
+        "total": 437.81
       },
       "Atendido": {
-        "orders": 108,
-        "total": 7193.87
-      },
-      "Cancelado": {
-        "orders": 10,
-        "total": 1166.46
+        "orders": 116,
+        "total": 7664.73
       }
     },
     "by_loja": {
-      "Mercado Livre — 2ª conta": {
-        "orders": 42,
-        "total": 2714.05
+      "Shopee": {
+        "orders": 78,
+        "total": 1909.22
       },
       "Mercado Livre — conta VYPS": {
-        "orders": 18,
-        "total": 4332.25
+        "orders": 19,
+        "total": 4358.14
       },
-      "Shopee": {
-        "orders": 68,
-        "total": 1790.99
+      "Mercado Livre — 2ª conta": {
+        "orders": 45,
+        "total": 2873.03
       },
       "Venda direta": {
         "orders": 2,
@@ -107,64 +97,30 @@
   },
   "last_orders": [
     {
-      "numero": 2664,
-      "numeroLoja": "2000016669489323",
+      "numero": 2678,
+      "numeroLoja": "261215W06XKXX1",
       "data": "2026-12-15",
-      "total": 38.0,
-      "situacao": "Em aberto",
-      "loja": "Mercado Livre — 2ª conta",
-      "visto_em": "2026-12-15T11:11:19.598377-03:00",
+      "total": 12.0,
+      "situacao": "Cancelado",
+      "loja": "Shopee",
+      "visto_em": "2026-12-16T00:06:24.020634-03:00",
       "itens": [
         {
-          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
-          "codigo": "1810",
+          "descricao": "Mouse com fio USB Hoopson MS-035P Preto com LED Vermelho",
+          "codigo": "MS-035P",
           "quantidade": 1,
-          "valor": 38.0
+          "valor": 14.91
         }
       ]
     },
     {
-      "numero": 2663,
-      "numeroLoja": "2000016667212999",
+      "numero": 2677,
+      "numeroLoja": "261215W0612208",
       "data": "2026-12-15",
-      "total": 86.95,
-      "situacao": "Em aberto",
-      "loja": "Mercado Livre — conta VYPS",
-      "visto_em": "2026-12-15T11:11:19.598377-03:00",
-      "itens": [
-        {
-          "descricao": "Fone de Ouvido Sem Fio Bluetooth ST-129 StarMega Cor:Verde",
-          "codigo": "Verde",
-          "quantidade": 1,
-          "valor": 74.96
-        }
-      ]
-    },
-    {
-      "numero": 2662,
-      "numeroLoja": "2000016662716897",
-      "data": "2026-12-14",
-      "total": 38.0,
-      "situacao": "Em aberto",
-      "loja": "Mercado Livre — 2ª conta",
-      "visto_em": "2026-12-15T04:30:19.831231-03:00",
-      "itens": [
-        {
-          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
-          "codigo": "1810",
-          "quantidade": 1,
-          "valor": 38.0
-        }
-      ]
-    },
-    {
-      "numero": 2661,
-      "numeroLoja": "261215VUVQG30V",
-      "data": "2026-12-14",
       "total": 12.0,
-      "situacao": "Em aberto",
+      "situacao": "Cancelado",
       "loja": "Shopee",
-      "visto_em": "2026-12-15T04:30:19.831231-03:00",
+      "visto_em": "2026-12-16T00:06:24.020634-03:00",
       "itens": [
         {
           "descricao": "Mouse com fio USB Hoopson MS-035P Preto com LED Vermelho",
@@ -175,13 +131,13 @@
       ]
     },
     {
-      "numero": 2660,
-      "numeroLoja": "261215VMN2H1YS",
-      "data": "2026-12-14",
+      "numero": 2676,
+      "numeroLoja": "26121629U0NTV2",
+      "data": "2026-12-15",
       "total": 12.0,
       "situacao": "Em aberto",
       "loja": "Shopee",
-      "visto_em": "2026-12-15T04:30:19.831231-03:00",
+      "visto_em": "2026-12-16T00:06:24.020634-03:00",
       "itens": [
         {
           "descricao": "Mouse com fio USB Hoopson MS-035P Preto com LED Vermelho",
@@ -192,13 +148,13 @@
       ]
     },
     {
-      "numero": 2659,
-      "numeroLoja": "261215VF6QKG7E",
-      "data": "2026-12-14",
-      "total": 12.0,
+      "numero": 2675,
+      "numeroLoja": "26121624WTY5CS",
+      "data": "2026-12-15",
+      "total": 11.41,
       "situacao": "Em aberto",
       "loja": "Shopee",
-      "visto_em": "2026-12-15T04:30:19.831231-03:00",
+      "visto_em": "2026-12-16T00:06:24.020634-03:00",
       "itens": [
         {
           "descricao": "Mouse com fio USB Hoopson MS-035P Preto com LED Vermelho",
@@ -209,13 +165,64 @@
       ]
     },
     {
-      "numero": 2658,
-      "numeroLoja": "261215V7SYJ3R3",
-      "data": "2026-12-14",
+      "numero": 2674,
+      "numeroLoja": "26121624HBDM3M",
+      "data": "2026-12-15",
+      "total": 11.41,
+      "situacao": "Cancelado",
+      "loja": "Shopee",
+      "visto_em": "2026-12-16T00:06:24.020634-03:00",
+      "itens": [
+        {
+          "descricao": "Mouse com fio USB Hoopson MS-035P Preto com LED Vermelho",
+          "codigo": "MS-035P",
+          "quantidade": 1,
+          "valor": 14.91
+        }
+      ]
+    },
+    {
+      "numero": 2673,
+      "numeroLoja": "26121623HGVB73",
+      "data": "2026-12-15",
       "total": 12.0,
+      "situacao": "Em aberto",
+      "loja": "Shopee",
+      "visto_em": "2026-12-16T00:06:24.020634-03:00",
+      "itens": [
+        {
+          "descricao": "Mouse com fio USB Hoopson MS-035P Preto com LED Vermelho",
+          "codigo": "MS-035P",
+          "quantidade": 1,
+          "valor": 14.91
+        }
+      ]
+    },
+    {
+      "numero": 2672,
+      "numeroLoja": "261215VCK97YS0",
+      "data": "2026-12-15",
+      "total": 12.0,
+      "situacao": "Cancelado",
+      "loja": "Shopee",
+      "visto_em": "2026-12-16T00:06:24.020634-03:00",
+      "itens": [
+        {
+          "descricao": "Mouse com fio USB Hoopson MS-035P Preto com LED Vermelho",
+          "codigo": "MS-035P",
+          "quantidade": 1,
+          "valor": 14.91
+        }
+      ]
+    },
+    {
+      "numero": 2671,
+      "numeroLoja": "2612161S10YW0A",
+      "data": "2026-12-15",
+      "total": 11.41,
       "situacao": "Atendido",
       "loja": "Shopee",
-      "visto_em": "2026-12-15T04:30:19.831231-03:00",
+      "visto_em": "2026-12-16T00:06:24.020634-03:00",
       "itens": [
         {
           "descricao": "Mouse com fio USB Hoopson MS-035P Preto com LED Vermelho",
@@ -226,30 +233,30 @@
       ]
     },
     {
-      "numero": 2657,
-      "numeroLoja": "261214SHTQ70V3",
-      "data": "2026-12-14",
-      "total": 11.51,
-      "situacao": "Cancelado",
-      "loja": "Shopee",
-      "visto_em": "2026-12-15T04:30:19.831231-03:00",
+      "numero": 2670,
+      "numeroLoja": "2000016674014717",
+      "data": "2026-12-15",
+      "total": 25.89,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — conta VYPS",
+      "visto_em": "2026-12-16T00:06:24.020634-03:00",
       "itens": [
         {
-          "descricao": "Mouse com fio USB Hoopson MS-035P Preto com LED Vermelho",
-          "codigo": "MS-035P",
+          "descricao": "Mouse Sem Fio USB Office Hoopson MS-037W",
+          "codigo": "MS-037W",
           "quantidade": 1,
-          "valor": 14.91
+          "valor": 25.89
         }
       ]
     },
     {
-      "numero": 2656,
-      "numeroLoja": "261213S7WURB7U",
-      "data": "2026-12-14",
+      "numero": 2669,
+      "numeroLoja": "261214V0SGGTF8",
+      "data": "2026-12-15",
       "total": 12.0,
       "situacao": "Cancelado",
       "loja": "Shopee",
-      "visto_em": "2026-12-15T04:30:19.831231-03:00",
+      "visto_em": "2026-12-16T00:06:24.020634-03:00",
       "itens": [
         {
           "descricao": "Mouse com fio USB Hoopson MS-035P Preto com LED Vermelho",
@@ -258,90 +265,12 @@
           "valor": 14.91
         }
       ]
-    },
-    {
-      "numero": 2655,
-      "numeroLoja": "2000016638509717",
-      "data": "2026-12-13",
-      "total": 129.91,
-      "situacao": "Em aberto",
-      "loja": "Mercado Livre — 2ª conta",
-      "visto_em": "2026-12-14T06:57:22.225803-03:00",
-      "itens": [
-        {
-          "descricao": "Kit 2 Controle Joystick Gamepad Bluetooth Video Game R8 GP05",
-          "codigo": "GP05-2",
-          "quantidade": 1,
-          "valor": 129.91
-        }
-      ]
     }
   ],
-  "feed": [
-    {
-      "numero": 2664,
-      "numeroLoja": "2000016669489323",
-      "data": "2026-12-15",
-      "total": 38.0,
-      "situacao": "Em aberto",
-      "loja": "Mercado Livre — 2ª conta",
-      "visto_em": "2026-12-15T11:11:19.598377-03:00",
-      "itens": [
-        {
-          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
-          "codigo": "1810",
-          "quantidade": 1,
-          "valor": 38.0
-        }
-      ]
-    },
-    {
-      "numero": 2663,
-      "numeroLoja": "2000016667212999",
-      "data": "2026-12-15",
-      "total": 86.95,
-      "situacao": "Em aberto",
-      "loja": "Mercado Livre — conta VYPS",
-      "visto_em": "2026-12-15T11:11:19.598377-03:00",
-      "itens": [
-        {
-          "descricao": "Fone de Ouvido Sem Fio Bluetooth ST-129 StarMega Cor:Verde",
-          "codigo": "Verde",
-          "quantidade": 1,
-          "valor": 74.96
-        }
-      ]
-    }
-  ],
+  "feed": [],
   "top_products_today": {
-    "by_quantity": [
-      {
-        "descricao": "Fone de Ouvido Sem Fio Bluetooth ST-129 StarMega Cor:Verde",
-        "codigo": "Verde",
-        "quantidade": 1,
-        "valor": 74.96
-      },
-      {
-        "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
-        "codigo": "1810",
-        "quantidade": 1,
-        "valor": 38.0
-      }
-    ],
-    "by_value": [
-      {
-        "descricao": "Fone de Ouvido Sem Fio Bluetooth ST-129 StarMega Cor:Verde",
-        "codigo": "Verde",
-        "quantidade": 1,
-        "valor": 74.96
-      },
-      {
-        "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
-        "codigo": "1810",
-        "quantidade": 1,
-        "valor": 38.0
-      }
-    ]
+    "by_quantity": [],
+    "by_value": []
   },
   "stock": {
     "category": "Câmeras (CFTV)",
@@ -482,10 +411,10 @@
     ],
     "zero_stock_all_products": 86
   },
-  "max_numero": 2664,
+  "max_numero": 2678,
   "last_error": null,
-  "digest": "df1d4d15c5661658",
-  "poll_count": 122,
+  "digest": "920844b4fdbd2e24",
+  "poll_count": 123,
   "changed": true,
-  "changed_since": "2026-12-15T04:30:16.980605-03:00"
+  "changed_since": "2026-12-15T11:11:16.865390-03:00"
 }
