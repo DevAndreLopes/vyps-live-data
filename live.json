@@ -1,19 +1,29 @@
 {
   "schema_version": 1,
   "source": "Bling API v3 (OAuth2, somente leitura)",
-  "fetched_at": "2026-12-16T00:06:19.932870-03:00",
+  "fetched_at": "2026-12-16T11:29:25.549858-03:00",
   "poll_interval_seconds": 900,
   "today": {
     "date": "2026-12-16",
-    "orders": 0,
-    "total": 0.0,
-    "ticket_medio": null,
+    "orders": 1,
+    "total": 47.99,
+    "ticket_medio": 47.99,
     "atendido": {
       "orders": 0,
       "total": 0.0
     },
-    "by_situacao": {},
-    "by_loja": {}
+    "by_situacao": {
+      "Em aberto": {
+        "orders": 1,
+        "total": 47.99
+      }
+    },
+    "by_loja": {
+      "Mercado Livre — 2ª conta": {
+        "orders": 1,
+        "total": 47.99
+      }
+    }
   },
   "yesterday": {
     "date": "2026-12-15",
@@ -55,21 +65,21 @@
   },
   "month_to_date": {
     "period": "2026-12-01..2026-12-16",
-    "orders": 144,
-    "total": 9340.41,
-    "ticket_medio": 64.86,
+    "orders": 145,
+    "total": 9388.4,
+    "ticket_medio": 64.75,
     "atendido": {
       "orders": 116,
       "total": 7664.73
     },
     "by_situacao": {
+      "Em aberto": {
+        "orders": 13,
+        "total": 485.8
+      },
       "Cancelado": {
         "orders": 16,
         "total": 1237.87
-      },
-      "Em aberto": {
-        "orders": 12,
-        "total": 437.81
       },
       "Atendido": {
         "orders": 116,
@@ -77,6 +87,10 @@
       }
     },
     "by_loja": {
+      "Mercado Livre — 2ª conta": {
+        "orders": 46,
+        "total": 2921.02
+      },
       "Shopee": {
         "orders": 78,
         "total": 1909.22
@@ -85,10 +99,6 @@
         "orders": 19,
         "total": 4358.14
       },
-      "Mercado Livre — 2ª conta": {
-        "orders": 45,
-        "total": 2873.03
-      },
       "Venda direta": {
         "orders": 2,
         "total": 200.02
@@ -96,6 +106,23 @@
     }
   },
   "last_orders": [
+    {
+      "numero": 2679,
+      "numeroLoja": "2000016693284849",
+      "data": "2026-12-16",
+      "total": 47.99,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — 2ª conta",
+      "visto_em": "2026-12-16T11:29:29.600234-03:00",
+      "itens": [
+        {
+          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+          "codigo": "1810",
+          "quantidade": 1,
+          "valor": 38.0
+        }
+      ]
+    },
     {
       "numero": 2678,
       "numeroLoja": "261215W06XKXX1",
@@ -248,29 +275,44 @@
           "valor": 25.89
         }
       ]
-    },
+    }
+  ],
+  "feed": [
     {
-      "numero": 2669,
-      "numeroLoja": "261214V0SGGTF8",
-      "data": "2026-12-15",
-      "total": 12.0,
-      "situacao": "Cancelado",
-      "loja": "Shopee",
-      "visto_em": "2026-12-16T00:06:24.020634-03:00",
+      "numero": 2679,
+      "numeroLoja": "2000016693284849",
+      "data": "2026-12-16",
+      "total": 47.99,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — 2ª conta",
+      "visto_em": "2026-12-16T11:29:29.600234-03:00",
       "itens": [
         {
-          "descricao": "Mouse com fio USB Hoopson MS-035P Preto com LED Vermelho",
-          "codigo": "MS-035P",
+          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+          "codigo": "1810",
           "quantidade": 1,
-          "valor": 14.91
+          "valor": 38.0
         }
       ]
     }
   ],
-  "feed": [],
   "top_products_today": {
-    "by_quantity": [],
-    "by_value": []
+    "by_quantity": [
+      {
+        "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+        "codigo": "1810",
+        "quantidade": 1,
+        "valor": 38.0
+      }
+    ],
+    "by_value": [
+      {
+        "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+        "codigo": "1810",
+        "quantidade": 1,
+        "valor": 38.0
+      }
+    ]
   },
   "stock": {
     "category": "Câmeras (CFTV)",
@@ -411,10 +453,10 @@
     ],
     "zero_stock_all_products": 86
   },
-  "max_numero": 2678,
+  "max_numero": 2679,
   "last_error": null,
-  "digest": "920844b4fdbd2e24",
-  "poll_count": 123,
+  "digest": "bf2353da3734fbe8",
+  "poll_count": 124,
   "changed": true,
-  "changed_since": "2026-12-15T11:11:16.865390-03:00"
+  "changed_since": "2026-12-16T00:06:19.932870-03:00"
 }
