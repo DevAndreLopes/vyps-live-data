@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
   "source": "Bling API v3 (OAuth2, somente leitura)",
-  "fetched_at": "2026-12-16T19:18:38.698158-03:00",
+  "fetched_at": "2026-12-16T23:34:18.599553-03:00",
   "poll_interval_seconds": 900,
   "today": {
     "date": "2026-12-16",
-    "orders": 5,
-    "total": 2742.99,
-    "ticket_medio": 548.6,
+    "orders": 10,
+    "total": 4728.91,
+    "ticket_medio": 472.89,
     "atendido": {
       "orders": 2,
       "total": 129.1
     },
     "by_situacao": {
+      "Em aberto": {
+        "orders": 7,
+        "total": 2511.91
+      },
       "Atendido": {
         "orders": 2,
         "total": 129.1
-      },
-      "Em aberto": {
-        "orders": 2,
-        "total": 525.99
       },
       "Cancelado": {
         "orders": 1,
@@ -27,13 +27,13 @@
       }
     },
     "by_loja": {
-      "Mercado Livre — 2ª conta": {
-        "orders": 2,
-        "total": 85.99
-      },
       "Mercado Livre — conta VYPS": {
-        "orders": 2,
-        "total": 569.1
+        "orders": 5,
+        "total": 1605.02
+      },
+      "Mercado Livre — 2ª conta": {
+        "orders": 4,
+        "total": 1035.99
       },
       "Shopee": {
         "orders": 1,
@@ -81,21 +81,21 @@
   },
   "month_to_date": {
     "period": "2026-12-01..2026-12-16",
-    "orders": 149,
-    "total": 12083.4,
-    "ticket_medio": 81.1,
+    "orders": 154,
+    "total": 14069.32,
+    "ticket_medio": 91.36,
     "atendido": {
       "orders": 126,
       "total": 8052.04
     },
     "by_situacao": {
+      "Em aberto": {
+        "orders": 11,
+        "total": 2691.51
+      },
       "Atendido": {
         "orders": 126,
         "total": 8052.04
-      },
-      "Em aberto": {
-        "orders": 6,
-        "total": 705.59
       },
       "Cancelado": {
         "orders": 17,
@@ -103,13 +103,13 @@
       }
     },
     "by_loja": {
-      "Mercado Livre — 2ª conta": {
-        "orders": 47,
-        "total": 2959.02
-      },
       "Mercado Livre — conta VYPS": {
-        "orders": 21,
-        "total": 4927.24
+        "orders": 24,
+        "total": 5963.16
+      },
+      "Mercado Livre — 2ª conta": {
+        "orders": 49,
+        "total": 3909.02
       },
       "Shopee": {
         "orders": 79,
@@ -122,6 +122,91 @@
     }
   },
   "last_orders": [
+    {
+      "numero": 2688,
+      "numeroLoja": "2000020277013850",
+      "data": "2026-12-16",
+      "total": 91.1,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — conta VYPS",
+      "visto_em": "2026-12-16T23:34:22.952408-03:00",
+      "itens": [
+        {
+          "descricao": "Gabinete Office Fortrek GO12 Compact",
+          "codigo": "85738",
+          "quantidade": 1,
+          "valor": 95.89
+        }
+      ]
+    },
+    {
+      "numero": 2687,
+      "numeroLoja": "2000016710175681",
+      "data": "2026-12-16",
+      "total": 54.91,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — conta VYPS",
+      "visto_em": "2026-12-16T23:34:22.952408-03:00",
+      "itens": [
+        {
+          "descricao": "Filtro de Linha com 6 Tomadas Fortrek PST101 cabo de 1 Metro",
+          "codigo": "PST-101",
+          "quantidade": 2,
+          "valor": 28.9
+        }
+      ]
+    },
+    {
+      "numero": 2686,
+      "numeroLoja": "2000016707897797",
+      "data": "2026-12-16",
+      "total": 456.0,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — 2ª conta",
+      "visto_em": "2026-12-16T23:34:22.952408-03:00",
+      "itens": [
+        {
+          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+          "codigo": "1810",
+          "quantidade": 12,
+          "valor": 38.0
+        }
+      ]
+    },
+    {
+      "numero": 2685,
+      "numeroLoja": "2000016707879833",
+      "data": "2026-12-16",
+      "total": 494.0,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — 2ª conta",
+      "visto_em": "2026-12-16T23:34:22.952408-03:00",
+      "itens": [
+        {
+          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+          "codigo": "1810",
+          "quantidade": 13,
+          "valor": 38.0
+        }
+      ]
+    },
+    {
+      "numero": 2684,
+      "numeroLoja": "2000020273063926",
+      "data": "2026-12-16",
+      "total": 889.91,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — conta VYPS",
+      "visto_em": "2026-12-16T23:34:22.952408-03:00",
+      "itens": [
+        {
+          "descricao": "Caixa de Som Boombox AIWA 50W Bluetooth IPX5 AWS-BBS-02-A",
+          "codigo": "AWS-BBS-02-A",
+          "quantidade": 1,
+          "valor": 889.91
+        }
+      ]
+    },
     {
       "numero": 2683,
       "numeroLoja": "2000020261681678",
@@ -206,94 +291,94 @@
           "valor": 38.0
         }
       ]
-    },
-    {
-      "numero": 2678,
-      "numeroLoja": "261215W06XKXX1",
-      "data": "2026-12-15",
-      "total": 12.0,
-      "situacao": "Cancelado",
-      "loja": "Shopee",
-      "visto_em": "2026-12-16T00:06:24.020634-03:00",
-      "itens": [
-        {
-          "descricao": "Mouse com fio USB Hoopson MS-035P Preto com LED Vermelho",
-          "codigo": "MS-035P",
-          "quantidade": 1,
-          "valor": 14.91
-        }
-      ]
-    },
-    {
-      "numero": 2677,
-      "numeroLoja": "261215W0612208",
-      "data": "2026-12-15",
-      "total": 12.0,
-      "situacao": "Cancelado",
-      "loja": "Shopee",
-      "visto_em": "2026-12-16T00:06:24.020634-03:00",
-      "itens": [
-        {
-          "descricao": "Mouse com fio USB Hoopson MS-035P Preto com LED Vermelho",
-          "codigo": "MS-035P",
-          "quantidade": 1,
-          "valor": 14.91
-        }
-      ]
-    },
-    {
-      "numero": 2676,
-      "numeroLoja": "26121629U0NTV2",
-      "data": "2026-12-15",
-      "total": 12.0,
-      "situacao": "Atendido",
-      "loja": "Shopee",
-      "visto_em": "2026-12-16T00:06:24.020634-03:00",
-      "itens": [
-        {
-          "descricao": "Mouse com fio USB Hoopson MS-035P Preto com LED Vermelho",
-          "codigo": "MS-035P",
-          "quantidade": 1,
-          "valor": 14.91
-        }
-      ]
-    },
-    {
-      "numero": 2675,
-      "numeroLoja": "26121624WTY5CS",
-      "data": "2026-12-15",
-      "total": 11.41,
-      "situacao": "Atendido",
-      "loja": "Shopee",
-      "visto_em": "2026-12-16T00:06:24.020634-03:00",
-      "itens": [
-        {
-          "descricao": "Mouse com fio USB Hoopson MS-035P Preto com LED Vermelho",
-          "codigo": "MS-035P",
-          "quantidade": 1,
-          "valor": 14.91
-        }
-      ]
-    },
-    {
-      "numero": 2674,
-      "numeroLoja": "26121624HBDM3M",
-      "data": "2026-12-15",
-      "total": 11.41,
-      "situacao": "Cancelado",
-      "loja": "Shopee",
-      "visto_em": "2026-12-16T00:06:24.020634-03:00",
-      "itens": [
-        {
-          "descricao": "Mouse com fio USB Hoopson MS-035P Preto com LED Vermelho",
-          "codigo": "MS-035P",
-          "quantidade": 1,
-          "valor": 14.91
-        }
-      ]
     }
   ],
   "feed": [
+    {
+      "numero": 2688,
+      "numeroLoja": "2000020277013850",
+      "data": "2026-12-16",
+      "total": 91.1,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — conta VYPS",
+      "visto_em": "2026-12-16T23:34:22.952408-03:00",
+      "itens": [
+        {
+          "descricao": "Gabinete Office Fortrek GO12 Compact",
+          "codigo": "85738",
+          "quantidade": 1,
+          "valor": 95.89
+        }
+      ]
+    },
+    {
+      "numero": 2687,
+      "numeroLoja": "2000016710175681",
+      "data": "2026-12-16",
+      "total": 54.91,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — conta VYPS",
+      "visto_em": "2026-12-16T23:34:22.952408-03:00",
+      "itens": [
+        {
+          "descricao": "Filtro de Linha com 6 Tomadas Fortrek PST101 cabo de 1 Metro",
+          "codigo": "PST-101",
+          "quantidade": 2,
+          "valor": 28.9
+        }
+      ]
+    },
+    {
+      "numero": 2686,
+      "numeroLoja": "2000016707897797",
+      "data": "2026-12-16",
+      "total": 456.0,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — 2ª conta",
+      "visto_em": "2026-12-16T23:34:22.952408-03:00",
+      "itens": [
+        {
+          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+          "codigo": "1810",
+          "quantidade": 12,
+          "valor": 38.0
+        }
+      ]
+    },
+    {
+      "numero": 2685,
+      "numeroLoja": "2000016707879833",
+      "data": "2026-12-16",
+      "total": 494.0,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — 2ª conta",
+      "visto_em": "2026-12-16T23:34:22.952408-03:00",
+      "itens": [
+        {
+          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+          "codigo": "1810",
+          "quantidade": 13,
+          "valor": 38.0
+        }
+      ]
+    },
+    {
+      "numero": 2684,
+      "numeroLoja": "2000020273063926",
+      "data": "2026-12-16",
+      "total": 889.91,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — conta VYPS",
+      "visto_em": "2026-12-16T23:34:22.952408-03:00",
+      "itens": [
+        {
+          "descricao": "Caixa de Som Boombox AIWA 50W Bluetooth IPX5 AWS-BBS-02-A",
+          "codigo": "AWS-BBS-02-A",
+          "quantidade": 1,
+          "valor": 889.91
+        }
+      ]
+    },
     {
       "numero": 2683,
       "numeroLoja": "2000020261681678",
@@ -385,8 +470,20 @@
       {
         "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
         "codigo": "1810",
+        "quantidade": 27,
+        "valor": 1026.0
+      },
+      {
+        "descricao": "Gabinete Office Fortrek GO12 Compact",
+        "codigo": "85738",
         "quantidade": 2,
-        "valor": 76.0
+        "valor": 191.78
+      },
+      {
+        "descricao": "Filtro de Linha com 6 Tomadas Fortrek PST101 cabo de 1 Metro",
+        "codigo": "PST-101",
+        "quantidade": 2,
+        "valor": 57.8
       },
       {
         "descricao": "Caixa de Som Bluetooth Boombox Plus 200W AIWA BBS-01-LBL 30h",
@@ -395,16 +492,10 @@
         "valor": 2299.91
       },
       {
-        "descricao": "NVR Gravador de Video 8 canais Hikvision DS-7108NI-Q1/M",
-        "codigo": "DS-7108NI-Q1",
+        "descricao": "Caixa de Som Boombox AIWA 50W Bluetooth IPX5 AWS-BBS-02-A",
+        "codigo": "AWS-BBS-02-A",
         "quantidade": 1,
-        "valor": 498.0
-      },
-      {
-        "descricao": "Gabinete Office Fortrek GO12 Compact",
-        "codigo": "85738",
-        "quantidade": 1,
-        "valor": 95.89
+        "valor": 889.91
       }
     ],
     "by_value": [
@@ -415,6 +506,18 @@
         "valor": 2299.91
       },
       {
+        "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+        "codigo": "1810",
+        "quantidade": 27,
+        "valor": 1026.0
+      },
+      {
+        "descricao": "Caixa de Som Boombox AIWA 50W Bluetooth IPX5 AWS-BBS-02-A",
+        "codigo": "AWS-BBS-02-A",
+        "quantidade": 1,
+        "valor": 889.91
+      },
+      {
         "descricao": "NVR Gravador de Video 8 canais Hikvision DS-7108NI-Q1/M",
         "codigo": "DS-7108NI-Q1",
         "quantidade": 1,
@@ -423,14 +526,8 @@
       {
         "descricao": "Gabinete Office Fortrek GO12 Compact",
         "codigo": "85738",
-        "quantidade": 1,
-        "valor": 95.89
-      },
-      {
-        "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
-        "codigo": "1810",
         "quantidade": 2,
-        "valor": 76.0
+        "valor": 191.78
       }
     ]
   },
@@ -571,12 +668,12 @@
         "saldo": 1
       }
     ],
-    "zero_stock_all_products": 86
+    "zero_stock_all_products": 87
   },
-  "max_numero": 2683,
+  "max_numero": 2688,
   "last_error": null,
-  "digest": "41dab6c67ea2853d",
-  "poll_count": 125,
+  "digest": "b3aeaa35f3da18fb",
+  "poll_count": 126,
   "changed": true,
-  "changed_since": "2026-12-16T11:29:25.549858-03:00"
+  "changed_since": "2026-12-16T19:18:38.698158-03:00"
 }
