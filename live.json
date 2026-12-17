@@ -1,19 +1,33 @@
 {
   "schema_version": 1,
   "source": "Bling API v3 (OAuth2, somente leitura)",
-  "fetched_at": "2026-12-17T05:56:00.136316-03:00",
+  "fetched_at": "2026-12-17T12:43:21.761667-03:00",
   "poll_interval_seconds": 900,
   "today": {
     "date": "2026-12-17",
-    "orders": 0,
-    "total": 0.0,
-    "ticket_medio": null,
+    "orders": 3,
+    "total": 952.9,
+    "ticket_medio": 317.63,
     "atendido": {
       "orders": 0,
       "total": 0.0
     },
-    "by_situacao": {},
-    "by_loja": {}
+    "by_situacao": {
+      "Em aberto": {
+        "orders": 3,
+        "total": 952.9
+      }
+    },
+    "by_loja": {
+      "Mercado Livre — conta VYPS": {
+        "orders": 1,
+        "total": 54.91
+      },
+      "Mercado Livre — 2ª conta": {
+        "orders": 2,
+        "total": 897.99
+      }
+    }
   },
   "yesterday": {
     "date": "2026-12-16",
@@ -55,21 +69,21 @@
   },
   "month_to_date": {
     "period": "2026-12-01..2026-12-17",
-    "orders": 155,
-    "total": 14081.32,
-    "ticket_medio": 90.85,
+    "orders": 158,
+    "total": 15034.22,
+    "ticket_medio": 95.15,
     "atendido": {
       "orders": 126,
       "total": 8052.04
     },
     "by_situacao": {
+      "Em aberto": {
+        "orders": 14,
+        "total": 3644.41
+      },
       "Cancelado": {
         "orders": 18,
         "total": 3337.77
-      },
-      "Em aberto": {
-        "orders": 11,
-        "total": 2691.51
       },
       "Atendido": {
         "orders": 126,
@@ -77,17 +91,17 @@
       }
     },
     "by_loja": {
+      "Mercado Livre — conta VYPS": {
+        "orders": 25,
+        "total": 6018.07
+      },
+      "Mercado Livre — 2ª conta": {
+        "orders": 51,
+        "total": 4807.01
+      },
       "Shopee": {
         "orders": 80,
         "total": 4009.12
-      },
-      "Mercado Livre — conta VYPS": {
-        "orders": 24,
-        "total": 5963.16
-      },
-      "Mercado Livre — 2ª conta": {
-        "orders": 49,
-        "total": 3909.02
       },
       "Venda direta": {
         "orders": 2,
@@ -96,6 +110,57 @@
     }
   },
   "last_orders": [
+    {
+      "numero": 2692,
+      "numeroLoja": "2000016700576613",
+      "data": "2026-12-17",
+      "total": 54.91,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — conta VYPS",
+      "visto_em": "2026-12-17T12:43:25.906693-03:00",
+      "itens": [
+        {
+          "descricao": "Filtro de Linha com 6 Tomadas Fortrek PST101 cabo de 1 Metro",
+          "codigo": "PST-101",
+          "quantidade": 2,
+          "valor": 28.9
+        }
+      ]
+    },
+    {
+      "numero": 2691,
+      "numeroLoja": "2000016716186081",
+      "data": "2026-12-17",
+      "total": 38.0,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — 2ª conta",
+      "visto_em": "2026-12-17T12:43:25.906693-03:00",
+      "itens": [
+        {
+          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+          "codigo": "1810",
+          "quantidade": 1,
+          "valor": 38.0
+        }
+      ]
+    },
+    {
+      "numero": 2690,
+      "numeroLoja": "2000020283054252",
+      "data": "2026-12-17",
+      "total": 859.99,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — 2ª conta",
+      "visto_em": "2026-12-17T12:43:25.906693-03:00",
+      "itens": [
+        {
+          "descricao": "Camera IP Dome Hikvision 4MP Acusense 2.8 DS-2CD2143G2-LIS2U",
+          "codigo": "DS-2CD2143G2-LIS2U",
+          "quantidade": 1,
+          "valor": 859.99
+        }
+      ]
+    },
     {
       "numero": 2689,
       "numeroLoja": "2612162J55WWSP",
@@ -214,63 +279,102 @@
           "valor": 38.0
         }
       ]
-    },
+    }
+  ],
+  "feed": [
     {
-      "numero": 2682,
-      "numeroLoja": "2000016696397737",
-      "data": "2026-12-16",
-      "total": 478.0,
+      "numero": 2692,
+      "numeroLoja": "2000016700576613",
+      "data": "2026-12-17",
+      "total": 54.91,
       "situacao": "Em aberto",
       "loja": "Mercado Livre — conta VYPS",
-      "visto_em": "2026-12-16T19:18:41.712855-03:00",
+      "visto_em": "2026-12-17T12:43:25.906693-03:00",
       "itens": [
         {
-          "descricao": "NVR Gravador de Video 8 canais Hikvision DS-7108NI-Q1/M",
-          "codigo": "DS-7108NI-Q1",
-          "quantidade": 1,
-          "valor": 498.0
+          "descricao": "Filtro de Linha com 6 Tomadas Fortrek PST101 cabo de 1 Metro",
+          "codigo": "PST-101",
+          "quantidade": 2,
+          "valor": 28.9
         }
       ]
     },
     {
-      "numero": 2681,
-      "numeroLoja": "2612161J4W2NT4",
-      "data": "2026-12-16",
-      "total": 2087.9,
-      "situacao": "Cancelado",
-      "loja": "Shopee",
-      "visto_em": "2026-12-16T19:18:41.712855-03:00",
+      "numero": 2691,
+      "numeroLoja": "2000016716186081",
+      "data": "2026-12-17",
+      "total": 38.0,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — 2ª conta",
+      "visto_em": "2026-12-17T12:43:25.906693-03:00",
       "itens": [
         {
-          "descricao": "Caixa de Som Bluetooth Boombox Plus 200W AIWA BBS-01-LBL 30h",
-          "codigo": "AWS-BBS-01-LBL",
+          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+          "codigo": "1810",
           "quantidade": 1,
-          "valor": 2299.91
+          "valor": 38.0
         }
       ]
     },
     {
-      "numero": 2680,
-      "numeroLoja": "2000020261009182",
-      "data": "2026-12-16",
-      "total": 91.1,
-      "situacao": "Atendido",
-      "loja": "Mercado Livre — conta VYPS",
-      "visto_em": "2026-12-16T19:18:41.712855-03:00",
+      "numero": 2690,
+      "numeroLoja": "2000020283054252",
+      "data": "2026-12-17",
+      "total": 859.99,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — 2ª conta",
+      "visto_em": "2026-12-17T12:43:25.906693-03:00",
       "itens": [
         {
-          "descricao": "Gabinete Office Fortrek GO12 Compact",
-          "codigo": "85738",
+          "descricao": "Camera IP Dome Hikvision 4MP Acusense 2.8 DS-2CD2143G2-LIS2U",
+          "codigo": "DS-2CD2143G2-LIS2U",
           "quantidade": 1,
-          "valor": 95.89
+          "valor": 859.99
         }
       ]
     }
   ],
-  "feed": [],
   "top_products_today": {
-    "by_quantity": [],
-    "by_value": []
+    "by_quantity": [
+      {
+        "descricao": "Filtro de Linha com 6 Tomadas Fortrek PST101 cabo de 1 Metro",
+        "codigo": "PST-101",
+        "quantidade": 2,
+        "valor": 57.8
+      },
+      {
+        "descricao": "Camera IP Dome Hikvision 4MP Acusense 2.8 DS-2CD2143G2-LIS2U",
+        "codigo": "DS-2CD2143G2-LIS2U",
+        "quantidade": 1,
+        "valor": 859.99
+      },
+      {
+        "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+        "codigo": "1810",
+        "quantidade": 1,
+        "valor": 38.0
+      }
+    ],
+    "by_value": [
+      {
+        "descricao": "Camera IP Dome Hikvision 4MP Acusense 2.8 DS-2CD2143G2-LIS2U",
+        "codigo": "DS-2CD2143G2-LIS2U",
+        "quantidade": 1,
+        "valor": 859.99
+      },
+      {
+        "descricao": "Filtro de Linha com 6 Tomadas Fortrek PST101 cabo de 1 Metro",
+        "codigo": "PST-101",
+        "quantidade": 2,
+        "valor": 57.8
+      },
+      {
+        "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+        "codigo": "1810",
+        "quantidade": 1,
+        "valor": 38.0
+      }
+    ]
   },
   "stock": {
     "category": "Câmeras (CFTV)",
@@ -388,7 +492,7 @@
         "nome": "Camera IP Dome Hikvision 4MP Acusense 2.8 DS-2CD2143G2-LIS2U",
         "codigo": "DS-2CD2143G2-LIS2U",
         "preco": 1499.91,
-        "saldo": 2
+        "saldo": 1
       },
       {
         "nome": "NVR Gravador de Video 8 canais Hikvision DS-7108NI-Q1/M",
@@ -411,10 +515,10 @@
     ],
     "zero_stock_all_products": 87
   },
-  "max_numero": 2689,
+  "max_numero": 2692,
   "last_error": null,
-  "digest": "18389ff78171d475",
-  "poll_count": 127,
+  "digest": "8360f7a3b6955c10",
+  "poll_count": 128,
   "changed": true,
-  "changed_since": "2026-12-16T23:34:18.599553-03:00"
+  "changed_since": "2026-12-17T05:56:00.136316-03:00"
 }
