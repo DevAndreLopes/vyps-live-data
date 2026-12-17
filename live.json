@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
   "source": "Bling API v3 (OAuth2, somente leitura)",
-  "fetched_at": "2026-12-17T17:00:05.864076-03:00",
+  "fetched_at": "2026-12-17T20:30:44.459481-03:00",
   "poll_interval_seconds": 900,
   "today": {
     "date": "2026-12-17",
-    "orders": 5,
-    "total": 1043.66,
-    "ticket_medio": 208.73,
+    "orders": 7,
+    "total": 1318.44,
+    "ticket_medio": 188.35,
     "atendido": {
       "orders": 1,
       "total": 14.76
     },
     "by_situacao": {
       "Em aberto": {
-        "orders": 4,
-        "total": 1028.9
+        "orders": 6,
+        "total": 1303.68
       },
       "Atendido": {
         "orders": 1,
@@ -23,17 +23,17 @@
       }
     },
     "by_loja": {
+      "Mercado Livre — conta VYPS": {
+        "orders": 2,
+        "total": 129.87
+      },
       "Mercado Livre — 2ª conta": {
-        "orders": 3,
-        "total": 973.99
+        "orders": 4,
+        "total": 1173.81
       },
       "Shopee": {
         "orders": 1,
         "total": 14.76
-      },
-      "Mercado Livre — conta VYPS": {
-        "orders": 1,
-        "total": 54.91
       }
     }
   },
@@ -77,17 +77,17 @@
   },
   "month_to_date": {
     "period": "2026-12-01..2026-12-17",
-    "orders": 160,
-    "total": 15124.98,
-    "ticket_medio": 94.53,
+    "orders": 162,
+    "total": 15399.76,
+    "ticket_medio": 95.06,
     "atendido": {
       "orders": 135,
       "total": 10572.49
     },
     "by_situacao": {
       "Em aberto": {
-        "orders": 7,
-        "total": 1214.72
+        "orders": 9,
+        "total": 1489.5
       },
       "Atendido": {
         "orders": 135,
@@ -99,17 +99,17 @@
       }
     },
     "by_loja": {
+      "Mercado Livre — conta VYPS": {
+        "orders": 26,
+        "total": 6093.03
+      },
       "Mercado Livre — 2ª conta": {
-        "orders": 52,
-        "total": 4883.01
+        "orders": 53,
+        "total": 5082.83
       },
       "Shopee": {
         "orders": 81,
         "total": 4023.88
-      },
-      "Mercado Livre — conta VYPS": {
-        "orders": 25,
-        "total": 6018.07
       },
       "Venda direta": {
         "orders": 2,
@@ -118,6 +118,46 @@
     }
   },
   "last_orders": [
+    {
+      "numero": 2696,
+      "numeroLoja": "2000016730087977",
+      "data": "2026-12-17",
+      "total": 74.96,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — conta VYPS",
+      "visto_em": "2026-12-17T20:30:48.591960-03:00",
+      "itens": [
+        {
+          "descricao": "Controle Joystick Gamepad Bluetooth para Video Game R8 GP05",
+          "codigo": "GP05",
+          "quantidade": 1,
+          "valor": 74.96
+        }
+      ]
+    },
+    {
+      "numero": 2695,
+      "numeroLoja": "2000016729538871",
+      "data": "2026-12-17",
+      "total": 199.82,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — 2ª conta",
+      "visto_em": "2026-12-17T20:30:48.591960-03:00",
+      "itens": [
+        {
+          "descricao": "Boneco Sonic World Super Grande Coleção 23cm Nintendo Cor:Tails",
+          "codigo": "110T",
+          "quantidade": 1,
+          "valor": 99.91
+        },
+        {
+          "descricao": "Boneco Sonic World Super Grande Coleção 23cm Nintendo Cor:Sonic",
+          "codigo": "110S",
+          "quantidade": 1,
+          "valor": 99.91
+        }
+      ]
+    },
     {
       "numero": 2694,
       "numeroLoja": "2000016721874225",
@@ -253,43 +293,49 @@
           "valor": 28.9
         }
       ]
-    },
-    {
-      "numero": 2686,
-      "numeroLoja": "2000016707897797",
-      "data": "2026-12-16",
-      "total": 456.0,
-      "situacao": "Atendido",
-      "loja": "Mercado Livre — 2ª conta",
-      "visto_em": "2026-12-16T23:34:22.952408-03:00",
-      "itens": [
-        {
-          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
-          "codigo": "1810",
-          "quantidade": 12,
-          "valor": 38.0
-        }
-      ]
-    },
-    {
-      "numero": 2685,
-      "numeroLoja": "2000016707879833",
-      "data": "2026-12-16",
-      "total": 494.0,
-      "situacao": "Atendido",
-      "loja": "Mercado Livre — 2ª conta",
-      "visto_em": "2026-12-16T23:34:22.952408-03:00",
-      "itens": [
-        {
-          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
-          "codigo": "1810",
-          "quantidade": 13,
-          "valor": 38.0
-        }
-      ]
     }
   ],
   "feed": [
+    {
+      "numero": 2696,
+      "numeroLoja": "2000016730087977",
+      "data": "2026-12-17",
+      "total": 74.96,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — conta VYPS",
+      "visto_em": "2026-12-17T20:30:48.591960-03:00",
+      "itens": [
+        {
+          "descricao": "Controle Joystick Gamepad Bluetooth para Video Game R8 GP05",
+          "codigo": "GP05",
+          "quantidade": 1,
+          "valor": 74.96
+        }
+      ]
+    },
+    {
+      "numero": 2695,
+      "numeroLoja": "2000016729538871",
+      "data": "2026-12-17",
+      "total": 199.82,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — 2ª conta",
+      "visto_em": "2026-12-17T20:30:48.591960-03:00",
+      "itens": [
+        {
+          "descricao": "Boneco Sonic World Super Grande Coleção 23cm Nintendo Cor:Tails",
+          "codigo": "110T",
+          "quantidade": 1,
+          "valor": 99.91
+        },
+        {
+          "descricao": "Boneco Sonic World Super Grande Coleção 23cm Nintendo Cor:Sonic",
+          "codigo": "110S",
+          "quantidade": 1,
+          "valor": 99.91
+        }
+      ]
+    },
     {
       "numero": 2694,
       "numeroLoja": "2000016721874225",
@@ -397,10 +443,16 @@
         "valor": 859.99
       },
       {
-        "descricao": "Mouse com fio USB Hoopson MS-035P Preto com LED Vermelho",
-        "codigo": "MS-035P",
+        "descricao": "Boneco Sonic World Super Grande Coleção 23cm Nintendo Cor:Tails",
+        "codigo": "110T",
         "quantidade": 1,
-        "valor": 14.91
+        "valor": 99.91
+      },
+      {
+        "descricao": "Boneco Sonic World Super Grande Coleção 23cm Nintendo Cor:Sonic",
+        "codigo": "110S",
+        "quantidade": 1,
+        "valor": 99.91
       }
     ],
     "by_value": [
@@ -417,16 +469,22 @@
         "valor": 114.0
       },
       {
-        "descricao": "Filtro de Linha com 6 Tomadas Fortrek PST101 cabo de 1 Metro",
-        "codigo": "PST-101",
-        "quantidade": 2,
-        "valor": 57.8
+        "descricao": "Boneco Sonic World Super Grande Coleção 23cm Nintendo Cor:Tails",
+        "codigo": "110T",
+        "quantidade": 1,
+        "valor": 99.91
       },
       {
-        "descricao": "Mouse com fio USB Hoopson MS-035P Preto com LED Vermelho",
-        "codigo": "MS-035P",
+        "descricao": "Boneco Sonic World Super Grande Coleção 23cm Nintendo Cor:Sonic",
+        "codigo": "110S",
         "quantidade": 1,
-        "valor": 14.91
+        "valor": 99.91
+      },
+      {
+        "descricao": "Controle Joystick Gamepad Bluetooth para Video Game R8 GP05",
+        "codigo": "GP05",
+        "quantidade": 1,
+        "valor": 74.96
       }
     ]
   },
@@ -567,12 +625,12 @@
         "saldo": 1
       }
     ],
-    "zero_stock_all_products": 87
+    "zero_stock_all_products": 86
   },
-  "max_numero": 2694,
+  "max_numero": 2696,
   "last_error": null,
-  "digest": "50ab9e5e97c3b75f",
-  "poll_count": 129,
+  "digest": "4d4ee7b6697909b5",
+  "poll_count": 130,
   "changed": true,
-  "changed_since": "2026-12-17T12:43:21.761667-03:00"
+  "changed_since": "2026-12-17T17:00:05.864076-03:00"
 }
