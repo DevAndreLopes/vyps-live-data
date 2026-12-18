@@ -1,9 +1,21 @@
 {
   "schema_version": 1,
   "source": "Bling API v3 (OAuth2, somente leitura)",
-  "fetched_at": "2026-12-17T23:39:20.110984-03:00",
+  "fetched_at": "2026-12-18T05:51:36.134736-03:00",
   "poll_interval_seconds": 900,
   "today": {
+    "date": "2026-12-18",
+    "orders": 0,
+    "total": 0.0,
+    "ticket_medio": null,
+    "atendido": {
+      "orders": 0,
+      "total": 0.0
+    },
+    "by_situacao": {},
+    "by_loja": {}
+  },
+  "yesterday": {
     "date": "2026-12-17",
     "orders": 7,
     "total": 1318.44,
@@ -37,46 +49,8 @@
       }
     }
   },
-  "yesterday": {
-    "date": "2026-12-16",
-    "orders": 11,
-    "total": 4740.91,
-    "ticket_medio": 430.99,
-    "atendido": {
-      "orders": 7,
-      "total": 2495.0
-    },
-    "by_situacao": {
-      "Cancelado": {
-        "orders": 2,
-        "total": 2099.9
-      },
-      "Em aberto": {
-        "orders": 2,
-        "total": 146.01
-      },
-      "Atendido": {
-        "orders": 7,
-        "total": 2495.0
-      }
-    },
-    "by_loja": {
-      "Shopee": {
-        "orders": 2,
-        "total": 2099.9
-      },
-      "Mercado Livre — conta VYPS": {
-        "orders": 5,
-        "total": 1605.02
-      },
-      "Mercado Livre — 2ª conta": {
-        "orders": 4,
-        "total": 1035.99
-      }
-    }
-  },
   "month_to_date": {
-    "period": "2026-12-01..2026-12-17",
+    "period": "2026-12-01..2026-12-18",
     "orders": 162,
     "total": 15399.76,
     "ticket_medio": 95.06,
@@ -295,198 +269,10 @@
       ]
     }
   ],
-  "feed": [
-    {
-      "numero": 2696,
-      "numeroLoja": "2000016730087977",
-      "data": "2026-12-17",
-      "total": 74.96,
-      "situacao": "Em aberto",
-      "loja": "Mercado Livre — conta VYPS",
-      "visto_em": "2026-12-17T20:30:48.591960-03:00",
-      "itens": [
-        {
-          "descricao": "Controle Joystick Gamepad Bluetooth para Video Game R8 GP05",
-          "codigo": "GP05",
-          "quantidade": 1,
-          "valor": 74.96
-        }
-      ]
-    },
-    {
-      "numero": 2695,
-      "numeroLoja": "2000016729538871",
-      "data": "2026-12-17",
-      "total": 199.82,
-      "situacao": "Em aberto",
-      "loja": "Mercado Livre — 2ª conta",
-      "visto_em": "2026-12-17T20:30:48.591960-03:00",
-      "itens": [
-        {
-          "descricao": "Boneco Sonic World Super Grande Coleção 23cm Nintendo Cor:Tails",
-          "codigo": "110T",
-          "quantidade": 1,
-          "valor": 99.91
-        },
-        {
-          "descricao": "Boneco Sonic World Super Grande Coleção 23cm Nintendo Cor:Sonic",
-          "codigo": "110S",
-          "quantidade": 1,
-          "valor": 99.91
-        }
-      ]
-    },
-    {
-      "numero": 2694,
-      "numeroLoja": "2000016721874225",
-      "data": "2026-12-17",
-      "total": 76.0,
-      "situacao": "Em aberto",
-      "loja": "Mercado Livre — 2ª conta",
-      "visto_em": "2026-12-17T17:00:10.363959-03:00",
-      "itens": [
-        {
-          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
-          "codigo": "1810",
-          "quantidade": 2,
-          "valor": 38.0
-        }
-      ]
-    },
-    {
-      "numero": 2693,
-      "numeroLoja": "2612176EFNPHV2",
-      "data": "2026-12-17",
-      "total": 14.76,
-      "situacao": "Atendido",
-      "loja": "Shopee",
-      "visto_em": "2026-12-17T17:00:10.363959-03:00",
-      "itens": [
-        {
-          "descricao": "Mouse com fio USB Hoopson MS-035P Preto com LED Vermelho",
-          "codigo": "MS-035P",
-          "quantidade": 1,
-          "valor": 14.91
-        }
-      ]
-    },
-    {
-      "numero": 2692,
-      "numeroLoja": "2000016700576613",
-      "data": "2026-12-17",
-      "total": 54.91,
-      "situacao": "Em aberto",
-      "loja": "Mercado Livre — conta VYPS",
-      "visto_em": "2026-12-17T12:43:25.906693-03:00",
-      "itens": [
-        {
-          "descricao": "Filtro de Linha com 6 Tomadas Fortrek PST101 cabo de 1 Metro",
-          "codigo": "PST-101",
-          "quantidade": 2,
-          "valor": 28.9
-        }
-      ]
-    },
-    {
-      "numero": 2691,
-      "numeroLoja": "2000016716186081",
-      "data": "2026-12-17",
-      "total": 38.0,
-      "situacao": "Em aberto",
-      "loja": "Mercado Livre — 2ª conta",
-      "visto_em": "2026-12-17T12:43:25.906693-03:00",
-      "itens": [
-        {
-          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
-          "codigo": "1810",
-          "quantidade": 1,
-          "valor": 38.0
-        }
-      ]
-    },
-    {
-      "numero": 2690,
-      "numeroLoja": "2000020283054252",
-      "data": "2026-12-17",
-      "total": 859.99,
-      "situacao": "Em aberto",
-      "loja": "Mercado Livre — 2ª conta",
-      "visto_em": "2026-12-17T12:43:25.906693-03:00",
-      "itens": [
-        {
-          "descricao": "Camera IP Dome Hikvision 4MP Acusense 2.8 DS-2CD2143G2-LIS2U",
-          "codigo": "DS-2CD2143G2-LIS2U",
-          "quantidade": 1,
-          "valor": 859.99
-        }
-      ]
-    }
-  ],
+  "feed": [],
   "top_products_today": {
-    "by_quantity": [
-      {
-        "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
-        "codigo": "1810",
-        "quantidade": 3,
-        "valor": 114.0
-      },
-      {
-        "descricao": "Filtro de Linha com 6 Tomadas Fortrek PST101 cabo de 1 Metro",
-        "codigo": "PST-101",
-        "quantidade": 2,
-        "valor": 57.8
-      },
-      {
-        "descricao": "Camera IP Dome Hikvision 4MP Acusense 2.8 DS-2CD2143G2-LIS2U",
-        "codigo": "DS-2CD2143G2-LIS2U",
-        "quantidade": 1,
-        "valor": 859.99
-      },
-      {
-        "descricao": "Boneco Sonic World Super Grande Coleção 23cm Nintendo Cor:Tails",
-        "codigo": "110T",
-        "quantidade": 1,
-        "valor": 99.91
-      },
-      {
-        "descricao": "Boneco Sonic World Super Grande Coleção 23cm Nintendo Cor:Sonic",
-        "codigo": "110S",
-        "quantidade": 1,
-        "valor": 99.91
-      }
-    ],
-    "by_value": [
-      {
-        "descricao": "Camera IP Dome Hikvision 4MP Acusense 2.8 DS-2CD2143G2-LIS2U",
-        "codigo": "DS-2CD2143G2-LIS2U",
-        "quantidade": 1,
-        "valor": 859.99
-      },
-      {
-        "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
-        "codigo": "1810",
-        "quantidade": 3,
-        "valor": 114.0
-      },
-      {
-        "descricao": "Boneco Sonic World Super Grande Coleção 23cm Nintendo Cor:Tails",
-        "codigo": "110T",
-        "quantidade": 1,
-        "valor": 99.91
-      },
-      {
-        "descricao": "Boneco Sonic World Super Grande Coleção 23cm Nintendo Cor:Sonic",
-        "codigo": "110S",
-        "quantidade": 1,
-        "valor": 99.91
-      },
-      {
-        "descricao": "Controle Joystick Gamepad Bluetooth para Video Game R8 GP05",
-        "codigo": "GP05",
-        "quantidade": 1,
-        "valor": 74.96
-      }
-    ]
+    "by_quantity": [],
+    "by_value": []
   },
   "stock": {
     "category": "Câmeras (CFTV)",
@@ -629,8 +415,8 @@
   },
   "max_numero": 2696,
   "last_error": null,
-  "digest": "4d4ee7b6697909b5",
-  "poll_count": 131,
-  "changed": false,
-  "changed_since": null
+  "digest": "09b84a38a94807df",
+  "poll_count": 132,
+  "changed": true,
+  "changed_since": "2026-12-17T23:39:20.110984-03:00"
 }
