@@ -1,19 +1,33 @@
 {
   "schema_version": 1,
   "source": "Bling API v3 (OAuth2, somente leitura)",
-  "fetched_at": "2026-12-18T05:51:36.134736-03:00",
+  "fetched_at": "2026-12-18T12:41:05.536096-03:00",
   "poll_interval_seconds": 900,
   "today": {
     "date": "2026-12-18",
-    "orders": 0,
-    "total": 0.0,
-    "ticket_medio": null,
+    "orders": 3,
+    "total": 126.39,
+    "ticket_medio": 42.13,
     "atendido": {
       "orders": 0,
       "total": 0.0
     },
-    "by_situacao": {},
-    "by_loja": {}
+    "by_situacao": {
+      "Em aberto": {
+        "orders": 3,
+        "total": 126.39
+      }
+    },
+    "by_loja": {
+      "Mercado Livre — 2ª conta": {
+        "orders": 2,
+        "total": 87.99
+      },
+      "Mercado Livre — conta VYPS": {
+        "orders": 1,
+        "total": 38.4
+      }
+    }
   },
   "yesterday": {
     "date": "2026-12-17",
@@ -21,17 +35,17 @@
     "total": 1318.44,
     "ticket_medio": 188.35,
     "atendido": {
-      "orders": 1,
-      "total": 14.76
+      "orders": 5,
+      "total": 1063.71
     },
     "by_situacao": {
-      "Em aberto": {
-        "orders": 6,
-        "total": 1303.68
-      },
       "Atendido": {
-        "orders": 1,
-        "total": 14.76
+        "orders": 5,
+        "total": 1063.71
+      },
+      "Em aberto": {
+        "orders": 2,
+        "total": 254.73
       }
     },
     "by_loja": {
@@ -51,21 +65,21 @@
   },
   "month_to_date": {
     "period": "2026-12-01..2026-12-18",
-    "orders": 162,
-    "total": 15399.76,
-    "ticket_medio": 95.06,
+    "orders": 165,
+    "total": 15526.15,
+    "ticket_medio": 94.1,
     "atendido": {
-      "orders": 135,
-      "total": 10572.49
+      "orders": 140,
+      "total": 11712.54
     },
     "by_situacao": {
       "Em aberto": {
-        "orders": 9,
-        "total": 1489.5
+        "orders": 7,
+        "total": 475.84
       },
       "Atendido": {
-        "orders": 135,
-        "total": 10572.49
+        "orders": 140,
+        "total": 11712.54
       },
       "Cancelado": {
         "orders": 18,
@@ -73,13 +87,13 @@
       }
     },
     "by_loja": {
-      "Mercado Livre — conta VYPS": {
-        "orders": 26,
-        "total": 6093.03
-      },
       "Mercado Livre — 2ª conta": {
-        "orders": 53,
-        "total": 5082.83
+        "orders": 55,
+        "total": 5170.82
+      },
+      "Mercado Livre — conta VYPS": {
+        "orders": 27,
+        "total": 6131.43
       },
       "Shopee": {
         "orders": 81,
@@ -93,11 +107,62 @@
   },
   "last_orders": [
     {
+      "numero": 2699,
+      "numeroLoja": "2000020309526476",
+      "data": "2026-12-18",
+      "total": 49.99,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — 2ª conta",
+      "visto_em": "2026-12-18T12:41:09.704204-03:00",
+      "itens": [
+        {
+          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+          "codigo": "1810",
+          "quantidade": 1,
+          "valor": 38.0
+        }
+      ]
+    },
+    {
+      "numero": 2698,
+      "numeroLoja": "2000016739346267",
+      "data": "2026-12-18",
+      "total": 38.4,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — conta VYPS",
+      "visto_em": "2026-12-18T12:41:09.704204-03:00",
+      "itens": [
+        {
+          "descricao": "Fone de Ouvido com fio P2 Dobrável Knup KP-313 Cor:Branco",
+          "codigo": "KP-313B",
+          "quantidade": 1,
+          "valor": 28.41
+        }
+      ]
+    },
+    {
+      "numero": 2697,
+      "numeroLoja": "2000016738350665",
+      "data": "2026-12-18",
+      "total": 38.0,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — 2ª conta",
+      "visto_em": "2026-12-18T12:41:09.704204-03:00",
+      "itens": [
+        {
+          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+          "codigo": "1810",
+          "quantidade": 1,
+          "valor": 38.0
+        }
+      ]
+    },
+    {
       "numero": 2696,
       "numeroLoja": "2000016730087977",
       "data": "2026-12-17",
       "total": 74.96,
-      "situacao": "Em aberto",
+      "situacao": "Atendido",
       "loja": "Mercado Livre — conta VYPS",
       "visto_em": "2026-12-17T20:30:48.591960-03:00",
       "itens": [
@@ -137,7 +202,7 @@
       "numeroLoja": "2000016721874225",
       "data": "2026-12-17",
       "total": 76.0,
-      "situacao": "Em aberto",
+      "situacao": "Atendido",
       "loja": "Mercado Livre — 2ª conta",
       "visto_em": "2026-12-17T17:00:10.363959-03:00",
       "itens": [
@@ -188,7 +253,7 @@
       "numeroLoja": "2000016716186081",
       "data": "2026-12-17",
       "total": 38.0,
-      "situacao": "Em aberto",
+      "situacao": "Atendido",
       "loja": "Mercado Livre — 2ª conta",
       "visto_em": "2026-12-17T12:43:25.906693-03:00",
       "itens": [
@@ -205,7 +270,7 @@
       "numeroLoja": "2000020283054252",
       "data": "2026-12-17",
       "total": 859.99,
-      "situacao": "Em aberto",
+      "situacao": "Atendido",
       "loja": "Mercado Livre — 2ª conta",
       "visto_em": "2026-12-17T12:43:25.906693-03:00",
       "itens": [
@@ -216,63 +281,90 @@
           "valor": 859.99
         }
       ]
-    },
+    }
+  ],
+  "feed": [
     {
-      "numero": 2689,
-      "numeroLoja": "2612162J55WWSP",
-      "data": "2026-12-16",
-      "total": 12.0,
-      "situacao": "Cancelado",
-      "loja": "Shopee",
-      "visto_em": "2026-12-17T05:56:02.539740-03:00",
+      "numero": 2699,
+      "numeroLoja": "2000020309526476",
+      "data": "2026-12-18",
+      "total": 49.99,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — 2ª conta",
+      "visto_em": "2026-12-18T12:41:09.704204-03:00",
       "itens": [
         {
-          "descricao": "Mouse com fio USB Hoopson MS-035P Preto com LED Vermelho",
-          "codigo": "MS-035P",
+          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+          "codigo": "1810",
           "quantidade": 1,
-          "valor": 14.91
+          "valor": 38.0
         }
       ]
     },
     {
-      "numero": 2688,
-      "numeroLoja": "2000020277013850",
-      "data": "2026-12-16",
-      "total": 91.1,
+      "numero": 2698,
+      "numeroLoja": "2000016739346267",
+      "data": "2026-12-18",
+      "total": 38.4,
       "situacao": "Em aberto",
       "loja": "Mercado Livre — conta VYPS",
-      "visto_em": "2026-12-16T23:34:22.952408-03:00",
+      "visto_em": "2026-12-18T12:41:09.704204-03:00",
       "itens": [
         {
-          "descricao": "Gabinete Office Fortrek GO12 Compact",
-          "codigo": "85738",
+          "descricao": "Fone de Ouvido com fio P2 Dobrável Knup KP-313 Cor:Branco",
+          "codigo": "KP-313B",
           "quantidade": 1,
-          "valor": 95.89
+          "valor": 28.41
         }
       ]
     },
     {
-      "numero": 2687,
-      "numeroLoja": "2000016710175681",
-      "data": "2026-12-16",
-      "total": 54.91,
+      "numero": 2697,
+      "numeroLoja": "2000016738350665",
+      "data": "2026-12-18",
+      "total": 38.0,
       "situacao": "Em aberto",
-      "loja": "Mercado Livre — conta VYPS",
-      "visto_em": "2026-12-16T23:34:22.952408-03:00",
+      "loja": "Mercado Livre — 2ª conta",
+      "visto_em": "2026-12-18T12:41:09.704204-03:00",
       "itens": [
         {
-          "descricao": "Filtro de Linha com 6 Tomadas Fortrek PST101 cabo de 1 Metro",
-          "codigo": "PST-101",
-          "quantidade": 2,
-          "valor": 28.9
+          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+          "codigo": "1810",
+          "quantidade": 1,
+          "valor": 38.0
         }
       ]
     }
   ],
-  "feed": [],
   "top_products_today": {
-    "by_quantity": [],
-    "by_value": []
+    "by_quantity": [
+      {
+        "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+        "codigo": "1810",
+        "quantidade": 2,
+        "valor": 76.0
+      },
+      {
+        "descricao": "Fone de Ouvido com fio P2 Dobrável Knup KP-313 Cor:Branco",
+        "codigo": "KP-313B",
+        "quantidade": 1,
+        "valor": 28.41
+      }
+    ],
+    "by_value": [
+      {
+        "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+        "codigo": "1810",
+        "quantidade": 2,
+        "valor": 76.0
+      },
+      {
+        "descricao": "Fone de Ouvido com fio P2 Dobrável Knup KP-313 Cor:Branco",
+        "codigo": "KP-313B",
+        "quantidade": 1,
+        "valor": 28.41
+      }
+    ]
   },
   "stock": {
     "category": "Câmeras (CFTV)",
@@ -411,12 +503,12 @@
         "saldo": 1
       }
     ],
-    "zero_stock_all_products": 86
+    "zero_stock_all_products": 87
   },
-  "max_numero": 2696,
+  "max_numero": 2699,
   "last_error": null,
-  "digest": "09b84a38a94807df",
-  "poll_count": 132,
+  "digest": "39590c54f5081dbb",
+  "poll_count": 133,
   "changed": true,
-  "changed_since": "2026-12-17T23:39:20.110984-03:00"
+  "changed_since": "2026-12-18T05:51:36.134736-03:00"
 }
