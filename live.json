@@ -1,31 +1,31 @@
 {
   "schema_version": 1,
   "source": "Bling API v3 (OAuth2, somente leitura)",
-  "fetched_at": "2026-12-18T12:41:05.536096-03:00",
+  "fetched_at": "2026-12-18T20:44:15.673942-03:00",
   "poll_interval_seconds": 900,
   "today": {
     "date": "2026-12-18",
-    "orders": 3,
-    "total": 126.39,
-    "ticket_medio": 42.13,
+    "orders": 5,
+    "total": 525.21,
+    "ticket_medio": 105.04,
     "atendido": {
       "orders": 0,
       "total": 0.0
     },
     "by_situacao": {
       "Em aberto": {
-        "orders": 3,
-        "total": 126.39
+        "orders": 5,
+        "total": 525.21
       }
     },
     "by_loja": {
       "Mercado Livre — 2ª conta": {
-        "orders": 2,
-        "total": 87.99
+        "orders": 3,
+        "total": 201.99
       },
       "Mercado Livre — conta VYPS": {
-        "orders": 1,
-        "total": 38.4
+        "orders": 2,
+        "total": 323.22
       }
     }
   },
@@ -65,17 +65,17 @@
   },
   "month_to_date": {
     "period": "2026-12-01..2026-12-18",
-    "orders": 165,
-    "total": 15526.15,
-    "ticket_medio": 94.1,
+    "orders": 167,
+    "total": 15924.97,
+    "ticket_medio": 95.36,
     "atendido": {
       "orders": 140,
       "total": 11712.54
     },
     "by_situacao": {
       "Em aberto": {
-        "orders": 7,
-        "total": 475.84
+        "orders": 9,
+        "total": 874.66
       },
       "Atendido": {
         "orders": 140,
@@ -88,12 +88,12 @@
     },
     "by_loja": {
       "Mercado Livre — 2ª conta": {
-        "orders": 55,
-        "total": 5170.82
+        "orders": 56,
+        "total": 5284.82
       },
       "Mercado Livre — conta VYPS": {
-        "orders": 27,
-        "total": 6131.43
+        "orders": 28,
+        "total": 6416.25
       },
       "Shopee": {
         "orders": 81,
@@ -106,6 +106,40 @@
     }
   },
   "last_orders": [
+    {
+      "numero": 2701,
+      "numeroLoja": "2000016747738937",
+      "data": "2026-12-18",
+      "total": 114.0,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — 2ª conta",
+      "visto_em": "2026-12-18T20:44:18.431055-03:00",
+      "itens": [
+        {
+          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+          "codigo": "1810",
+          "quantidade": 3,
+          "valor": 38.0
+        }
+      ]
+    },
+    {
+      "numero": 2700,
+      "numeroLoja": "2000016747179949",
+      "data": "2026-12-18",
+      "total": 284.82,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — conta VYPS",
+      "visto_em": "2026-12-18T20:44:18.431055-03:00",
+      "itens": [
+        {
+          "descricao": "Leitor de Código Barras com fio Bar Code Hoopson LCB-001",
+          "codigo": "LCB-001",
+          "quantidade": 2,
+          "valor": 142.41
+        }
+      ]
+    },
     {
       "numero": 2699,
       "numeroLoja": "2000020309526476",
@@ -247,43 +281,43 @@
           "valor": 28.9
         }
       ]
-    },
+    }
+  ],
+  "feed": [
     {
-      "numero": 2691,
-      "numeroLoja": "2000016716186081",
-      "data": "2026-12-17",
-      "total": 38.0,
-      "situacao": "Atendido",
+      "numero": 2701,
+      "numeroLoja": "2000016747738937",
+      "data": "2026-12-18",
+      "total": 114.0,
+      "situacao": "Em aberto",
       "loja": "Mercado Livre — 2ª conta",
-      "visto_em": "2026-12-17T12:43:25.906693-03:00",
+      "visto_em": "2026-12-18T20:44:18.431055-03:00",
       "itens": [
         {
           "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
           "codigo": "1810",
-          "quantidade": 1,
+          "quantidade": 3,
           "valor": 38.0
         }
       ]
     },
     {
-      "numero": 2690,
-      "numeroLoja": "2000020283054252",
-      "data": "2026-12-17",
-      "total": 859.99,
-      "situacao": "Atendido",
-      "loja": "Mercado Livre — 2ª conta",
-      "visto_em": "2026-12-17T12:43:25.906693-03:00",
+      "numero": 2700,
+      "numeroLoja": "2000016747179949",
+      "data": "2026-12-18",
+      "total": 284.82,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — conta VYPS",
+      "visto_em": "2026-12-18T20:44:18.431055-03:00",
       "itens": [
         {
-          "descricao": "Camera IP Dome Hikvision 4MP Acusense 2.8 DS-2CD2143G2-LIS2U",
-          "codigo": "DS-2CD2143G2-LIS2U",
-          "quantidade": 1,
-          "valor": 859.99
+          "descricao": "Leitor de Código Barras com fio Bar Code Hoopson LCB-001",
+          "codigo": "LCB-001",
+          "quantidade": 2,
+          "valor": 142.41
         }
       ]
-    }
-  ],
-  "feed": [
+    },
     {
       "numero": 2699,
       "numeroLoja": "2000020309526476",
@@ -341,8 +375,14 @@
       {
         "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
         "codigo": "1810",
+        "quantidade": 5,
+        "valor": 190.0
+      },
+      {
+        "descricao": "Leitor de Código Barras com fio Bar Code Hoopson LCB-001",
+        "codigo": "LCB-001",
         "quantidade": 2,
-        "valor": 76.0
+        "valor": 284.82
       },
       {
         "descricao": "Fone de Ouvido com fio P2 Dobrável Knup KP-313 Cor:Branco",
@@ -353,10 +393,16 @@
     ],
     "by_value": [
       {
+        "descricao": "Leitor de Código Barras com fio Bar Code Hoopson LCB-001",
+        "codigo": "LCB-001",
+        "quantidade": 2,
+        "valor": 284.82
+      },
+      {
         "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
         "codigo": "1810",
-        "quantidade": 2,
-        "valor": 76.0
+        "quantidade": 5,
+        "valor": 190.0
       },
       {
         "descricao": "Fone de Ouvido com fio P2 Dobrável Knup KP-313 Cor:Branco",
@@ -503,12 +549,12 @@
         "saldo": 1
       }
     ],
-    "zero_stock_all_products": 87
+    "zero_stock_all_products": 88
   },
-  "max_numero": 2699,
+  "max_numero": 2701,
   "last_error": null,
-  "digest": "39590c54f5081dbb",
-  "poll_count": 133,
+  "digest": "8b9e828fe88209c9",
+  "poll_count": 134,
   "changed": true,
-  "changed_since": "2026-12-18T05:51:36.134736-03:00"
+  "changed_since": "2026-12-18T12:41:05.536096-03:00"
 }
