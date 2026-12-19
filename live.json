@@ -1,9 +1,21 @@
 {
   "schema_version": 1,
   "source": "Bling API v3 (OAuth2, somente leitura)",
-  "fetched_at": "2026-12-18T23:43:01.277922-03:00",
+  "fetched_at": "2026-12-19T05:39:45.164468-03:00",
   "poll_interval_seconds": 900,
   "today": {
+    "date": "2026-12-19",
+    "orders": 0,
+    "total": 0.0,
+    "ticket_medio": null,
+    "atendido": {
+      "orders": 0,
+      "total": 0.0
+    },
+    "by_situacao": {},
+    "by_loja": {}
+  },
+  "yesterday": {
     "date": "2026-12-18",
     "orders": 5,
     "total": 525.21,
@@ -29,42 +41,8 @@
       }
     }
   },
-  "yesterday": {
-    "date": "2026-12-17",
-    "orders": 7,
-    "total": 1318.44,
-    "ticket_medio": 188.35,
-    "atendido": {
-      "orders": 5,
-      "total": 1063.71
-    },
-    "by_situacao": {
-      "Atendido": {
-        "orders": 5,
-        "total": 1063.71
-      },
-      "Em aberto": {
-        "orders": 2,
-        "total": 254.73
-      }
-    },
-    "by_loja": {
-      "Mercado Livre — conta VYPS": {
-        "orders": 2,
-        "total": 129.87
-      },
-      "Mercado Livre — 2ª conta": {
-        "orders": 4,
-        "total": 1173.81
-      },
-      "Shopee": {
-        "orders": 1,
-        "total": 14.76
-      }
-    }
-  },
   "month_to_date": {
-    "period": "2026-12-01..2026-12-18",
+    "period": "2026-12-01..2026-12-19",
     "orders": 167,
     "total": 15924.97,
     "ticket_medio": 95.36,
@@ -283,134 +261,10 @@
       ]
     }
   ],
-  "feed": [
-    {
-      "numero": 2701,
-      "numeroLoja": "2000016747738937",
-      "data": "2026-12-18",
-      "total": 114.0,
-      "situacao": "Em aberto",
-      "loja": "Mercado Livre — 2ª conta",
-      "visto_em": "2026-12-18T20:44:18.431055-03:00",
-      "itens": [
-        {
-          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
-          "codigo": "1810",
-          "quantidade": 3,
-          "valor": 38.0
-        }
-      ]
-    },
-    {
-      "numero": 2700,
-      "numeroLoja": "2000016747179949",
-      "data": "2026-12-18",
-      "total": 284.82,
-      "situacao": "Em aberto",
-      "loja": "Mercado Livre — conta VYPS",
-      "visto_em": "2026-12-18T20:44:18.431055-03:00",
-      "itens": [
-        {
-          "descricao": "Leitor de Código Barras com fio Bar Code Hoopson LCB-001",
-          "codigo": "LCB-001",
-          "quantidade": 2,
-          "valor": 142.41
-        }
-      ]
-    },
-    {
-      "numero": 2699,
-      "numeroLoja": "2000020309526476",
-      "data": "2026-12-18",
-      "total": 49.99,
-      "situacao": "Em aberto",
-      "loja": "Mercado Livre — 2ª conta",
-      "visto_em": "2026-12-18T12:41:09.704204-03:00",
-      "itens": [
-        {
-          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
-          "codigo": "1810",
-          "quantidade": 1,
-          "valor": 38.0
-        }
-      ]
-    },
-    {
-      "numero": 2698,
-      "numeroLoja": "2000016739346267",
-      "data": "2026-12-18",
-      "total": 38.4,
-      "situacao": "Em aberto",
-      "loja": "Mercado Livre — conta VYPS",
-      "visto_em": "2026-12-18T12:41:09.704204-03:00",
-      "itens": [
-        {
-          "descricao": "Fone de Ouvido com fio P2 Dobrável Knup KP-313 Cor:Branco",
-          "codigo": "KP-313B",
-          "quantidade": 1,
-          "valor": 28.41
-        }
-      ]
-    },
-    {
-      "numero": 2697,
-      "numeroLoja": "2000016738350665",
-      "data": "2026-12-18",
-      "total": 38.0,
-      "situacao": "Em aberto",
-      "loja": "Mercado Livre — 2ª conta",
-      "visto_em": "2026-12-18T12:41:09.704204-03:00",
-      "itens": [
-        {
-          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
-          "codigo": "1810",
-          "quantidade": 1,
-          "valor": 38.0
-        }
-      ]
-    }
-  ],
+  "feed": [],
   "top_products_today": {
-    "by_quantity": [
-      {
-        "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
-        "codigo": "1810",
-        "quantidade": 5,
-        "valor": 190.0
-      },
-      {
-        "descricao": "Leitor de Código Barras com fio Bar Code Hoopson LCB-001",
-        "codigo": "LCB-001",
-        "quantidade": 2,
-        "valor": 284.82
-      },
-      {
-        "descricao": "Fone de Ouvido com fio P2 Dobrável Knup KP-313 Cor:Branco",
-        "codigo": "KP-313B",
-        "quantidade": 1,
-        "valor": 28.41
-      }
-    ],
-    "by_value": [
-      {
-        "descricao": "Leitor de Código Barras com fio Bar Code Hoopson LCB-001",
-        "codigo": "LCB-001",
-        "quantidade": 2,
-        "valor": 284.82
-      },
-      {
-        "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
-        "codigo": "1810",
-        "quantidade": 5,
-        "valor": 190.0
-      },
-      {
-        "descricao": "Fone de Ouvido com fio P2 Dobrável Knup KP-313 Cor:Branco",
-        "codigo": "KP-313B",
-        "quantidade": 1,
-        "valor": 28.41
-      }
-    ]
+    "by_quantity": [],
+    "by_value": []
   },
   "stock": {
     "category": "Câmeras (CFTV)",
@@ -553,8 +407,8 @@
   },
   "max_numero": 2701,
   "last_error": null,
-  "digest": "8b9e828fe88209c9",
-  "poll_count": 135,
-  "changed": false,
-  "changed_since": null
+  "digest": "01a98951589be814",
+  "poll_count": 136,
+  "changed": true,
+  "changed_since": "2026-12-18T23:43:01.277922-03:00"
 }
