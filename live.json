@@ -1,19 +1,37 @@
 {
   "schema_version": 1,
   "source": "Bling API v3 (OAuth2, somente leitura)",
-  "fetched_at": "2026-12-19T18:58:04.746614-03:00",
+  "fetched_at": "2026-12-19T21:40:11.665502-03:00",
   "poll_interval_seconds": 900,
   "today": {
     "date": "2026-12-19",
-    "orders": 0,
-    "total": 0.0,
-    "ticket_medio": null,
+    "orders": 2,
+    "total": 159.73,
+    "ticket_medio": 79.86,
     "atendido": {
       "orders": 0,
       "total": 0.0
     },
-    "by_situacao": {},
-    "by_loja": {}
+    "by_situacao": {
+      "Cancelado": {
+        "orders": 1,
+        "total": 69.91
+      },
+      "Em aberto": {
+        "orders": 1,
+        "total": 89.82
+      }
+    },
+    "by_loja": {
+      "Mercado Livre — 2ª conta": {
+        "orders": 1,
+        "total": 69.91
+      },
+      "Mercado Livre — conta VYPS": {
+        "orders": 1,
+        "total": 89.82
+      }
+    }
   },
   "yesterday": {
     "date": "2026-12-18",
@@ -43,35 +61,35 @@
   },
   "month_to_date": {
     "period": "2026-12-01..2026-12-19",
-    "orders": 167,
-    "total": 15924.97,
-    "ticket_medio": 95.36,
+    "orders": 169,
+    "total": 16084.7,
+    "ticket_medio": 95.18,
     "atendido": {
       "orders": 140,
       "total": 11712.54
     },
     "by_situacao": {
+      "Cancelado": {
+        "orders": 19,
+        "total": 3407.68
+      },
       "Em aberto": {
-        "orders": 9,
-        "total": 874.66
+        "orders": 10,
+        "total": 964.48
       },
       "Atendido": {
         "orders": 140,
         "total": 11712.54
-      },
-      "Cancelado": {
-        "orders": 18,
-        "total": 3337.77
       }
     },
     "by_loja": {
       "Mercado Livre — 2ª conta": {
-        "orders": 56,
-        "total": 5284.82
+        "orders": 57,
+        "total": 5354.73
       },
       "Mercado Livre — conta VYPS": {
-        "orders": 28,
-        "total": 6416.25
+        "orders": 29,
+        "total": 6506.07
       },
       "Shopee": {
         "orders": 81,
@@ -84,6 +102,40 @@
     }
   },
   "last_orders": [
+    {
+      "numero": 2703,
+      "numeroLoja": "2000016346413089",
+      "data": "2026-12-19",
+      "total": 69.91,
+      "situacao": "Cancelado",
+      "loja": "Mercado Livre — 2ª conta",
+      "visto_em": "2026-12-19T21:40:14.366704-03:00",
+      "itens": [
+        {
+          "descricao": "Kit Teclado e Mouse com fio Gamer Branco Hoopson TPC-096KB",
+          "codigo": "TPC-096KB",
+          "quantidade": 1,
+          "valor": 69.91
+        }
+      ]
+    },
+    {
+      "numero": 2702,
+      "numeroLoja": "2000016769867693",
+      "data": "2026-12-19",
+      "total": 89.82,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — conta VYPS",
+      "visto_em": "2026-12-19T21:40:14.366704-03:00",
+      "itens": [
+        {
+          "descricao": "Gabinete Office Fortrek GO12 Compact",
+          "codigo": "85738",
+          "quantidade": 1,
+          "valor": 89.82
+        }
+      ]
+    },
     {
       "numero": 2701,
       "numeroLoja": "2000016747738937",
@@ -225,46 +277,73 @@
           "valor": 38.0
         }
       ]
-    },
+    }
+  ],
+  "feed": [
     {
-      "numero": 2693,
-      "numeroLoja": "2612176EFNPHV2",
-      "data": "2026-12-17",
-      "total": 14.76,
-      "situacao": "Atendido",
-      "loja": "Shopee",
-      "visto_em": "2026-12-17T17:00:10.363959-03:00",
+      "numero": 2703,
+      "numeroLoja": "2000016346413089",
+      "data": "2026-12-19",
+      "total": 69.91,
+      "situacao": "Cancelado",
+      "loja": "Mercado Livre — 2ª conta",
+      "visto_em": "2026-12-19T21:40:14.366704-03:00",
       "itens": [
         {
-          "descricao": "Mouse com fio USB Hoopson MS-035P Preto com LED Vermelho",
-          "codigo": "MS-035P",
+          "descricao": "Kit Teclado e Mouse com fio Gamer Branco Hoopson TPC-096KB",
+          "codigo": "TPC-096KB",
           "quantidade": 1,
-          "valor": 14.91
+          "valor": 69.91
         }
       ]
     },
     {
-      "numero": 2692,
-      "numeroLoja": "2000016700576613",
-      "data": "2026-12-17",
-      "total": 54.91,
+      "numero": 2702,
+      "numeroLoja": "2000016769867693",
+      "data": "2026-12-19",
+      "total": 89.82,
       "situacao": "Em aberto",
       "loja": "Mercado Livre — conta VYPS",
-      "visto_em": "2026-12-17T12:43:25.906693-03:00",
+      "visto_em": "2026-12-19T21:40:14.366704-03:00",
       "itens": [
         {
-          "descricao": "Filtro de Linha com 6 Tomadas Fortrek PST101 cabo de 1 Metro",
-          "codigo": "PST-101",
-          "quantidade": 2,
-          "valor": 28.9
+          "descricao": "Gabinete Office Fortrek GO12 Compact",
+          "codigo": "85738",
+          "quantidade": 1,
+          "valor": 89.82
         }
       ]
     }
   ],
-  "feed": [],
   "top_products_today": {
-    "by_quantity": [],
-    "by_value": []
+    "by_quantity": [
+      {
+        "descricao": "Gabinete Office Fortrek GO12 Compact",
+        "codigo": "85738",
+        "quantidade": 1,
+        "valor": 89.82
+      },
+      {
+        "descricao": "Kit Teclado e Mouse com fio Gamer Branco Hoopson TPC-096KB",
+        "codigo": "TPC-096KB",
+        "quantidade": 1,
+        "valor": 69.91
+      }
+    ],
+    "by_value": [
+      {
+        "descricao": "Gabinete Office Fortrek GO12 Compact",
+        "codigo": "85738",
+        "quantidade": 1,
+        "valor": 89.82
+      },
+      {
+        "descricao": "Kit Teclado e Mouse com fio Gamer Branco Hoopson TPC-096KB",
+        "codigo": "TPC-096KB",
+        "quantidade": 1,
+        "valor": 69.91
+      }
+    ]
   },
   "stock": {
     "category": "Câmeras (CFTV)",
@@ -405,10 +484,10 @@
     ],
     "zero_stock_all_products": 88
   },
-  "max_numero": 2701,
+  "max_numero": 2703,
   "last_error": null,
-  "digest": "01a98951589be814",
-  "poll_count": 139,
-  "changed": false,
-  "changed_since": null
+  "digest": "75f2981cb77487c4",
+  "poll_count": 140,
+  "changed": true,
+  "changed_since": "2026-12-19T18:58:04.746614-03:00"
 }
