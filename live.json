@@ -1,81 +1,67 @@
 {
   "schema_version": 1,
   "source": "Bling API v3 (OAuth2, somente leitura)",
-  "fetched_at": "2026-12-19T21:40:11.665502-03:00",
+  "fetched_at": "2026-12-20T02:42:32.439121-03:00",
   "poll_interval_seconds": 900,
   "today": {
+    "date": "2026-12-20",
+    "orders": 0,
+    "total": 0.0,
+    "ticket_medio": null,
+    "atendido": {
+      "orders": 0,
+      "total": 0.0
+    },
+    "by_situacao": {},
+    "by_loja": {}
+  },
+  "yesterday": {
     "date": "2026-12-19",
-    "orders": 2,
-    "total": 159.73,
-    "ticket_medio": 79.86,
+    "orders": 3,
+    "total": 197.73,
+    "ticket_medio": 65.91,
     "atendido": {
       "orders": 0,
       "total": 0.0
     },
     "by_situacao": {
+      "Em aberto": {
+        "orders": 2,
+        "total": 127.82
+      },
       "Cancelado": {
         "orders": 1,
         "total": 69.91
-      },
-      "Em aberto": {
-        "orders": 1,
-        "total": 89.82
       }
     },
     "by_loja": {
       "Mercado Livre — 2ª conta": {
-        "orders": 1,
-        "total": 69.91
-      },
-      "Mercado Livre — conta VYPS": {
-        "orders": 1,
-        "total": 89.82
-      }
-    }
-  },
-  "yesterday": {
-    "date": "2026-12-18",
-    "orders": 5,
-    "total": 525.21,
-    "ticket_medio": 105.04,
-    "atendido": {
-      "orders": 0,
-      "total": 0.0
-    },
-    "by_situacao": {
-      "Em aberto": {
-        "orders": 5,
-        "total": 525.21
-      }
-    },
-    "by_loja": {
-      "Mercado Livre — 2ª conta": {
-        "orders": 3,
-        "total": 201.99
-      },
-      "Mercado Livre — conta VYPS": {
         "orders": 2,
-        "total": 323.22
+        "total": 107.91
+      },
+      "Mercado Livre — conta VYPS": {
+        "orders": 1,
+        "total": 89.82
       }
     }
   },
   "month_to_date": {
-    "period": "2026-12-01..2026-12-19",
-    "orders": 169,
-    "total": 16084.7,
-    "ticket_medio": 95.18,
+    "period": "2026-12-01..2026-12-20",
+    "orders": 170,
+    "total": 16122.7,
+    "ticket_medio": 94.84,
     "atendido": {
       "orders": 140,
       "total": 11712.54
     },
     "by_situacao": {
+      "Em aberto": {
+        "orders": 11,
+        "total": 1002.48
+      },
       "Cancelado": {
         "orders": 19,
         "total": 3407.68
-      },
-      "Em aberto": {
-        "orders": 10,
-        "total": 964.48
       },
       "Atendido": {
         "orders": 140,
@@ -84,8 +70,8 @@
     },
     "by_loja": {
       "Mercado Livre — 2ª conta": {
-        "orders": 57,
-        "total": 5354.73
+        "orders": 58,
+        "total": 5392.73
       },
       "Mercado Livre — conta VYPS": {
         "orders": 29,
@@ -102,6 +88,23 @@
     }
   },
   "last_orders": [
+    {
+      "numero": 2704,
+      "numeroLoja": "2000016772359393",
+      "data": "2026-12-19",
+      "total": 38.0,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — 2ª conta",
+      "visto_em": "2026-12-20T02:42:36.448770-03:00",
+      "itens": [
+        {
+          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+          "codigo": "1810",
+          "quantidade": 1,
+          "valor": 38.0
+        }
+      ]
+    },
     {
       "numero": 2703,
       "numeroLoja": "2000016346413089",
@@ -260,90 +263,12 @@
           "valor": 99.91
         }
       ]
-    },
-    {
-      "numero": 2694,
-      "numeroLoja": "2000016721874225",
-      "data": "2026-12-17",
-      "total": 76.0,
-      "situacao": "Atendido",
-      "loja": "Mercado Livre — 2ª conta",
-      "visto_em": "2026-12-17T17:00:10.363959-03:00",
-      "itens": [
-        {
-          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
-          "codigo": "1810",
-          "quantidade": 2,
-          "valor": 38.0
-        }
-      ]
     }
   ],
-  "feed": [
-    {
-      "numero": 2703,
-      "numeroLoja": "2000016346413089",
-      "data": "2026-12-19",
-      "total": 69.91,
-      "situacao": "Cancelado",
-      "loja": "Mercado Livre — 2ª conta",
-      "visto_em": "2026-12-19T21:40:14.366704-03:00",
-      "itens": [
-        {
-          "descricao": "Kit Teclado e Mouse com fio Gamer Branco Hoopson TPC-096KB",
-          "codigo": "TPC-096KB",
-          "quantidade": 1,
-          "valor": 69.91
-        }
-      ]
-    },
-    {
-      "numero": 2702,
-      "numeroLoja": "2000016769867693",
-      "data": "2026-12-19",
-      "total": 89.82,
-      "situacao": "Em aberto",
-      "loja": "Mercado Livre — conta VYPS",
-      "visto_em": "2026-12-19T21:40:14.366704-03:00",
-      "itens": [
-        {
-          "descricao": "Gabinete Office Fortrek GO12 Compact",
-          "codigo": "85738",
-          "quantidade": 1,
-          "valor": 89.82
-        }
-      ]
-    }
-  ],
+  "feed": [],
   "top_products_today": {
-    "by_quantity": [
-      {
-        "descricao": "Gabinete Office Fortrek GO12 Compact",
-        "codigo": "85738",
-        "quantidade": 1,
-        "valor": 89.82
-      },
-      {
-        "descricao": "Kit Teclado e Mouse com fio Gamer Branco Hoopson TPC-096KB",
-        "codigo": "TPC-096KB",
-        "quantidade": 1,
-        "valor": 69.91
-      }
-    ],
-    "by_value": [
-      {
-        "descricao": "Gabinete Office Fortrek GO12 Compact",
-        "codigo": "85738",
-        "quantidade": 1,
-        "valor": 89.82
-      },
-      {
-        "descricao": "Kit Teclado e Mouse com fio Gamer Branco Hoopson TPC-096KB",
-        "codigo": "TPC-096KB",
-        "quantidade": 1,
-        "valor": 69.91
-      }
-    ]
+    "by_quantity": [],
+    "by_value": []
   },
   "stock": {
     "category": "Câmeras (CFTV)",
@@ -484,10 +409,10 @@
     ],
     "zero_stock_all_products": 88
   },
-  "max_numero": 2703,
+  "max_numero": 2704,
   "last_error": null,
-  "digest": "75f2981cb77487c4",
-  "poll_count": 140,
+  "digest": "ba44db169abd11c7",
+  "poll_count": 141,
   "changed": true,
-  "changed_since": "2026-12-19T18:58:04.746614-03:00"
+  "changed_since": "2026-12-19T21:40:11.665502-03:00"
 }
