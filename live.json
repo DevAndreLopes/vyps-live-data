@@ -1,19 +1,33 @@
 {
   "schema_version": 1,
   "source": "Bling API v3 (OAuth2, somente leitura)",
-  "fetched_at": "2026-12-20T08:13:29.998079-03:00",
+  "fetched_at": "2026-12-20T13:11:22.876967-03:00",
   "poll_interval_seconds": 900,
   "today": {
     "date": "2026-12-20",
-    "orders": 0,
-    "total": 0.0,
-    "ticket_medio": null,
+    "orders": 3,
+    "total": 138.98,
+    "ticket_medio": 46.33,
     "atendido": {
       "orders": 0,
       "total": 0.0
     },
-    "by_situacao": {},
-    "by_loja": {}
+    "by_situacao": {
+      "Em aberto": {
+        "orders": 3,
+        "total": 138.98
+      }
+    },
+    "by_loja": {
+      "Mercado Livre — conta VYPS": {
+        "orders": 1,
+        "total": 63.09
+      },
+      "Mercado Livre — 2ª conta": {
+        "orders": 2,
+        "total": 75.89
+      }
+    }
   },
   "yesterday": {
     "date": "2026-12-19",
@@ -47,17 +61,17 @@
   },
   "month_to_date": {
     "period": "2026-12-01..2026-12-20",
-    "orders": 170,
-    "total": 16122.7,
-    "ticket_medio": 94.84,
+    "orders": 173,
+    "total": 16261.68,
+    "ticket_medio": 94.0,
     "atendido": {
       "orders": 140,
       "total": 11712.54
     },
     "by_situacao": {
       "Em aberto": {
-        "orders": 11,
-        "total": 1002.48
+        "orders": 14,
+        "total": 1141.46
       },
       "Cancelado": {
         "orders": 19,
@@ -69,13 +83,13 @@
       }
     },
     "by_loja": {
-      "Mercado Livre — 2ª conta": {
-        "orders": 58,
-        "total": 5392.73
-      },
       "Mercado Livre — conta VYPS": {
-        "orders": 29,
-        "total": 6506.07
+        "orders": 30,
+        "total": 6569.16
+      },
+      "Mercado Livre — 2ª conta": {
+        "orders": 60,
+        "total": 5468.62
       },
       "Shopee": {
         "orders": 81,
@@ -88,6 +102,57 @@
     }
   },
   "last_orders": [
+    {
+      "numero": 2707,
+      "numeroLoja": "2000016779407479",
+      "data": "2026-12-20",
+      "total": 63.09,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — conta VYPS",
+      "visto_em": "2026-12-20T13:11:27.235007-03:00",
+      "itens": [
+        {
+          "descricao": "Fonte de Alimentação 12V 2A Bivolt Para Fitas Led Cameras",
+          "codigo": "1000330000001",
+          "quantidade": 3,
+          "valor": 16.7
+        }
+      ]
+    },
+    {
+      "numero": 2706,
+      "numeroLoja": "2000020351392114",
+      "data": "2026-12-20",
+      "total": 31.9,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — 2ª conta",
+      "visto_em": "2026-12-20T13:11:27.235007-03:00",
+      "itens": [
+        {
+          "descricao": "Controle Remoto para Smart TV Box Kapbom - KAP-1178",
+          "codigo": "KAP-1178",
+          "quantidade": 1,
+          "valor": 19.91
+        }
+      ]
+    },
+    {
+      "numero": 2705,
+      "numeroLoja": "2000020349750762",
+      "data": "2026-12-20",
+      "total": 43.99,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — 2ª conta",
+      "visto_em": "2026-12-20T13:11:27.235007-03:00",
+      "itens": [
+        {
+          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+          "codigo": "1810",
+          "quantidade": 1,
+          "valor": 38.0
+        }
+      ]
+    },
     {
       "numero": 2704,
       "numeroLoja": "2000016772359393",
@@ -206,15 +271,51 @@
           "valor": 28.41
         }
       ]
+    }
+  ],
+  "feed": [
+    {
+      "numero": 2707,
+      "numeroLoja": "2000016779407479",
+      "data": "2026-12-20",
+      "total": 63.09,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — conta VYPS",
+      "visto_em": "2026-12-20T13:11:27.235007-03:00",
+      "itens": [
+        {
+          "descricao": "Fonte de Alimentação 12V 2A Bivolt Para Fitas Led Cameras",
+          "codigo": "1000330000001",
+          "quantidade": 3,
+          "valor": 16.7
+        }
+      ]
     },
     {
-      "numero": 2697,
-      "numeroLoja": "2000016738350665",
-      "data": "2026-12-18",
-      "total": 38.0,
+      "numero": 2706,
+      "numeroLoja": "2000020351392114",
+      "data": "2026-12-20",
+      "total": 31.9,
       "situacao": "Em aberto",
       "loja": "Mercado Livre — 2ª conta",
-      "visto_em": "2026-12-18T12:41:09.704204-03:00",
+      "visto_em": "2026-12-20T13:11:27.235007-03:00",
+      "itens": [
+        {
+          "descricao": "Controle Remoto para Smart TV Box Kapbom - KAP-1178",
+          "codigo": "KAP-1178",
+          "quantidade": 1,
+          "valor": 19.91
+        }
+      ]
+    },
+    {
+      "numero": 2705,
+      "numeroLoja": "2000020349750762",
+      "data": "2026-12-20",
+      "total": 43.99,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — 2ª conta",
+      "visto_em": "2026-12-20T13:11:27.235007-03:00",
       "itens": [
         {
           "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
@@ -223,52 +324,49 @@
           "valor": 38.0
         }
       ]
-    },
-    {
-      "numero": 2696,
-      "numeroLoja": "2000016730087977",
-      "data": "2026-12-17",
-      "total": 74.96,
-      "situacao": "Atendido",
-      "loja": "Mercado Livre — conta VYPS",
-      "visto_em": "2026-12-17T20:30:48.591960-03:00",
-      "itens": [
-        {
-          "descricao": "Controle Joystick Gamepad Bluetooth para Video Game R8 GP05",
-          "codigo": "GP05",
-          "quantidade": 1,
-          "valor": 74.96
-        }
-      ]
-    },
-    {
-      "numero": 2695,
-      "numeroLoja": "2000016729538871",
-      "data": "2026-12-17",
-      "total": 199.82,
-      "situacao": "Em aberto",
-      "loja": "Mercado Livre — 2ª conta",
-      "visto_em": "2026-12-17T20:30:48.591960-03:00",
-      "itens": [
-        {
-          "descricao": "Boneco Sonic World Super Grande Coleção 23cm Nintendo Cor:Tails",
-          "codigo": "110T",
-          "quantidade": 1,
-          "valor": 99.91
-        },
-        {
-          "descricao": "Boneco Sonic World Super Grande Coleção 23cm Nintendo Cor:Sonic",
-          "codigo": "110S",
-          "quantidade": 1,
-          "valor": 99.91
-        }
-      ]
     }
   ],
-  "feed": [],
   "top_products_today": {
-    "by_quantity": [],
-    "by_value": []
+    "by_quantity": [
+      {
+        "descricao": "Fonte de Alimentação 12V 2A Bivolt Para Fitas Led Cameras",
+        "codigo": "1000330000001",
+        "quantidade": 3,
+        "valor": 50.1
+      },
+      {
+        "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+        "codigo": "1810",
+        "quantidade": 1,
+        "valor": 38.0
+      },
+      {
+        "descricao": "Controle Remoto para Smart TV Box Kapbom - KAP-1178",
+        "codigo": "KAP-1178",
+        "quantidade": 1,
+        "valor": 19.91
+      }
+    ],
+    "by_value": [
+      {
+        "descricao": "Fonte de Alimentação 12V 2A Bivolt Para Fitas Led Cameras",
+        "codigo": "1000330000001",
+        "quantidade": 3,
+        "valor": 50.1
+      },
+      {
+        "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+        "codigo": "1810",
+        "quantidade": 1,
+        "valor": 38.0
+      },
+      {
+        "descricao": "Controle Remoto para Smart TV Box Kapbom - KAP-1178",
+        "codigo": "KAP-1178",
+        "quantidade": 1,
+        "valor": 19.91
+      }
+    ]
   },
   "stock": {
     "category": "Câmeras (CFTV)",
@@ -407,12 +505,12 @@
         "saldo": 1
       }
     ],
-    "zero_stock_all_products": 88
+    "zero_stock_all_products": 89
   },
-  "max_numero": 2704,
+  "max_numero": 2707,
   "last_error": null,
-  "digest": "ba44db169abd11c7",
-  "poll_count": 142,
-  "changed": false,
-  "changed_since": null
+  "digest": "e4264e43e60557d0",
+  "poll_count": 143,
+  "changed": true,
+  "changed_since": "2026-12-20T08:13:29.998079-03:00"
 }
