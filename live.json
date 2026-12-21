@@ -1,19 +1,29 @@
 {
   "schema_version": 1,
   "source": "Bling API v3 (OAuth2, somente leitura)",
-  "fetched_at": "2026-12-21T06:44:41.997737-03:00",
+  "fetched_at": "2026-12-21T16:29:59.315313-03:00",
   "poll_interval_seconds": 900,
   "today": {
     "date": "2026-12-21",
-    "orders": 0,
-    "total": 0.0,
-    "ticket_medio": null,
+    "orders": 1,
+    "total": 264.81,
+    "ticket_medio": 264.81,
     "atendido": {
       "orders": 0,
       "total": 0.0
     },
-    "by_situacao": {},
-    "by_loja": {}
+    "by_situacao": {
+      "Em aberto": {
+        "orders": 1,
+        "total": 264.81
+      }
+    },
+    "by_loja": {
+      "Mercado Livre — conta VYPS": {
+        "orders": 1,
+        "total": 264.81
+      }
+    }
   },
   "yesterday": {
     "date": "2026-12-20",
@@ -21,13 +31,17 @@
     "total": 626.59,
     "ticket_medio": 104.43,
     "atendido": {
-      "orders": 0,
-      "total": 0.0
+      "orders": 5,
+      "total": 601.48
     },
     "by_situacao": {
+      "Atendido": {
+        "orders": 5,
+        "total": 601.48
+      },
       "Em aberto": {
-        "orders": 6,
-        "total": 626.59
+        "orders": 1,
+        "total": 25.11
       }
     },
     "by_loja": {
@@ -43,35 +57,35 @@
   },
   "month_to_date": {
     "period": "2026-12-01..2026-12-21",
-    "orders": 176,
-    "total": 16749.29,
-    "ticket_medio": 95.17,
+    "orders": 177,
+    "total": 17014.1,
+    "ticket_medio": 96.12,
     "atendido": {
-      "orders": 140,
-      "total": 11712.54
+      "orders": 152,
+      "total": 12883.86
     },
     "by_situacao": {
       "Em aberto": {
-        "orders": 17,
-        "total": 1629.07
+        "orders": 6,
+        "total": 722.56
+      },
+      "Atendido": {
+        "orders": 152,
+        "total": 12883.86
       },
       "Cancelado": {
         "orders": 19,
         "total": 3407.68
-      },
-      "Atendido": {
-        "orders": 140,
-        "total": 11712.54
       }
     },
     "by_loja": {
+      "Mercado Livre — conta VYPS": {
+        "orders": 32,
+        "total": 6859.08
+      },
       "Mercado Livre — 2ª conta": {
         "orders": 62,
         "total": 5931.12
-      },
-      "Mercado Livre — conta VYPS": {
-        "orders": 31,
-        "total": 6594.27
       },
       "Shopee": {
         "orders": 81,
@@ -85,11 +99,28 @@
   },
   "last_orders": [
     {
+      "numero": 2711,
+      "numeroLoja": "2000016798540957",
+      "data": "2026-12-21",
+      "total": 264.81,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — conta VYPS",
+      "visto_em": "2026-12-21T16:30:03.803575-03:00",
+      "itens": [
+        {
+          "descricao": "Gabinete Office Fortrek GO12 Compact",
+          "codigo": "85738",
+          "quantidade": 2,
+          "valor": 129.91
+        }
+      ]
+    },
+    {
       "numero": 2710,
       "numeroLoja": "2000016793160051",
       "data": "2026-12-20",
       "total": 87.99,
-      "situacao": "Em aberto",
+      "situacao": "Atendido",
       "loja": "Mercado Livre — 2ª conta",
       "visto_em": "2026-12-21T06:44:46.380024-03:00",
       "itens": [
@@ -106,7 +137,7 @@
       "numeroLoja": "2000016789325193",
       "data": "2026-12-20",
       "total": 374.51,
-      "situacao": "Em aberto",
+      "situacao": "Atendido",
       "loja": "Mercado Livre — 2ª conta",
       "visto_em": "2026-12-20T20:38:08.187402-03:00",
       "itens": [
@@ -140,7 +171,7 @@
       "numeroLoja": "2000016779407479",
       "data": "2026-12-20",
       "total": 63.09,
-      "situacao": "Em aberto",
+      "situacao": "Atendido",
       "loja": "Mercado Livre — conta VYPS",
       "visto_em": "2026-12-20T13:11:27.235007-03:00",
       "itens": [
@@ -157,7 +188,7 @@
       "numeroLoja": "2000020351392114",
       "data": "2026-12-20",
       "total": 31.9,
-      "situacao": "Em aberto",
+      "situacao": "Atendido",
       "loja": "Mercado Livre — 2ª conta",
       "visto_em": "2026-12-20T13:11:27.235007-03:00",
       "itens": [
@@ -174,7 +205,7 @@
       "numeroLoja": "2000020349750762",
       "data": "2026-12-20",
       "total": 43.99,
-      "situacao": "Em aberto",
+      "situacao": "Atendido",
       "loja": "Mercado Livre — 2ª conta",
       "visto_em": "2026-12-20T13:11:27.235007-03:00",
       "itens": [
@@ -225,7 +256,7 @@
       "numeroLoja": "2000016769867693",
       "data": "2026-12-19",
       "total": 89.82,
-      "situacao": "Em aberto",
+      "situacao": "Atendido",
       "loja": "Mercado Livre — conta VYPS",
       "visto_em": "2026-12-19T21:40:14.366704-03:00",
       "itens": [
@@ -236,29 +267,44 @@
           "valor": 89.82
         }
       ]
-    },
+    }
+  ],
+  "feed": [
     {
-      "numero": 2701,
-      "numeroLoja": "2000016747738937",
-      "data": "2026-12-18",
-      "total": 114.0,
+      "numero": 2711,
+      "numeroLoja": "2000016798540957",
+      "data": "2026-12-21",
+      "total": 264.81,
       "situacao": "Em aberto",
-      "loja": "Mercado Livre — 2ª conta",
-      "visto_em": "2026-12-18T20:44:18.431055-03:00",
+      "loja": "Mercado Livre — conta VYPS",
+      "visto_em": "2026-12-21T16:30:03.803575-03:00",
       "itens": [
         {
-          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
-          "codigo": "1810",
-          "quantidade": 3,
-          "valor": 38.0
+          "descricao": "Gabinete Office Fortrek GO12 Compact",
+          "codigo": "85738",
+          "quantidade": 2,
+          "valor": 129.91
         }
       ]
     }
   ],
-  "feed": [],
   "top_products_today": {
-    "by_quantity": [],
-    "by_value": []
+    "by_quantity": [
+      {
+        "descricao": "Gabinete Office Fortrek GO12 Compact",
+        "codigo": "85738",
+        "quantidade": 2,
+        "valor": 259.82
+      }
+    ],
+    "by_value": [
+      {
+        "descricao": "Gabinete Office Fortrek GO12 Compact",
+        "codigo": "85738",
+        "quantidade": 2,
+        "valor": 259.82
+      }
+    ]
   },
   "stock": {
     "category": "Câmeras (CFTV)",
@@ -397,12 +443,12 @@
         "saldo": 1
       }
     ],
-    "zero_stock_all_products": 89
+    "zero_stock_all_products": 90
   },
-  "max_numero": 2710,
+  "max_numero": 2711,
   "last_error": null,
-  "digest": "0be2fcb861500b68",
-  "poll_count": 147,
+  "digest": "6007ccb72a71d473",
+  "poll_count": 148,
   "changed": true,
-  "changed_since": "2026-12-20T23:42:53.282787-03:00"
+  "changed_since": "2026-12-21T06:44:41.997737-03:00"
 }
