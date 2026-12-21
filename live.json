@@ -1,27 +1,39 @@
 {
   "schema_version": 1,
   "source": "Bling API v3 (OAuth2, somente leitura)",
-  "fetched_at": "2026-12-20T23:42:53.282787-03:00",
+  "fetched_at": "2026-12-21T06:44:41.997737-03:00",
   "poll_interval_seconds": 900,
   "today": {
+    "date": "2026-12-21",
+    "orders": 0,
+    "total": 0.0,
+    "ticket_medio": null,
+    "atendido": {
+      "orders": 0,
+      "total": 0.0
+    },
+    "by_situacao": {},
+    "by_loja": {}
+  },
+  "yesterday": {
     "date": "2026-12-20",
-    "orders": 5,
-    "total": 538.6,
-    "ticket_medio": 107.72,
+    "orders": 6,
+    "total": 626.59,
+    "ticket_medio": 104.43,
     "atendido": {
       "orders": 0,
       "total": 0.0
     },
     "by_situacao": {
       "Em aberto": {
-        "orders": 5,
-        "total": 538.6
+        "orders": 6,
+        "total": 626.59
       }
     },
     "by_loja": {
       "Mercado Livre — 2ª conta": {
-        "orders": 3,
-        "total": 450.4
+        "orders": 4,
+        "total": 538.39
       },
       "Mercado Livre — conta VYPS": {
         "orders": 2,
@@ -29,49 +41,19 @@
       }
     }
   },
-  "yesterday": {
-    "date": "2026-12-19",
-    "orders": 3,
-    "total": 197.73,
-    "ticket_medio": 65.91,
-    "atendido": {
-      "orders": 0,
-      "total": 0.0
-    },
-    "by_situacao": {
-      "Em aberto": {
-        "orders": 2,
-        "total": 127.82
-      },
-      "Cancelado": {
-        "orders": 1,
-        "total": 69.91
-      }
-    },
-    "by_loja": {
-      "Mercado Livre — 2ª conta": {
-        "orders": 2,
-        "total": 107.91
-      },
-      "Mercado Livre — conta VYPS": {
-        "orders": 1,
-        "total": 89.82
-      }
-    }
-  },
   "month_to_date": {
-    "period": "2026-12-01..2026-12-20",
-    "orders": 175,
-    "total": 16661.3,
-    "ticket_medio": 95.21,
+    "period": "2026-12-01..2026-12-21",
+    "orders": 176,
+    "total": 16749.29,
+    "ticket_medio": 95.17,
     "atendido": {
       "orders": 140,
       "total": 11712.54
     },
     "by_situacao": {
       "Em aberto": {
-        "orders": 16,
-        "total": 1541.08
+        "orders": 17,
+        "total": 1629.07
       },
       "Cancelado": {
         "orders": 19,
@@ -84,8 +66,8 @@
     },
     "by_loja": {
       "Mercado Livre — 2ª conta": {
-        "orders": 61,
-        "total": 5843.13
+        "orders": 62,
+        "total": 5931.12
       },
       "Mercado Livre — conta VYPS": {
         "orders": 31,
@@ -102,6 +84,23 @@
     }
   },
   "last_orders": [
+    {
+      "numero": 2710,
+      "numeroLoja": "2000016793160051",
+      "data": "2026-12-20",
+      "total": 87.99,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — 2ª conta",
+      "visto_em": "2026-12-21T06:44:46.380024-03:00",
+      "itens": [
+        {
+          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+          "codigo": "1810",
+          "quantidade": 2,
+          "valor": 38.0
+        }
+      ]
+    },
     {
       "numero": 2709,
       "numeroLoja": "2000016789325193",
@@ -254,177 +253,12 @@
           "valor": 38.0
         }
       ]
-    },
-    {
-      "numero": 2700,
-      "numeroLoja": "2000016747179949",
-      "data": "2026-12-18",
-      "total": 284.82,
-      "situacao": "Em aberto",
-      "loja": "Mercado Livre — conta VYPS",
-      "visto_em": "2026-12-18T20:44:18.431055-03:00",
-      "itens": [
-        {
-          "descricao": "Leitor de Código Barras com fio Bar Code Hoopson LCB-001",
-          "codigo": "LCB-001",
-          "quantidade": 2,
-          "valor": 142.41
-        }
-      ]
     }
   ],
-  "feed": [
-    {
-      "numero": 2709,
-      "numeroLoja": "2000016789325193",
-      "data": "2026-12-20",
-      "total": 374.51,
-      "situacao": "Em aberto",
-      "loja": "Mercado Livre — 2ª conta",
-      "visto_em": "2026-12-20T20:38:08.187402-03:00",
-      "itens": [
-        {
-          "descricao": "Caixa de Som Bluetooth Speaker 20W AIWA SP-01 15h IP65 TWS",
-          "codigo": "AWS-SP-01",
-          "quantidade": 1,
-          "valor": 329.91
-        }
-      ]
-    },
-    {
-      "numero": 2708,
-      "numeroLoja": "2000016785616077",
-      "data": "2026-12-20",
-      "total": 25.11,
-      "situacao": "Em aberto",
-      "loja": "Mercado Livre — conta VYPS",
-      "visto_em": "2026-12-20T20:38:08.187402-03:00",
-      "itens": [
-        {
-          "descricao": "Mouse Sem Fio USB Office Hoopson MS-037W",
-          "codigo": "MS-037W",
-          "quantidade": 1,
-          "valor": 25.11
-        }
-      ]
-    },
-    {
-      "numero": 2707,
-      "numeroLoja": "2000016779407479",
-      "data": "2026-12-20",
-      "total": 63.09,
-      "situacao": "Em aberto",
-      "loja": "Mercado Livre — conta VYPS",
-      "visto_em": "2026-12-20T13:11:27.235007-03:00",
-      "itens": [
-        {
-          "descricao": "Fonte de Alimentação 12V 2A Bivolt Para Fitas Led Cameras",
-          "codigo": "1000330000001",
-          "quantidade": 3,
-          "valor": 16.7
-        }
-      ]
-    },
-    {
-      "numero": 2706,
-      "numeroLoja": "2000020351392114",
-      "data": "2026-12-20",
-      "total": 31.9,
-      "situacao": "Em aberto",
-      "loja": "Mercado Livre — 2ª conta",
-      "visto_em": "2026-12-20T13:11:27.235007-03:00",
-      "itens": [
-        {
-          "descricao": "Controle Remoto para Smart TV Box Kapbom - KAP-1178",
-          "codigo": "KAP-1178",
-          "quantidade": 1,
-          "valor": 19.91
-        }
-      ]
-    },
-    {
-      "numero": 2705,
-      "numeroLoja": "2000020349750762",
-      "data": "2026-12-20",
-      "total": 43.99,
-      "situacao": "Em aberto",
-      "loja": "Mercado Livre — 2ª conta",
-      "visto_em": "2026-12-20T13:11:27.235007-03:00",
-      "itens": [
-        {
-          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
-          "codigo": "1810",
-          "quantidade": 1,
-          "valor": 38.0
-        }
-      ]
-    }
-  ],
+  "feed": [],
   "top_products_today": {
-    "by_quantity": [
-      {
-        "descricao": "Fonte de Alimentação 12V 2A Bivolt Para Fitas Led Cameras",
-        "codigo": "1000330000001",
-        "quantidade": 3,
-        "valor": 50.1
-      },
-      {
-        "descricao": "Caixa de Som Bluetooth Speaker 20W AIWA SP-01 15h IP65 TWS",
-        "codigo": "AWS-SP-01",
-        "quantidade": 1,
-        "valor": 329.91
-      },
-      {
-        "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
-        "codigo": "1810",
-        "quantidade": 1,
-        "valor": 38.0
-      },
-      {
-        "descricao": "Mouse Sem Fio USB Office Hoopson MS-037W",
-        "codigo": "MS-037W",
-        "quantidade": 1,
-        "valor": 25.11
-      },
-      {
-        "descricao": "Controle Remoto para Smart TV Box Kapbom - KAP-1178",
-        "codigo": "KAP-1178",
-        "quantidade": 1,
-        "valor": 19.91
-      }
-    ],
-    "by_value": [
-      {
-        "descricao": "Caixa de Som Bluetooth Speaker 20W AIWA SP-01 15h IP65 TWS",
-        "codigo": "AWS-SP-01",
-        "quantidade": 1,
-        "valor": 329.91
-      },
-      {
-        "descricao": "Fonte de Alimentação 12V 2A Bivolt Para Fitas Led Cameras",
-        "codigo": "1000330000001",
-        "quantidade": 3,
-        "valor": 50.1
-      },
-      {
-        "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
-        "codigo": "1810",
-        "quantidade": 1,
-        "valor": 38.0
-      },
-      {
-        "descricao": "Mouse Sem Fio USB Office Hoopson MS-037W",
-        "codigo": "MS-037W",
-        "quantidade": 1,
-        "valor": 25.11
-      },
-      {
-        "descricao": "Controle Remoto para Smart TV Box Kapbom - KAP-1178",
-        "codigo": "KAP-1178",
-        "quantidade": 1,
-        "valor": 19.91
-      }
-    ]
+    "by_quantity": [],
+    "by_value": []
   },
   "stock": {
     "category": "Câmeras (CFTV)",
@@ -565,10 +399,10 @@
     ],
     "zero_stock_all_products": 89
   },
-  "max_numero": 2709,
+  "max_numero": 2710,
   "last_error": null,
-  "digest": "fb3efa2118b76aaf",
-  "poll_count": 146,
-  "changed": false,
-  "changed_since": null
+  "digest": "0be2fcb861500b68",
+  "poll_count": 147,
+  "changed": true,
+  "changed_since": "2026-12-20T23:42:53.282787-03:00"
 }
