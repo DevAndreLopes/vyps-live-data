@@ -1,27 +1,31 @@
 {
   "schema_version": 1,
   "source": "Bling API v3 (OAuth2, somente leitura)",
-  "fetched_at": "2026-12-21T16:29:59.315313-03:00",
+  "fetched_at": "2026-12-21T22:46:43.622523-03:00",
   "poll_interval_seconds": 900,
   "today": {
     "date": "2026-12-21",
-    "orders": 1,
-    "total": 264.81,
-    "ticket_medio": 264.81,
+    "orders": 5,
+    "total": 735.73,
+    "ticket_medio": 147.15,
     "atendido": {
       "orders": 0,
       "total": 0.0
     },
     "by_situacao": {
       "Em aberto": {
-        "orders": 1,
-        "total": 264.81
+        "orders": 5,
+        "total": 735.73
       }
     },
     "by_loja": {
+      "Mercado Livre — 2ª conta": {
+        "orders": 3,
+        "total": 171.02
+      },
       "Mercado Livre — conta VYPS": {
-        "orders": 1,
-        "total": 264.81
+        "orders": 2,
+        "total": 564.71
       }
     }
   },
@@ -57,17 +61,17 @@
   },
   "month_to_date": {
     "period": "2026-12-01..2026-12-21",
-    "orders": 177,
-    "total": 17014.1,
-    "ticket_medio": 96.12,
+    "orders": 181,
+    "total": 17485.02,
+    "ticket_medio": 96.6,
     "atendido": {
       "orders": 152,
       "total": 12883.86
     },
     "by_situacao": {
       "Em aberto": {
-        "orders": 6,
-        "total": 722.56
+        "orders": 10,
+        "total": 1193.48
       },
       "Atendido": {
         "orders": 152,
@@ -79,13 +83,13 @@
       }
     },
     "by_loja": {
-      "Mercado Livre — conta VYPS": {
-        "orders": 32,
-        "total": 6859.08
-      },
       "Mercado Livre — 2ª conta": {
-        "orders": 62,
-        "total": 5931.12
+        "orders": 65,
+        "total": 6102.14
+      },
+      "Mercado Livre — conta VYPS": {
+        "orders": 33,
+        "total": 7158.98
       },
       "Shopee": {
         "orders": 81,
@@ -98,6 +102,74 @@
     }
   },
   "last_orders": [
+    {
+      "numero": 2715,
+      "numeroLoja": "2000020386497054",
+      "data": "2026-12-21",
+      "total": 38.0,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — 2ª conta",
+      "visto_em": "2026-12-21T22:46:48.050938-03:00",
+      "itens": [
+        {
+          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+          "codigo": "1810",
+          "quantidade": 1,
+          "valor": 38.0
+        }
+      ]
+    },
+    {
+      "numero": 2714,
+      "numeroLoja": "2000020385540366",
+      "data": "2026-12-21",
+      "total": 56.91,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — 2ª conta",
+      "visto_em": "2026-12-21T22:46:48.050938-03:00",
+      "itens": [
+        {
+          "descricao": "Base Suporte Para Notebook Até 15,4' Com Cooler Knup Kp-9014",
+          "codigo": "KP-9014",
+          "quantidade": 1,
+          "valor": 56.91
+        }
+      ]
+    },
+    {
+      "numero": 2713,
+      "numeroLoja": "2000016809970257",
+      "data": "2026-12-21",
+      "total": 299.9,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — conta VYPS",
+      "visto_em": "2026-12-21T22:46:48.050938-03:00",
+      "itens": [
+        {
+          "descricao": "Smart TV Box 4K 16GB Android 11 Aquario STV-3000Plus",
+          "codigo": "STV-3000PLUS",
+          "quantidade": 1,
+          "valor": 299.9
+        }
+      ]
+    },
+    {
+      "numero": 2712,
+      "numeroLoja": "2000016806852453",
+      "data": "2026-12-21",
+      "total": 76.11,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — 2ª conta",
+      "visto_em": "2026-12-21T22:46:48.050938-03:00",
+      "itens": [
+        {
+          "descricao": "Lampada Led 18W de Embutir Elgin Quadrado 6500k Branca Fria",
+          "codigo": "WS01",
+          "quantidade": 2,
+          "valor": 35.06
+        }
+      ]
+    },
     {
       "numero": 2711,
       "numeroLoja": "2000016798540957",
@@ -199,77 +271,77 @@
           "valor": 19.91
         }
       ]
-    },
-    {
-      "numero": 2705,
-      "numeroLoja": "2000020349750762",
-      "data": "2026-12-20",
-      "total": 43.99,
-      "situacao": "Atendido",
-      "loja": "Mercado Livre — 2ª conta",
-      "visto_em": "2026-12-20T13:11:27.235007-03:00",
-      "itens": [
-        {
-          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
-          "codigo": "1810",
-          "quantidade": 1,
-          "valor": 38.0
-        }
-      ]
-    },
-    {
-      "numero": 2704,
-      "numeroLoja": "2000016772359393",
-      "data": "2026-12-19",
-      "total": 38.0,
-      "situacao": "Em aberto",
-      "loja": "Mercado Livre — 2ª conta",
-      "visto_em": "2026-12-20T02:42:36.448770-03:00",
-      "itens": [
-        {
-          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
-          "codigo": "1810",
-          "quantidade": 1,
-          "valor": 38.0
-        }
-      ]
-    },
-    {
-      "numero": 2703,
-      "numeroLoja": "2000016346413089",
-      "data": "2026-12-19",
-      "total": 69.91,
-      "situacao": "Cancelado",
-      "loja": "Mercado Livre — 2ª conta",
-      "visto_em": "2026-12-19T21:40:14.366704-03:00",
-      "itens": [
-        {
-          "descricao": "Kit Teclado e Mouse com fio Gamer Branco Hoopson TPC-096KB",
-          "codigo": "TPC-096KB",
-          "quantidade": 1,
-          "valor": 69.91
-        }
-      ]
-    },
-    {
-      "numero": 2702,
-      "numeroLoja": "2000016769867693",
-      "data": "2026-12-19",
-      "total": 89.82,
-      "situacao": "Atendido",
-      "loja": "Mercado Livre — conta VYPS",
-      "visto_em": "2026-12-19T21:40:14.366704-03:00",
-      "itens": [
-        {
-          "descricao": "Gabinete Office Fortrek GO12 Compact",
-          "codigo": "85738",
-          "quantidade": 1,
-          "valor": 89.82
-        }
-      ]
     }
   ],
   "feed": [
+    {
+      "numero": 2715,
+      "numeroLoja": "2000020386497054",
+      "data": "2026-12-21",
+      "total": 38.0,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — 2ª conta",
+      "visto_em": "2026-12-21T22:46:48.050938-03:00",
+      "itens": [
+        {
+          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+          "codigo": "1810",
+          "quantidade": 1,
+          "valor": 38.0
+        }
+      ]
+    },
+    {
+      "numero": 2714,
+      "numeroLoja": "2000020385540366",
+      "data": "2026-12-21",
+      "total": 56.91,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — 2ª conta",
+      "visto_em": "2026-12-21T22:46:48.050938-03:00",
+      "itens": [
+        {
+          "descricao": "Base Suporte Para Notebook Até 15,4' Com Cooler Knup Kp-9014",
+          "codigo": "KP-9014",
+          "quantidade": 1,
+          "valor": 56.91
+        }
+      ]
+    },
+    {
+      "numero": 2713,
+      "numeroLoja": "2000016809970257",
+      "data": "2026-12-21",
+      "total": 299.9,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — conta VYPS",
+      "visto_em": "2026-12-21T22:46:48.050938-03:00",
+      "itens": [
+        {
+          "descricao": "Smart TV Box 4K 16GB Android 11 Aquario STV-3000Plus",
+          "codigo": "STV-3000PLUS",
+          "quantidade": 1,
+          "valor": 299.9
+        }
+      ]
+    },
+    {
+      "numero": 2712,
+      "numeroLoja": "2000016806852453",
+      "data": "2026-12-21",
+      "total": 76.11,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — 2ª conta",
+      "visto_em": "2026-12-21T22:46:48.050938-03:00",
+      "itens": [
+        {
+          "descricao": "Lampada Led 18W de Embutir Elgin Quadrado 6500k Branca Fria",
+          "codigo": "WS01",
+          "quantidade": 2,
+          "valor": 35.06
+        }
+      ]
+    },
     {
       "numero": 2711,
       "numeroLoja": "2000016798540957",
@@ -295,14 +367,62 @@
         "codigo": "85738",
         "quantidade": 2,
         "valor": 259.82
+      },
+      {
+        "descricao": "Lampada Led 18W de Embutir Elgin Quadrado 6500k Branca Fria",
+        "codigo": "WS01",
+        "quantidade": 2,
+        "valor": 70.12
+      },
+      {
+        "descricao": "Smart TV Box 4K 16GB Android 11 Aquario STV-3000Plus",
+        "codigo": "STV-3000PLUS",
+        "quantidade": 1,
+        "valor": 299.9
+      },
+      {
+        "descricao": "Base Suporte Para Notebook Até 15,4' Com Cooler Knup Kp-9014",
+        "codigo": "KP-9014",
+        "quantidade": 1,
+        "valor": 56.91
+      },
+      {
+        "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+        "codigo": "1810",
+        "quantidade": 1,
+        "valor": 38.0
       }
     ],
     "by_value": [
+      {
+        "descricao": "Smart TV Box 4K 16GB Android 11 Aquario STV-3000Plus",
+        "codigo": "STV-3000PLUS",
+        "quantidade": 1,
+        "valor": 299.9
+      },
       {
         "descricao": "Gabinete Office Fortrek GO12 Compact",
         "codigo": "85738",
         "quantidade": 2,
         "valor": 259.82
+      },
+      {
+        "descricao": "Lampada Led 18W de Embutir Elgin Quadrado 6500k Branca Fria",
+        "codigo": "WS01",
+        "quantidade": 2,
+        "valor": 70.12
+      },
+      {
+        "descricao": "Base Suporte Para Notebook Até 15,4' Com Cooler Knup Kp-9014",
+        "codigo": "KP-9014",
+        "quantidade": 1,
+        "valor": 56.91
+      },
+      {
+        "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+        "codigo": "1810",
+        "quantidade": 1,
+        "valor": 38.0
       }
     ]
   },
@@ -443,12 +563,12 @@
         "saldo": 1
       }
     ],
-    "zero_stock_all_products": 90
+    "zero_stock_all_products": 91
   },
-  "max_numero": 2711,
+  "max_numero": 2715,
   "last_error": null,
-  "digest": "6007ccb72a71d473",
-  "poll_count": 148,
+  "digest": "9f7878d87136ea23",
+  "poll_count": 149,
   "changed": true,
-  "changed_since": "2026-12-21T06:44:41.997737-03:00"
+  "changed_since": "2026-12-21T16:29:59.315313-03:00"
 }
