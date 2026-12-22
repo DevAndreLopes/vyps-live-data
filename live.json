@@ -1,19 +1,33 @@
 {
   "schema_version": 1,
   "source": "Bling API v3 (OAuth2, somente leitura)",
-  "fetched_at": "2026-12-22T12:46:01.650674-03:00",
+  "fetched_at": "2026-12-22T18:04:52.686047-03:00",
   "poll_interval_seconds": 900,
   "today": {
     "date": "2026-12-22",
-    "orders": 0,
-    "total": 0.0,
-    "ticket_medio": null,
+    "orders": 3,
+    "total": 237.99,
+    "ticket_medio": 79.33,
     "atendido": {
-      "orders": 0,
-      "total": 0.0
+      "orders": 1,
+      "total": 152.0
     },
-    "by_situacao": {},
-    "by_loja": {}
+    "by_situacao": {
+      "Em aberto": {
+        "orders": 2,
+        "total": 85.99
+      },
+      "Atendido": {
+        "orders": 1,
+        "total": 152.0
+      }
+    },
+    "by_loja": {
+      "Mercado Livre — 2ª conta": {
+        "orders": 3,
+        "total": 237.99
+      }
+    }
   },
   "yesterday": {
     "date": "2026-12-21",
@@ -43,21 +57,21 @@
   },
   "month_to_date": {
     "period": "2026-12-01..2026-12-22",
-    "orders": 181,
-    "total": 17485.02,
-    "ticket_medio": 96.6,
+    "orders": 184,
+    "total": 17723.01,
+    "ticket_medio": 96.32,
     "atendido": {
-      "orders": 152,
-      "total": 12883.86
+      "orders": 154,
+      "total": 13060.97
     },
     "by_situacao": {
       "Em aberto": {
-        "orders": 10,
-        "total": 1193.48
+        "orders": 11,
+        "total": 1254.36
       },
       "Atendido": {
-        "orders": 152,
-        "total": 12883.86
+        "orders": 154,
+        "total": 13060.97
       },
       "Cancelado": {
         "orders": 19,
@@ -66,8 +80,8 @@
     },
     "by_loja": {
       "Mercado Livre — 2ª conta": {
-        "orders": 65,
-        "total": 6102.14
+        "orders": 68,
+        "total": 6340.13
       },
       "Mercado Livre — conta VYPS": {
         "orders": 33,
@@ -84,6 +98,57 @@
     }
   },
   "last_orders": [
+    {
+      "numero": 2718,
+      "numeroLoja": "2000016825900097",
+      "data": "2026-12-22",
+      "total": 38.0,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — 2ª conta",
+      "visto_em": "2026-12-22T18:04:55.488548-03:00",
+      "itens": [
+        {
+          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+          "codigo": "1810",
+          "quantidade": 1,
+          "valor": 38.0
+        }
+      ]
+    },
+    {
+      "numero": 2717,
+      "numeroLoja": "2000016825845937",
+      "data": "2026-12-22",
+      "total": 47.99,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — 2ª conta",
+      "visto_em": "2026-12-22T18:04:55.488548-03:00",
+      "itens": [
+        {
+          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+          "codigo": "1810",
+          "quantidade": 1,
+          "valor": 38.0
+        }
+      ]
+    },
+    {
+      "numero": 2716,
+      "numeroLoja": "2000016825092435",
+      "data": "2026-12-22",
+      "total": 152.0,
+      "situacao": "Atendido",
+      "loja": "Mercado Livre — 2ª conta",
+      "visto_em": "2026-12-22T18:04:55.488548-03:00",
+      "itens": [
+        {
+          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+          "codigo": "1810",
+          "quantidade": 4,
+          "valor": 38.0
+        }
+      ]
+    },
     {
       "numero": 2715,
       "numeroLoja": "2000020386497054",
@@ -202,63 +267,78 @@
           "valor": 329.91
         }
       ]
-    },
+    }
+  ],
+  "feed": [
     {
-      "numero": 2708,
-      "numeroLoja": "2000016785616077",
-      "data": "2026-12-20",
-      "total": 25.11,
+      "numero": 2718,
+      "numeroLoja": "2000016825900097",
+      "data": "2026-12-22",
+      "total": 38.0,
       "situacao": "Em aberto",
-      "loja": "Mercado Livre — conta VYPS",
-      "visto_em": "2026-12-20T20:38:08.187402-03:00",
+      "loja": "Mercado Livre — 2ª conta",
+      "visto_em": "2026-12-22T18:04:55.488548-03:00",
       "itens": [
         {
-          "descricao": "Mouse Sem Fio USB Office Hoopson MS-037W",
-          "codigo": "MS-037W",
+          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+          "codigo": "1810",
           "quantidade": 1,
-          "valor": 25.11
+          "valor": 38.0
         }
       ]
     },
     {
-      "numero": 2707,
-      "numeroLoja": "2000016779407479",
-      "data": "2026-12-20",
-      "total": 63.09,
-      "situacao": "Atendido",
-      "loja": "Mercado Livre — conta VYPS",
-      "visto_em": "2026-12-20T13:11:27.235007-03:00",
+      "numero": 2717,
+      "numeroLoja": "2000016825845937",
+      "data": "2026-12-22",
+      "total": 47.99,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — 2ª conta",
+      "visto_em": "2026-12-22T18:04:55.488548-03:00",
       "itens": [
         {
-          "descricao": "Fonte de Alimentação 12V 2A Bivolt Para Fitas Led Cameras",
-          "codigo": "1000330000001",
-          "quantidade": 3,
-          "valor": 16.7
+          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+          "codigo": "1810",
+          "quantidade": 1,
+          "valor": 38.0
         }
       ]
     },
     {
-      "numero": 2706,
-      "numeroLoja": "2000020351392114",
-      "data": "2026-12-20",
-      "total": 31.9,
+      "numero": 2716,
+      "numeroLoja": "2000016825092435",
+      "data": "2026-12-22",
+      "total": 152.0,
       "situacao": "Atendido",
       "loja": "Mercado Livre — 2ª conta",
-      "visto_em": "2026-12-20T13:11:27.235007-03:00",
+      "visto_em": "2026-12-22T18:04:55.488548-03:00",
       "itens": [
         {
-          "descricao": "Controle Remoto para Smart TV Box Kapbom - KAP-1178",
-          "codigo": "KAP-1178",
-          "quantidade": 1,
-          "valor": 19.91
+          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+          "codigo": "1810",
+          "quantidade": 4,
+          "valor": 38.0
         }
       ]
     }
   ],
-  "feed": [],
   "top_products_today": {
-    "by_quantity": [],
-    "by_value": []
+    "by_quantity": [
+      {
+        "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+        "codigo": "1810",
+        "quantidade": 6,
+        "valor": 228.0
+      }
+    ],
+    "by_value": [
+      {
+        "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+        "codigo": "1810",
+        "quantidade": 6,
+        "valor": 228.0
+      }
+    ]
   },
   "stock": {
     "category": "Câmeras (CFTV)",
@@ -399,10 +479,10 @@
     ],
     "zero_stock_all_products": 91
   },
-  "max_numero": 2715,
+  "max_numero": 2718,
   "last_error": null,
-  "digest": "00799fd7fc65141f",
-  "poll_count": 151,
-  "changed": false,
-  "changed_since": null
+  "digest": "bfc503de4a12a9fb",
+  "poll_count": 152,
+  "changed": true,
+  "changed_since": "2026-12-22T12:46:01.650674-03:00"
 }
