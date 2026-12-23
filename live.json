@@ -1,9 +1,21 @@
 {
   "schema_version": 1,
   "source": "Bling API v3 (OAuth2, somente leitura)",
-  "fetched_at": "2026-12-22T22:27:03.537724-03:00",
+  "fetched_at": "2026-12-23T04:44:41.631733-03:00",
   "poll_interval_seconds": 900,
   "today": {
+    "date": "2026-12-23",
+    "orders": 0,
+    "total": 0.0,
+    "ticket_medio": null,
+    "atendido": {
+      "orders": 0,
+      "total": 0.0
+    },
+    "by_situacao": {},
+    "by_loja": {}
+  },
+  "yesterday": {
     "date": "2026-12-22",
     "orders": 5,
     "total": 332.9,
@@ -29,34 +41,8 @@
       }
     }
   },
-  "yesterday": {
-    "date": "2026-12-21",
-    "orders": 5,
-    "total": 735.73,
-    "ticket_medio": 147.15,
-    "atendido": {
-      "orders": 0,
-      "total": 0.0
-    },
-    "by_situacao": {
-      "Em aberto": {
-        "orders": 5,
-        "total": 735.73
-      }
-    },
-    "by_loja": {
-      "Mercado Livre — 2ª conta": {
-        "orders": 3,
-        "total": 171.02
-      },
-      "Mercado Livre — conta VYPS": {
-        "orders": 2,
-        "total": 564.71
-      }
-    }
-  },
   "month_to_date": {
-    "period": "2026-12-01..2026-12-22",
+    "period": "2026-12-01..2026-12-23",
     "orders": 186,
     "total": 17817.92,
     "ticket_medio": 95.8,
@@ -269,122 +255,10 @@
       ]
     }
   ],
-  "feed": [
-    {
-      "numero": 2720,
-      "numeroLoja": "2000020405981186",
-      "data": "2026-12-22",
-      "total": 38.0,
-      "situacao": "Em aberto",
-      "loja": "Mercado Livre — 2ª conta",
-      "visto_em": "2026-12-22T22:27:07.794942-03:00",
-      "itens": [
-        {
-          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
-          "codigo": "1810",
-          "quantidade": 1,
-          "valor": 38.0
-        }
-      ]
-    },
-    {
-      "numero": 2719,
-      "numeroLoja": "2000016827959493",
-      "data": "2026-12-22",
-      "total": 56.91,
-      "situacao": "Em aberto",
-      "loja": "Mercado Livre — 2ª conta",
-      "visto_em": "2026-12-22T22:27:07.794942-03:00",
-      "itens": [
-        {
-          "descricao": "Fone de Ouvido com Fio Mic Headset Onistek ON-FN626 Cor:Branco",
-          "codigo": "ON-FN626B",
-          "quantidade": 1,
-          "valor": 56.91
-        }
-      ]
-    },
-    {
-      "numero": 2718,
-      "numeroLoja": "2000016825900097",
-      "data": "2026-12-22",
-      "total": 38.0,
-      "situacao": "Em aberto",
-      "loja": "Mercado Livre — 2ª conta",
-      "visto_em": "2026-12-22T18:04:55.488548-03:00",
-      "itens": [
-        {
-          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
-          "codigo": "1810",
-          "quantidade": 1,
-          "valor": 38.0
-        }
-      ]
-    },
-    {
-      "numero": 2717,
-      "numeroLoja": "2000016825845937",
-      "data": "2026-12-22",
-      "total": 47.99,
-      "situacao": "Em aberto",
-      "loja": "Mercado Livre — 2ª conta",
-      "visto_em": "2026-12-22T18:04:55.488548-03:00",
-      "itens": [
-        {
-          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
-          "codigo": "1810",
-          "quantidade": 1,
-          "valor": 38.0
-        }
-      ]
-    },
-    {
-      "numero": 2716,
-      "numeroLoja": "2000016825092435",
-      "data": "2026-12-22",
-      "total": 152.0,
-      "situacao": "Atendido",
-      "loja": "Mercado Livre — 2ª conta",
-      "visto_em": "2026-12-22T18:04:55.488548-03:00",
-      "itens": [
-        {
-          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
-          "codigo": "1810",
-          "quantidade": 4,
-          "valor": 38.0
-        }
-      ]
-    }
-  ],
+  "feed": [],
   "top_products_today": {
-    "by_quantity": [
-      {
-        "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
-        "codigo": "1810",
-        "quantidade": 7,
-        "valor": 266.0
-      },
-      {
-        "descricao": "Fone de Ouvido com Fio Mic Headset Onistek ON-FN626 Cor:Branco",
-        "codigo": "ON-FN626B",
-        "quantidade": 1,
-        "valor": 56.91
-      }
-    ],
-    "by_value": [
-      {
-        "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
-        "codigo": "1810",
-        "quantidade": 7,
-        "valor": 266.0
-      },
-      {
-        "descricao": "Fone de Ouvido com Fio Mic Headset Onistek ON-FN626 Cor:Branco",
-        "codigo": "ON-FN626B",
-        "quantidade": 1,
-        "valor": 56.91
-      }
-    ]
+    "by_quantity": [],
+    "by_value": []
   },
   "stock": {
     "category": "Câmeras (CFTV)",
@@ -527,8 +401,8 @@
   },
   "max_numero": 2720,
   "last_error": null,
-  "digest": "09d598d63ebaa335",
-  "poll_count": 153,
+  "digest": "0258ee057bdaa167",
+  "poll_count": 154,
   "changed": true,
-  "changed_since": "2026-12-22T18:04:52.686047-03:00"
+  "changed_since": "2026-12-22T22:27:03.537724-03:00"
 }
