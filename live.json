@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
   "source": "Bling API v3 (OAuth2, somente leitura)",
-  "fetched_at": "2026-12-22T18:04:52.686047-03:00",
+  "fetched_at": "2026-12-22T22:27:03.537724-03:00",
   "poll_interval_seconds": 900,
   "today": {
     "date": "2026-12-22",
-    "orders": 3,
-    "total": 237.99,
-    "ticket_medio": 79.33,
+    "orders": 5,
+    "total": 332.9,
+    "ticket_medio": 66.58,
     "atendido": {
       "orders": 1,
       "total": 152.0
     },
     "by_situacao": {
       "Em aberto": {
-        "orders": 2,
-        "total": 85.99
+        "orders": 4,
+        "total": 180.9
       },
       "Atendido": {
         "orders": 1,
@@ -24,8 +24,8 @@
     },
     "by_loja": {
       "Mercado Livre — 2ª conta": {
-        "orders": 3,
-        "total": 237.99
+        "orders": 5,
+        "total": 332.9
       }
     }
   },
@@ -57,17 +57,17 @@
   },
   "month_to_date": {
     "period": "2026-12-01..2026-12-22",
-    "orders": 184,
-    "total": 17723.01,
-    "ticket_medio": 96.32,
+    "orders": 186,
+    "total": 17817.92,
+    "ticket_medio": 95.8,
     "atendido": {
       "orders": 154,
       "total": 13060.97
     },
     "by_situacao": {
       "Em aberto": {
-        "orders": 11,
-        "total": 1254.36
+        "orders": 13,
+        "total": 1349.27
       },
       "Atendido": {
         "orders": 154,
@@ -80,8 +80,8 @@
     },
     "by_loja": {
       "Mercado Livre — 2ª conta": {
-        "orders": 68,
-        "total": 6340.13
+        "orders": 70,
+        "total": 6435.04
       },
       "Mercado Livre — conta VYPS": {
         "orders": 33,
@@ -98,6 +98,40 @@
     }
   },
   "last_orders": [
+    {
+      "numero": 2720,
+      "numeroLoja": "2000020405981186",
+      "data": "2026-12-22",
+      "total": 38.0,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — 2ª conta",
+      "visto_em": "2026-12-22T22:27:07.794942-03:00",
+      "itens": [
+        {
+          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+          "codigo": "1810",
+          "quantidade": 1,
+          "valor": 38.0
+        }
+      ]
+    },
+    {
+      "numero": 2719,
+      "numeroLoja": "2000016827959493",
+      "data": "2026-12-22",
+      "total": 56.91,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — 2ª conta",
+      "visto_em": "2026-12-22T22:27:07.794942-03:00",
+      "itens": [
+        {
+          "descricao": "Fone de Ouvido com Fio Mic Headset Onistek ON-FN626 Cor:Branco",
+          "codigo": "ON-FN626B",
+          "quantidade": 1,
+          "valor": 56.91
+        }
+      ]
+    },
     {
       "numero": 2718,
       "numeroLoja": "2000016825900097",
@@ -233,43 +267,43 @@
           "valor": 129.91
         }
       ]
-    },
+    }
+  ],
+  "feed": [
     {
-      "numero": 2710,
-      "numeroLoja": "2000016793160051",
-      "data": "2026-12-20",
-      "total": 87.99,
-      "situacao": "Atendido",
+      "numero": 2720,
+      "numeroLoja": "2000020405981186",
+      "data": "2026-12-22",
+      "total": 38.0,
+      "situacao": "Em aberto",
       "loja": "Mercado Livre — 2ª conta",
-      "visto_em": "2026-12-21T06:44:46.380024-03:00",
+      "visto_em": "2026-12-22T22:27:07.794942-03:00",
       "itens": [
         {
           "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
           "codigo": "1810",
-          "quantidade": 2,
+          "quantidade": 1,
           "valor": 38.0
         }
       ]
     },
     {
-      "numero": 2709,
-      "numeroLoja": "2000016789325193",
-      "data": "2026-12-20",
-      "total": 374.51,
-      "situacao": "Atendido",
+      "numero": 2719,
+      "numeroLoja": "2000016827959493",
+      "data": "2026-12-22",
+      "total": 56.91,
+      "situacao": "Em aberto",
       "loja": "Mercado Livre — 2ª conta",
-      "visto_em": "2026-12-20T20:38:08.187402-03:00",
+      "visto_em": "2026-12-22T22:27:07.794942-03:00",
       "itens": [
         {
-          "descricao": "Caixa de Som Bluetooth Speaker 20W AIWA SP-01 15h IP65 TWS",
-          "codigo": "AWS-SP-01",
+          "descricao": "Fone de Ouvido com Fio Mic Headset Onistek ON-FN626 Cor:Branco",
+          "codigo": "ON-FN626B",
           "quantidade": 1,
-          "valor": 329.91
+          "valor": 56.91
         }
       ]
-    }
-  ],
-  "feed": [
+    },
     {
       "numero": 2718,
       "numeroLoja": "2000016825900097",
@@ -327,16 +361,28 @@
       {
         "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
         "codigo": "1810",
-        "quantidade": 6,
-        "valor": 228.0
+        "quantidade": 7,
+        "valor": 266.0
+      },
+      {
+        "descricao": "Fone de Ouvido com Fio Mic Headset Onistek ON-FN626 Cor:Branco",
+        "codigo": "ON-FN626B",
+        "quantidade": 1,
+        "valor": 56.91
       }
     ],
     "by_value": [
       {
         "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
         "codigo": "1810",
-        "quantidade": 6,
-        "valor": 228.0
+        "quantidade": 7,
+        "valor": 266.0
+      },
+      {
+        "descricao": "Fone de Ouvido com Fio Mic Headset Onistek ON-FN626 Cor:Branco",
+        "codigo": "ON-FN626B",
+        "quantidade": 1,
+        "valor": 56.91
       }
     ]
   },
@@ -479,10 +525,10 @@
     ],
     "zero_stock_all_products": 91
   },
-  "max_numero": 2718,
+  "max_numero": 2720,
   "last_error": null,
-  "digest": "bfc503de4a12a9fb",
-  "poll_count": 152,
+  "digest": "09d598d63ebaa335",
+  "poll_count": 153,
   "changed": true,
-  "changed_since": "2026-12-22T12:46:01.650674-03:00"
+  "changed_since": "2026-12-22T18:04:52.686047-03:00"
 }
