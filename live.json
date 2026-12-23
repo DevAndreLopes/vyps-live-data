@@ -1,19 +1,29 @@
 {
   "schema_version": 1,
   "source": "Bling API v3 (OAuth2, somente leitura)",
-  "fetched_at": "2026-12-23T12:14:40.498576-03:00",
+  "fetched_at": "2026-12-23T17:45:07.347396-03:00",
   "poll_interval_seconds": 900,
   "today": {
     "date": "2026-12-23",
-    "orders": 0,
-    "total": 0.0,
-    "ticket_medio": null,
+    "orders": 3,
+    "total": 161.99,
+    "ticket_medio": 54.0,
     "atendido": {
       "orders": 0,
       "total": 0.0
     },
-    "by_situacao": {},
-    "by_loja": {}
+    "by_situacao": {
+      "Em aberto": {
+        "orders": 3,
+        "total": 161.99
+      }
+    },
+    "by_loja": {
+      "Mercado Livre — 2ª conta": {
+        "orders": 3,
+        "total": 161.99
+      }
+    }
   },
   "yesterday": {
     "date": "2026-12-22",
@@ -43,21 +53,21 @@
   },
   "month_to_date": {
     "period": "2026-12-01..2026-12-23",
-    "orders": 186,
-    "total": 17817.92,
-    "ticket_medio": 95.8,
+    "orders": 189,
+    "total": 17979.91,
+    "ticket_medio": 95.13,
     "atendido": {
-      "orders": 154,
-      "total": 13060.97
+      "orders": 153,
+      "total": 13019.06
     },
     "by_situacao": {
       "Em aberto": {
-        "orders": 13,
-        "total": 1349.27
+        "orders": 17,
+        "total": 1553.17
       },
       "Atendido": {
-        "orders": 154,
-        "total": 13060.97
+        "orders": 153,
+        "total": 13019.06
       },
       "Cancelado": {
         "orders": 19,
@@ -66,8 +76,8 @@
     },
     "by_loja": {
       "Mercado Livre — 2ª conta": {
-        "orders": 70,
-        "total": 6435.04
+        "orders": 73,
+        "total": 6597.03
       },
       "Mercado Livre — conta VYPS": {
         "orders": 33,
@@ -84,6 +94,57 @@
     }
   },
   "last_orders": [
+    {
+      "numero": 2723,
+      "numeroLoja": "2000020417703058",
+      "data": "2026-12-23",
+      "total": 38.0,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — 2ª conta",
+      "visto_em": "2026-12-23T17:45:11.458767-03:00",
+      "itens": [
+        {
+          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+          "codigo": "1810",
+          "quantidade": 1,
+          "valor": 38.0
+        }
+      ]
+    },
+    {
+      "numero": 2722,
+      "numeroLoja": "2000020416394224",
+      "data": "2026-12-23",
+      "total": 47.99,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — 2ª conta",
+      "visto_em": "2026-12-23T17:45:11.458767-03:00",
+      "itens": [
+        {
+          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+          "codigo": "1810",
+          "quantidade": 1,
+          "valor": 38.0
+        }
+      ]
+    },
+    {
+      "numero": 2721,
+      "numeroLoja": "2000016799718043",
+      "data": "2026-12-23",
+      "total": 76.0,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — 2ª conta",
+      "visto_em": "2026-12-23T17:45:11.458767-03:00",
+      "itens": [
+        {
+          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+          "codigo": "1810",
+          "quantidade": 2,
+          "valor": 38.0
+        }
+      ]
+    },
     {
       "numero": 2720,
       "numeroLoja": "2000020405981186",
@@ -202,63 +263,78 @@
           "valor": 56.91
         }
       ]
-    },
+    }
+  ],
+  "feed": [
     {
-      "numero": 2713,
-      "numeroLoja": "2000016809970257",
-      "data": "2026-12-21",
-      "total": 299.9,
-      "situacao": "Em aberto",
-      "loja": "Mercado Livre — conta VYPS",
-      "visto_em": "2026-12-21T22:46:48.050938-03:00",
-      "itens": [
-        {
-          "descricao": "Smart TV Box 4K 16GB Android 11 Aquario STV-3000Plus",
-          "codigo": "STV-3000PLUS",
-          "quantidade": 1,
-          "valor": 299.9
-        }
-      ]
-    },
-    {
-      "numero": 2712,
-      "numeroLoja": "2000016806852453",
-      "data": "2026-12-21",
-      "total": 76.11,
+      "numero": 2723,
+      "numeroLoja": "2000020417703058",
+      "data": "2026-12-23",
+      "total": 38.0,
       "situacao": "Em aberto",
       "loja": "Mercado Livre — 2ª conta",
-      "visto_em": "2026-12-21T22:46:48.050938-03:00",
+      "visto_em": "2026-12-23T17:45:11.458767-03:00",
       "itens": [
         {
-          "descricao": "Lampada Led 18W de Embutir Elgin Quadrado 6500k Branca Fria",
-          "codigo": "WS01",
-          "quantidade": 2,
-          "valor": 35.06
+          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+          "codigo": "1810",
+          "quantidade": 1,
+          "valor": 38.0
         }
       ]
     },
     {
-      "numero": 2711,
-      "numeroLoja": "2000016798540957",
-      "data": "2026-12-21",
-      "total": 264.81,
+      "numero": 2722,
+      "numeroLoja": "2000020416394224",
+      "data": "2026-12-23",
+      "total": 47.99,
       "situacao": "Em aberto",
-      "loja": "Mercado Livre — conta VYPS",
-      "visto_em": "2026-12-21T16:30:03.803575-03:00",
+      "loja": "Mercado Livre — 2ª conta",
+      "visto_em": "2026-12-23T17:45:11.458767-03:00",
       "itens": [
         {
-          "descricao": "Gabinete Office Fortrek GO12 Compact",
-          "codigo": "85738",
+          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+          "codigo": "1810",
+          "quantidade": 1,
+          "valor": 38.0
+        }
+      ]
+    },
+    {
+      "numero": 2721,
+      "numeroLoja": "2000016799718043",
+      "data": "2026-12-23",
+      "total": 76.0,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — 2ª conta",
+      "visto_em": "2026-12-23T17:45:11.458767-03:00",
+      "itens": [
+        {
+          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+          "codigo": "1810",
           "quantidade": 2,
-          "valor": 129.91
+          "valor": 38.0
         }
       ]
     }
   ],
-  "feed": [],
   "top_products_today": {
-    "by_quantity": [],
-    "by_value": []
+    "by_quantity": [
+      {
+        "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+        "codigo": "1810",
+        "quantidade": 4,
+        "valor": 152.0
+      }
+    ],
+    "by_value": [
+      {
+        "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+        "codigo": "1810",
+        "quantidade": 4,
+        "valor": 152.0
+      }
+    ]
   },
   "stock": {
     "category": "Câmeras (CFTV)",
@@ -399,10 +475,10 @@
     ],
     "zero_stock_all_products": 91
   },
-  "max_numero": 2720,
+  "max_numero": 2723,
   "last_error": null,
-  "digest": "0258ee057bdaa167",
-  "poll_count": 155,
-  "changed": false,
-  "changed_since": null
+  "digest": "c35ffa2e3d84b500",
+  "poll_count": 156,
+  "changed": true,
+  "changed_since": "2026-12-23T12:14:40.498576-03:00"
 }
