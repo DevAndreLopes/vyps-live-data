@@ -1,9 +1,21 @@
 {
   "schema_version": 1,
   "source": "Bling API v3 (OAuth2, somente leitura)",
-  "fetched_at": "2026-12-23T21:55:36.171489-03:00",
+  "fetched_at": "2026-12-24T04:15:08.497828-03:00",
   "poll_interval_seconds": 900,
   "today": {
+    "date": "2026-12-24",
+    "orders": 0,
+    "total": 0.0,
+    "ticket_medio": null,
+    "atendido": {
+      "orders": 0,
+      "total": 0.0
+    },
+    "by_situacao": {},
+    "by_loja": {}
+  },
+  "yesterday": {
     "date": "2026-12-23",
     "orders": 4,
     "total": 228.62,
@@ -25,34 +37,8 @@
       }
     }
   },
-  "yesterday": {
-    "date": "2026-12-22",
-    "orders": 5,
-    "total": 332.9,
-    "ticket_medio": 66.58,
-    "atendido": {
-      "orders": 1,
-      "total": 152.0
-    },
-    "by_situacao": {
-      "Em aberto": {
-        "orders": 4,
-        "total": 180.9
-      },
-      "Atendido": {
-        "orders": 1,
-        "total": 152.0
-      }
-    },
-    "by_loja": {
-      "Mercado Livre — 2ª conta": {
-        "orders": 5,
-        "total": 332.9
-      }
-    }
-  },
   "month_to_date": {
-    "period": "2026-12-01..2026-12-23",
+    "period": "2026-12-01..2026-12-24",
     "orders": 190,
     "total": 18046.54,
     "ticket_medio": 94.98,
@@ -265,105 +251,10 @@
       ]
     }
   ],
-  "feed": [
-    {
-      "numero": 2724,
-      "numeroLoja": "2000016843836281",
-      "data": "2026-12-23",
-      "total": 66.63,
-      "situacao": "Em aberto",
-      "loja": "Mercado Livre — 2ª conta",
-      "visto_em": "2026-12-23T21:55:40.542462-03:00",
-      "itens": [
-        {
-          "descricao": "Kit Teclado Mouse com fio Gamer Preto Hoopson TPC-096KP",
-          "codigo": "TPC-096KP",
-          "quantidade": 1,
-          "valor": 66.63
-        }
-      ]
-    },
-    {
-      "numero": 2723,
-      "numeroLoja": "2000020417703058",
-      "data": "2026-12-23",
-      "total": 38.0,
-      "situacao": "Em aberto",
-      "loja": "Mercado Livre — 2ª conta",
-      "visto_em": "2026-12-23T17:45:11.458767-03:00",
-      "itens": [
-        {
-          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
-          "codigo": "1810",
-          "quantidade": 1,
-          "valor": 38.0
-        }
-      ]
-    },
-    {
-      "numero": 2722,
-      "numeroLoja": "2000020416394224",
-      "data": "2026-12-23",
-      "total": 47.99,
-      "situacao": "Em aberto",
-      "loja": "Mercado Livre — 2ª conta",
-      "visto_em": "2026-12-23T17:45:11.458767-03:00",
-      "itens": [
-        {
-          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
-          "codigo": "1810",
-          "quantidade": 1,
-          "valor": 38.0
-        }
-      ]
-    },
-    {
-      "numero": 2721,
-      "numeroLoja": "2000016799718043",
-      "data": "2026-12-23",
-      "total": 76.0,
-      "situacao": "Em aberto",
-      "loja": "Mercado Livre — 2ª conta",
-      "visto_em": "2026-12-23T17:45:11.458767-03:00",
-      "itens": [
-        {
-          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
-          "codigo": "1810",
-          "quantidade": 2,
-          "valor": 38.0
-        }
-      ]
-    }
-  ],
+  "feed": [],
   "top_products_today": {
-    "by_quantity": [
-      {
-        "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
-        "codigo": "1810",
-        "quantidade": 4,
-        "valor": 152.0
-      },
-      {
-        "descricao": "Kit Teclado Mouse com fio Gamer Preto Hoopson TPC-096KP",
-        "codigo": "TPC-096KP",
-        "quantidade": 1,
-        "valor": 66.63
-      }
-    ],
-    "by_value": [
-      {
-        "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
-        "codigo": "1810",
-        "quantidade": 4,
-        "valor": 152.0
-      },
-      {
-        "descricao": "Kit Teclado Mouse com fio Gamer Preto Hoopson TPC-096KP",
-        "codigo": "TPC-096KP",
-        "quantidade": 1,
-        "valor": 66.63
-      }
-    ]
+    "by_quantity": [],
+    "by_value": []
   },
   "stock": {
     "category": "Câmeras (CFTV)",
@@ -506,8 +397,8 @@
   },
   "max_numero": 2724,
   "last_error": null,
-  "digest": "c9621f26cd76dfc0",
-  "poll_count": 157,
+  "digest": "0f4caa4dd7175c16",
+  "poll_count": 158,
   "changed": true,
-  "changed_since": "2026-12-23T17:45:07.347396-03:00"
+  "changed_since": "2026-12-23T21:55:36.171489-03:00"
 }
