@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
   "source": "Bling API v3 (OAuth2, somente leitura)",
-  "fetched_at": "2026-12-23T17:45:07.347396-03:00",
+  "fetched_at": "2026-12-23T21:55:36.171489-03:00",
   "poll_interval_seconds": 900,
   "today": {
     "date": "2026-12-23",
-    "orders": 3,
-    "total": 161.99,
-    "ticket_medio": 54.0,
+    "orders": 4,
+    "total": 228.62,
+    "ticket_medio": 57.16,
     "atendido": {
       "orders": 0,
       "total": 0.0
     },
     "by_situacao": {
       "Em aberto": {
-        "orders": 3,
-        "total": 161.99
+        "orders": 4,
+        "total": 228.62
       }
     },
     "by_loja": {
       "Mercado Livre — 2ª conta": {
-        "orders": 3,
-        "total": 161.99
+        "orders": 4,
+        "total": 228.62
       }
     }
   },
@@ -53,17 +53,17 @@
   },
   "month_to_date": {
     "period": "2026-12-01..2026-12-23",
-    "orders": 189,
-    "total": 17979.91,
-    "ticket_medio": 95.13,
+    "orders": 190,
+    "total": 18046.54,
+    "ticket_medio": 94.98,
     "atendido": {
       "orders": 153,
       "total": 13019.06
     },
     "by_situacao": {
       "Em aberto": {
-        "orders": 17,
-        "total": 1553.17
+        "orders": 18,
+        "total": 1619.8
       },
       "Atendido": {
         "orders": 153,
@@ -76,8 +76,8 @@
     },
     "by_loja": {
       "Mercado Livre — 2ª conta": {
-        "orders": 73,
-        "total": 6597.03
+        "orders": 74,
+        "total": 6663.66
       },
       "Mercado Livre — conta VYPS": {
         "orders": 33,
@@ -94,6 +94,23 @@
     }
   },
   "last_orders": [
+    {
+      "numero": 2724,
+      "numeroLoja": "2000016843836281",
+      "data": "2026-12-23",
+      "total": 66.63,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — 2ª conta",
+      "visto_em": "2026-12-23T21:55:40.542462-03:00",
+      "itens": [
+        {
+          "descricao": "Kit Teclado Mouse com fio Gamer Preto Hoopson TPC-096KP",
+          "codigo": "TPC-096KP",
+          "quantidade": 1,
+          "valor": 66.63
+        }
+      ]
+    },
     {
       "numero": 2723,
       "numeroLoja": "2000020417703058",
@@ -246,26 +263,26 @@
           "valor": 38.0
         }
       ]
-    },
-    {
-      "numero": 2714,
-      "numeroLoja": "2000020385540366",
-      "data": "2026-12-21",
-      "total": 56.91,
-      "situacao": "Em aberto",
-      "loja": "Mercado Livre — 2ª conta",
-      "visto_em": "2026-12-21T22:46:48.050938-03:00",
-      "itens": [
-        {
-          "descricao": "Base Suporte Para Notebook Até 15,4' Com Cooler Knup Kp-9014",
-          "codigo": "KP-9014",
-          "quantidade": 1,
-          "valor": 56.91
-        }
-      ]
     }
   ],
   "feed": [
+    {
+      "numero": 2724,
+      "numeroLoja": "2000016843836281",
+      "data": "2026-12-23",
+      "total": 66.63,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — 2ª conta",
+      "visto_em": "2026-12-23T21:55:40.542462-03:00",
+      "itens": [
+        {
+          "descricao": "Kit Teclado Mouse com fio Gamer Preto Hoopson TPC-096KP",
+          "codigo": "TPC-096KP",
+          "quantidade": 1,
+          "valor": 66.63
+        }
+      ]
+    },
     {
       "numero": 2723,
       "numeroLoja": "2000020417703058",
@@ -325,6 +342,12 @@
         "codigo": "1810",
         "quantidade": 4,
         "valor": 152.0
+      },
+      {
+        "descricao": "Kit Teclado Mouse com fio Gamer Preto Hoopson TPC-096KP",
+        "codigo": "TPC-096KP",
+        "quantidade": 1,
+        "valor": 66.63
       }
     ],
     "by_value": [
@@ -333,6 +356,12 @@
         "codigo": "1810",
         "quantidade": 4,
         "valor": 152.0
+      },
+      {
+        "descricao": "Kit Teclado Mouse com fio Gamer Preto Hoopson TPC-096KP",
+        "codigo": "TPC-096KP",
+        "quantidade": 1,
+        "valor": 66.63
       }
     ]
   },
@@ -475,10 +504,10 @@
     ],
     "zero_stock_all_products": 91
   },
-  "max_numero": 2723,
+  "max_numero": 2724,
   "last_error": null,
-  "digest": "c35ffa2e3d84b500",
-  "poll_count": 156,
+  "digest": "c9621f26cd76dfc0",
+  "poll_count": 157,
   "changed": true,
-  "changed_since": "2026-12-23T12:14:40.498576-03:00"
+  "changed_since": "2026-12-23T17:45:07.347396-03:00"
 }
