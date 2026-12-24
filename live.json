@@ -1,19 +1,29 @@
 {
   "schema_version": 1,
   "source": "Bling API v3 (OAuth2, somente leitura)",
-  "fetched_at": "2026-12-24T11:53:49.100968-03:00",
+  "fetched_at": "2026-12-24T14:38:17.399451-03:00",
   "poll_interval_seconds": 900,
   "today": {
     "date": "2026-12-24",
-    "orders": 0,
-    "total": 0.0,
-    "ticket_medio": null,
+    "orders": 1,
+    "total": 74.96,
+    "ticket_medio": 74.96,
     "atendido": {
       "orders": 0,
       "total": 0.0
     },
-    "by_situacao": {},
-    "by_loja": {}
+    "by_situacao": {
+      "Em aberto": {
+        "orders": 1,
+        "total": 74.96
+      }
+    },
+    "by_loja": {
+      "Mercado Livre — conta VYPS": {
+        "orders": 1,
+        "total": 74.96
+      }
+    }
   },
   "yesterday": {
     "date": "2026-12-23",
@@ -39,17 +49,17 @@
   },
   "month_to_date": {
     "period": "2026-12-01..2026-12-24",
-    "orders": 190,
-    "total": 18046.54,
-    "ticket_medio": 94.98,
+    "orders": 191,
+    "total": 18121.5,
+    "ticket_medio": 94.88,
     "atendido": {
       "orders": 152,
       "total": 12932.11
     },
     "by_situacao": {
       "Em aberto": {
-        "orders": 18,
-        "total": 1651.84
+        "orders": 19,
+        "total": 1726.8
       },
       "Atendido": {
         "orders": 152,
@@ -61,13 +71,13 @@
       }
     },
     "by_loja": {
+      "Mercado Livre — conta VYPS": {
+        "orders": 34,
+        "total": 7233.94
+      },
       "Mercado Livre — 2ª conta": {
         "orders": 74,
         "total": 6663.66
-      },
-      "Mercado Livre — conta VYPS": {
-        "orders": 33,
-        "total": 7158.98
       },
       "Shopee": {
         "orders": 81,
@@ -80,6 +90,23 @@
     }
   },
   "last_orders": [
+    {
+      "numero": 2725,
+      "numeroLoja": "2000020428664662",
+      "data": "2026-12-24",
+      "total": 74.96,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — conta VYPS",
+      "visto_em": "2026-12-24T14:38:20.504445-03:00",
+      "itens": [
+        {
+          "descricao": "Fonte Xbox 360 Slim Bivolt Lehmox - LEY-236 2 pinos",
+          "codigo": "LEY-236",
+          "quantidade": 1,
+          "valor": 78.91
+        }
+      ]
+    },
     {
       "numero": 2724,
       "numeroLoja": "2000016843836281",
@@ -232,29 +259,44 @@
           "valor": 38.0
         }
       ]
-    },
+    }
+  ],
+  "feed": [
     {
-      "numero": 2715,
-      "numeroLoja": "2000020386497054",
-      "data": "2026-12-21",
-      "total": 38.0,
+      "numero": 2725,
+      "numeroLoja": "2000020428664662",
+      "data": "2026-12-24",
+      "total": 74.96,
       "situacao": "Em aberto",
-      "loja": "Mercado Livre — 2ª conta",
-      "visto_em": "2026-12-21T22:46:48.050938-03:00",
+      "loja": "Mercado Livre — conta VYPS",
+      "visto_em": "2026-12-24T14:38:20.504445-03:00",
       "itens": [
         {
-          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
-          "codigo": "1810",
+          "descricao": "Fonte Xbox 360 Slim Bivolt Lehmox - LEY-236 2 pinos",
+          "codigo": "LEY-236",
           "quantidade": 1,
-          "valor": 38.0
+          "valor": 78.91
         }
       ]
     }
   ],
-  "feed": [],
   "top_products_today": {
-    "by_quantity": [],
-    "by_value": []
+    "by_quantity": [
+      {
+        "descricao": "Fonte Xbox 360 Slim Bivolt Lehmox - LEY-236 2 pinos",
+        "codigo": "LEY-236",
+        "quantidade": 1,
+        "valor": 78.91
+      }
+    ],
+    "by_value": [
+      {
+        "descricao": "Fonte Xbox 360 Slim Bivolt Lehmox - LEY-236 2 pinos",
+        "codigo": "LEY-236",
+        "quantidade": 1,
+        "valor": 78.91
+      }
+    ]
   },
   "stock": {
     "category": "Câmeras (CFTV)",
@@ -395,10 +437,10 @@
     ],
     "zero_stock_all_products": 91
   },
-  "max_numero": 2724,
+  "max_numero": 2725,
   "last_error": null,
-  "digest": "3c069000dc2fa804",
-  "poll_count": 159,
+  "digest": "b3eb6bc07ef459d0",
+  "poll_count": 160,
   "changed": true,
-  "changed_since": "2026-12-24T04:15:08.497828-03:00"
+  "changed_since": "2026-12-24T11:53:49.100968-03:00"
 }
