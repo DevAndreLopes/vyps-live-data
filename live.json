@@ -1,9 +1,21 @@
 {
   "schema_version": 1,
   "source": "Bling API v3 (OAuth2, somente leitura)",
-  "fetched_at": "2026-12-24T21:38:48.376372-03:00",
+  "fetched_at": "2026-12-25T04:02:57.944127-03:00",
   "poll_interval_seconds": 900,
   "today": {
+    "date": "2026-12-25",
+    "orders": 0,
+    "total": 0.0,
+    "ticket_medio": null,
+    "atendido": {
+      "orders": 0,
+      "total": 0.0
+    },
+    "by_situacao": {},
+    "by_loja": {}
+  },
+  "yesterday": {
     "date": "2026-12-24",
     "orders": 2,
     "total": 112.96,
@@ -29,30 +41,8 @@
       }
     }
   },
-  "yesterday": {
-    "date": "2026-12-23",
-    "orders": 4,
-    "total": 228.62,
-    "ticket_medio": 57.16,
-    "atendido": {
-      "orders": 0,
-      "total": 0.0
-    },
-    "by_situacao": {
-      "Em aberto": {
-        "orders": 4,
-        "total": 228.62
-      }
-    },
-    "by_loja": {
-      "Mercado Livre — 2ª conta": {
-        "orders": 4,
-        "total": 228.62
-      }
-    }
-  },
   "month_to_date": {
-    "period": "2026-12-01..2026-12-24",
+    "period": "2026-12-01..2026-12-25",
     "orders": 192,
     "total": 18159.5,
     "ticket_medio": 94.58,
@@ -265,71 +255,10 @@
       ]
     }
   ],
-  "feed": [
-    {
-      "numero": 2726,
-      "numeroLoja": "2000016853340571",
-      "data": "2026-12-24",
-      "total": 38.0,
-      "situacao": "Em aberto",
-      "loja": "Mercado Livre — 2ª conta",
-      "visto_em": "2026-12-24T21:38:52.338684-03:00",
-      "itens": [
-        {
-          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
-          "codigo": "1810",
-          "quantidade": 1,
-          "valor": 38.0
-        }
-      ]
-    },
-    {
-      "numero": 2725,
-      "numeroLoja": "2000020428664662",
-      "data": "2026-12-24",
-      "total": 74.96,
-      "situacao": "Em aberto",
-      "loja": "Mercado Livre — conta VYPS",
-      "visto_em": "2026-12-24T14:38:20.504445-03:00",
-      "itens": [
-        {
-          "descricao": "Fonte Xbox 360 Slim Bivolt Lehmox - LEY-236 2 pinos",
-          "codigo": "LEY-236",
-          "quantidade": 1,
-          "valor": 78.91
-        }
-      ]
-    }
-  ],
+  "feed": [],
   "top_products_today": {
-    "by_quantity": [
-      {
-        "descricao": "Fonte Xbox 360 Slim Bivolt Lehmox - LEY-236 2 pinos",
-        "codigo": "LEY-236",
-        "quantidade": 1,
-        "valor": 78.91
-      },
-      {
-        "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
-        "codigo": "1810",
-        "quantidade": 1,
-        "valor": 38.0
-      }
-    ],
-    "by_value": [
-      {
-        "descricao": "Fonte Xbox 360 Slim Bivolt Lehmox - LEY-236 2 pinos",
-        "codigo": "LEY-236",
-        "quantidade": 1,
-        "valor": 78.91
-      },
-      {
-        "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
-        "codigo": "1810",
-        "quantidade": 1,
-        "valor": 38.0
-      }
-    ]
+    "by_quantity": [],
+    "by_value": []
   },
   "stock": {
     "category": "Câmeras (CFTV)",
@@ -472,8 +401,8 @@
   },
   "max_numero": 2726,
   "last_error": null,
-  "digest": "52d569aaf167d0eb",
-  "poll_count": 162,
+  "digest": "e72819e07203bb48",
+  "poll_count": 163,
   "changed": true,
-  "changed_since": "2026-12-24T17:31:41.436128-03:00"
+  "changed_since": "2026-12-24T21:38:48.376372-03:00"
 }
