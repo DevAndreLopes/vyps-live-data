@@ -1,24 +1,28 @@
 {
   "schema_version": 1,
   "source": "Bling API v3 (OAuth2, somente leitura)",
-  "fetched_at": "2026-12-24T17:31:41.436128-03:00",
+  "fetched_at": "2026-12-24T21:38:48.376372-03:00",
   "poll_interval_seconds": 900,
   "today": {
     "date": "2026-12-24",
-    "orders": 1,
-    "total": 74.96,
-    "ticket_medio": 74.96,
+    "orders": 2,
+    "total": 112.96,
+    "ticket_medio": 56.48,
     "atendido": {
       "orders": 0,
       "total": 0.0
     },
     "by_situacao": {
       "Em aberto": {
-        "orders": 1,
-        "total": 74.96
+        "orders": 2,
+        "total": 112.96
       }
     },
     "by_loja": {
+      "Mercado Livre — 2ª conta": {
+        "orders": 1,
+        "total": 38.0
+      },
       "Mercado Livre — conta VYPS": {
         "orders": 1,
         "total": 74.96
@@ -49,17 +53,17 @@
   },
   "month_to_date": {
     "period": "2026-12-01..2026-12-24",
-    "orders": 191,
-    "total": 18121.5,
-    "ticket_medio": 94.88,
+    "orders": 192,
+    "total": 18159.5,
+    "ticket_medio": 94.58,
     "atendido": {
       "orders": 152,
       "total": 12932.11
     },
     "by_situacao": {
       "Em aberto": {
-        "orders": 19,
-        "total": 1726.8
+        "orders": 20,
+        "total": 1764.8
       },
       "Atendido": {
         "orders": 152,
@@ -71,13 +75,13 @@
       }
     },
     "by_loja": {
+      "Mercado Livre — 2ª conta": {
+        "orders": 75,
+        "total": 6701.66
+      },
       "Mercado Livre — conta VYPS": {
         "orders": 34,
         "total": 7233.94
-      },
-      "Mercado Livre — 2ª conta": {
-        "orders": 74,
-        "total": 6663.66
       },
       "Shopee": {
         "orders": 81,
@@ -90,6 +94,23 @@
     }
   },
   "last_orders": [
+    {
+      "numero": 2726,
+      "numeroLoja": "2000016853340571",
+      "data": "2026-12-24",
+      "total": 38.0,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — 2ª conta",
+      "visto_em": "2026-12-24T21:38:52.338684-03:00",
+      "itens": [
+        {
+          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+          "codigo": "1810",
+          "quantidade": 1,
+          "valor": 38.0
+        }
+      ]
+    },
     {
       "numero": 2725,
       "numeroLoja": "2000020428664662",
@@ -242,26 +263,26 @@
           "valor": 38.0
         }
       ]
-    },
+    }
+  ],
+  "feed": [
     {
-      "numero": 2716,
-      "numeroLoja": "2000016825092435",
-      "data": "2026-12-22",
-      "total": 152.0,
-      "situacao": "Atendido",
+      "numero": 2726,
+      "numeroLoja": "2000016853340571",
+      "data": "2026-12-24",
+      "total": 38.0,
+      "situacao": "Em aberto",
       "loja": "Mercado Livre — 2ª conta",
-      "visto_em": "2026-12-22T18:04:55.488548-03:00",
+      "visto_em": "2026-12-24T21:38:52.338684-03:00",
       "itens": [
         {
           "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
           "codigo": "1810",
-          "quantidade": 4,
+          "quantidade": 1,
           "valor": 38.0
         }
       ]
-    }
-  ],
-  "feed": [
+    },
     {
       "numero": 2725,
       "numeroLoja": "2000020428664662",
@@ -287,6 +308,12 @@
         "codigo": "LEY-236",
         "quantidade": 1,
         "valor": 78.91
+      },
+      {
+        "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+        "codigo": "1810",
+        "quantidade": 1,
+        "valor": 38.0
       }
     ],
     "by_value": [
@@ -295,6 +322,12 @@
         "codigo": "LEY-236",
         "quantidade": 1,
         "valor": 78.91
+      },
+      {
+        "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+        "codigo": "1810",
+        "quantidade": 1,
+        "valor": 38.0
       }
     ]
   },
@@ -437,10 +470,10 @@
     ],
     "zero_stock_all_products": 91
   },
-  "max_numero": 2725,
+  "max_numero": 2726,
   "last_error": null,
-  "digest": "b3eb6bc07ef459d0",
-  "poll_count": 161,
-  "changed": false,
-  "changed_since": null
+  "digest": "52d569aaf167d0eb",
+  "poll_count": 162,
+  "changed": true,
+  "changed_since": "2026-12-24T17:31:41.436128-03:00"
 }
