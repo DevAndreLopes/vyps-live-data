@@ -1,9 +1,21 @@
 {
   "schema_version": 1,
   "source": "Bling API v3 (OAuth2, somente leitura)",
-  "fetched_at": "2026-12-25T21:06:15.652861-03:00",
+  "fetched_at": "2026-12-26T02:59:51.912506-03:00",
   "poll_interval_seconds": 900,
   "today": {
+    "date": "2026-12-26",
+    "orders": 0,
+    "total": 0.0,
+    "ticket_medio": null,
+    "atendido": {
+      "orders": 0,
+      "total": 0.0
+    },
+    "by_situacao": {},
+    "by_loja": {}
+  },
+  "yesterday": {
     "date": "2026-12-25",
     "orders": 1,
     "total": 38.0,
@@ -25,34 +37,8 @@
       }
     }
   },
-  "yesterday": {
-    "date": "2026-12-24",
-    "orders": 2,
-    "total": 112.96,
-    "ticket_medio": 56.48,
-    "atendido": {
-      "orders": 0,
-      "total": 0.0
-    },
-    "by_situacao": {
-      "Em aberto": {
-        "orders": 2,
-        "total": 112.96
-      }
-    },
-    "by_loja": {
-      "Mercado Livre — 2ª conta": {
-        "orders": 1,
-        "total": 38.0
-      },
-      "Mercado Livre — conta VYPS": {
-        "orders": 1,
-        "total": 74.96
-      }
-    }
-  },
   "month_to_date": {
-    "period": "2026-12-01..2026-12-25",
+    "period": "2026-12-01..2026-12-26",
     "orders": 193,
     "total": 18197.5,
     "ticket_medio": 94.29,
@@ -265,42 +251,10 @@
       ]
     }
   ],
-  "feed": [
-    {
-      "numero": 2727,
-      "numeroLoja": "2000016857275793",
-      "data": "2026-12-25",
-      "total": 38.0,
-      "situacao": "Em aberto",
-      "loja": "Mercado Livre — 2ª conta",
-      "visto_em": "2026-12-25T17:13:58.846819-03:00",
-      "itens": [
-        {
-          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
-          "codigo": "1810",
-          "quantidade": 1,
-          "valor": 38.0
-        }
-      ]
-    }
-  ],
+  "feed": [],
   "top_products_today": {
-    "by_quantity": [
-      {
-        "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
-        "codigo": "1810",
-        "quantidade": 1,
-        "valor": 38.0
-      }
-    ],
-    "by_value": [
-      {
-        "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
-        "codigo": "1810",
-        "quantidade": 1,
-        "valor": 38.0
-      }
-    ]
+    "by_quantity": [],
+    "by_value": []
   },
   "stock": {
     "category": "Câmeras (CFTV)",
@@ -443,8 +397,8 @@
   },
   "max_numero": 2727,
   "last_error": null,
-  "digest": "f06ec7d9d754b5bc",
-  "poll_count": 166,
-  "changed": false,
-  "changed_since": null
+  "digest": "cc336d9b179bdecb",
+  "poll_count": 167,
+  "changed": true,
+  "changed_since": "2026-12-25T21:06:15.652861-03:00"
 }
