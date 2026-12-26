@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
   "source": "Bling API v3 (OAuth2, somente leitura)",
-  "fetched_at": "2026-12-26T14:58:27.338639-03:00",
+  "fetched_at": "2026-12-26T18:37:33.196806-03:00",
   "poll_interval_seconds": 900,
   "today": {
     "date": "2026-12-26",
-    "orders": 7,
-    "total": 1163.32,
-    "ticket_medio": 166.19,
+    "orders": 8,
+    "total": 1201.32,
+    "ticket_medio": 150.16,
     "atendido": {
       "orders": 0,
       "total": 0.0
     },
     "by_situacao": {
       "Em aberto": {
-        "orders": 7,
-        "total": 1163.32
+        "orders": 8,
+        "total": 1201.32
       }
     },
     "by_loja": {
       "Mercado Livre — 2ª conta": {
-        "orders": 6,
-        "total": 1133.41
+        "orders": 7,
+        "total": 1171.41
       },
       "Mercado Livre — conta VYPS": {
         "orders": 1,
@@ -53,9 +53,9 @@
   },
   "month_to_date": {
     "period": "2026-12-01..2026-12-26",
-    "orders": 200,
-    "total": 19360.82,
-    "ticket_medio": 96.8,
+    "orders": 201,
+    "total": 19398.82,
+    "ticket_medio": 96.51,
     "atendido": {
       "orders": 152,
       "total": 12932.11
@@ -63,21 +63,21 @@
     "by_situacao": {
       "Em aberto": {
         "orders": 28,
-        "total": 2966.12
+        "total": 2929.16
+      },
+      "Cancelado": {
+        "orders": 21,
+        "total": 3537.55
       },
       "Atendido": {
         "orders": 152,
         "total": 12932.11
-      },
-      "Cancelado": {
-        "orders": 20,
-        "total": 3462.59
       }
     },
     "by_loja": {
       "Mercado Livre — 2ª conta": {
-        "orders": 82,
-        "total": 7873.07
+        "orders": 83,
+        "total": 7911.07
       },
       "Mercado Livre — conta VYPS": {
         "orders": 35,
@@ -94,6 +94,23 @@
     }
   },
   "last_orders": [
+    {
+      "numero": 2735,
+      "numeroLoja": "2000016871212509",
+      "data": "2026-12-26",
+      "total": 38.0,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — 2ª conta",
+      "visto_em": "2026-12-26T18:37:38.000910-03:00",
+      "itens": [
+        {
+          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+          "codigo": "1810",
+          "quantidade": 1,
+          "valor": 38.0
+        }
+      ]
+    },
     {
       "numero": 2734,
       "numeroLoja": "2000016869474681",
@@ -246,26 +263,26 @@
           "valor": 38.0
         }
       ]
-    },
-    {
-      "numero": 2725,
-      "numeroLoja": "2000020428664662",
-      "data": "2026-12-24",
-      "total": 74.96,
-      "situacao": "Em aberto",
-      "loja": "Mercado Livre — conta VYPS",
-      "visto_em": "2026-12-24T14:38:20.504445-03:00",
-      "itens": [
-        {
-          "descricao": "Fonte Xbox 360 Slim Bivolt Lehmox - LEY-236 2 pinos",
-          "codigo": "LEY-236",
-          "quantidade": 1,
-          "valor": 78.91
-        }
-      ]
     }
   ],
   "feed": [
+    {
+      "numero": 2735,
+      "numeroLoja": "2000016871212509",
+      "data": "2026-12-26",
+      "total": 38.0,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — 2ª conta",
+      "visto_em": "2026-12-26T18:37:38.000910-03:00",
+      "itens": [
+        {
+          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+          "codigo": "1810",
+          "quantidade": 1,
+          "valor": 38.0
+        }
+      ]
+    },
     {
       "numero": 2734,
       "numeroLoja": "2000016869474681",
@@ -397,8 +414,8 @@
       {
         "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
         "codigo": "1810",
-        "quantidade": 1,
-        "valor": 38.0
+        "quantidade": 2,
+        "valor": 76.0
       },
       {
         "descricao": "Filtro de Linha com 6 Tomadas Fortrek PST101 cabo de 1 Metro",
@@ -417,8 +434,8 @@
       {
         "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
         "codigo": "1810",
-        "quantidade": 1,
-        "valor": 38.0
+        "quantidade": 2,
+        "valor": 76.0
       },
       {
         "descricao": "Filtro de Linha com 6 Tomadas Fortrek PST101 cabo de 1 Metro",
@@ -567,10 +584,10 @@
     ],
     "zero_stock_all_products": 91
   },
-  "max_numero": 2734,
+  "max_numero": 2735,
   "last_error": null,
-  "digest": "b54e4a67580a3a95",
-  "poll_count": 169,
+  "digest": "0e4f74817627046a",
+  "poll_count": 170,
   "changed": true,
-  "changed_since": "2026-12-26T09:49:29.499489-03:00"
+  "changed_since": "2026-12-26T14:58:27.338639-03:00"
 }
