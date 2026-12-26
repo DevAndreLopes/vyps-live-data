@@ -1,19 +1,29 @@
 {
   "schema_version": 1,
   "source": "Bling API v3 (OAuth2, somente leitura)",
-  "fetched_at": "2026-12-26T02:59:51.912506-03:00",
+  "fetched_at": "2026-12-26T09:49:29.499489-03:00",
   "poll_interval_seconds": 900,
   "today": {
     "date": "2026-12-26",
-    "orders": 0,
-    "total": 0.0,
-    "ticket_medio": null,
+    "orders": 2,
+    "total": 441.53,
+    "ticket_medio": 220.76,
     "atendido": {
       "orders": 0,
       "total": 0.0
     },
-    "by_situacao": {},
-    "by_loja": {}
+    "by_situacao": {
+      "Em aberto": {
+        "orders": 2,
+        "total": 441.53
+      }
+    },
+    "by_loja": {
+      "Mercado Livre — 2ª conta": {
+        "orders": 2,
+        "total": 441.53
+      }
+    }
   },
   "yesterday": {
     "date": "2026-12-25",
@@ -39,17 +49,17 @@
   },
   "month_to_date": {
     "period": "2026-12-01..2026-12-26",
-    "orders": 193,
-    "total": 18197.5,
-    "ticket_medio": 94.29,
+    "orders": 195,
+    "total": 18639.03,
+    "ticket_medio": 95.58,
     "atendido": {
       "orders": 152,
       "total": 12932.11
     },
     "by_situacao": {
       "Em aberto": {
-        "orders": 21,
-        "total": 1802.8
+        "orders": 23,
+        "total": 2244.33
       },
       "Atendido": {
         "orders": 152,
@@ -62,8 +72,8 @@
     },
     "by_loja": {
       "Mercado Livre — 2ª conta": {
-        "orders": 76,
-        "total": 6739.66
+        "orders": 78,
+        "total": 7181.19
       },
       "Mercado Livre — conta VYPS": {
         "orders": 34,
@@ -80,6 +90,40 @@
     }
   },
   "last_orders": [
+    {
+      "numero": 2729,
+      "numeroLoja": "2000016866174693",
+      "data": "2026-12-26",
+      "total": 209.0,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — 2ª conta",
+      "visto_em": "2026-12-26T09:49:33.977387-03:00",
+      "itens": [
+        {
+          "descricao": "Caixa de Som Bluetooth Speaker 20W AIWA SP-01 15h IP65 TWS",
+          "codigo": "AWS-SP-01",
+          "quantidade": 1,
+          "valor": 209.0
+        }
+      ]
+    },
+    {
+      "numero": 2728,
+      "numeroLoja": "2000016865973693",
+      "data": "2026-12-26",
+      "total": 232.53,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — 2ª conta",
+      "visto_em": "2026-12-26T09:49:33.977387-03:00",
+      "itens": [
+        {
+          "descricao": "Caixa de Som Bluetooth Speaker 20W AIWA SP-01 15h IP65 TWS",
+          "codigo": "AWS-SP-01",
+          "quantidade": 1,
+          "valor": 209.0
+        }
+      ]
+    },
     {
       "numero": 2727,
       "numeroLoja": "2000016857275793",
@@ -215,46 +259,61 @@
           "valor": 38.0
         }
       ]
-    },
+    }
+  ],
+  "feed": [
     {
-      "numero": 2719,
-      "numeroLoja": "2000016827959493",
-      "data": "2026-12-22",
-      "total": 56.91,
+      "numero": 2729,
+      "numeroLoja": "2000016866174693",
+      "data": "2026-12-26",
+      "total": 209.0,
       "situacao": "Em aberto",
       "loja": "Mercado Livre — 2ª conta",
-      "visto_em": "2026-12-22T22:27:07.794942-03:00",
+      "visto_em": "2026-12-26T09:49:33.977387-03:00",
       "itens": [
         {
-          "descricao": "Fone de Ouvido com Fio Mic Headset Onistek ON-FN626 Cor:Branco",
-          "codigo": "ON-FN626B",
+          "descricao": "Caixa de Som Bluetooth Speaker 20W AIWA SP-01 15h IP65 TWS",
+          "codigo": "AWS-SP-01",
           "quantidade": 1,
-          "valor": 56.91
+          "valor": 209.0
         }
       ]
     },
     {
-      "numero": 2718,
-      "numeroLoja": "2000016825900097",
-      "data": "2026-12-22",
-      "total": 38.0,
+      "numero": 2728,
+      "numeroLoja": "2000016865973693",
+      "data": "2026-12-26",
+      "total": 232.53,
       "situacao": "Em aberto",
       "loja": "Mercado Livre — 2ª conta",
-      "visto_em": "2026-12-22T18:04:55.488548-03:00",
+      "visto_em": "2026-12-26T09:49:33.977387-03:00",
       "itens": [
         {
-          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
-          "codigo": "1810",
+          "descricao": "Caixa de Som Bluetooth Speaker 20W AIWA SP-01 15h IP65 TWS",
+          "codigo": "AWS-SP-01",
           "quantidade": 1,
-          "valor": 38.0
+          "valor": 209.0
         }
       ]
     }
   ],
-  "feed": [],
   "top_products_today": {
-    "by_quantity": [],
-    "by_value": []
+    "by_quantity": [
+      {
+        "descricao": "Caixa de Som Bluetooth Speaker 20W AIWA SP-01 15h IP65 TWS",
+        "codigo": "AWS-SP-01",
+        "quantidade": 2,
+        "valor": 418.0
+      }
+    ],
+    "by_value": [
+      {
+        "descricao": "Caixa de Som Bluetooth Speaker 20W AIWA SP-01 15h IP65 TWS",
+        "codigo": "AWS-SP-01",
+        "quantidade": 2,
+        "valor": 418.0
+      }
+    ]
   },
   "stock": {
     "category": "Câmeras (CFTV)",
@@ -395,10 +454,10 @@
     ],
     "zero_stock_all_products": 91
   },
-  "max_numero": 2727,
+  "max_numero": 2729,
   "last_error": null,
-  "digest": "cc336d9b179bdecb",
-  "poll_count": 167,
+  "digest": "71d830fea716b945",
+  "poll_count": 168,
   "changed": true,
-  "changed_since": "2026-12-25T21:06:15.652861-03:00"
+  "changed_since": "2026-12-26T02:59:51.912506-03:00"
 }
