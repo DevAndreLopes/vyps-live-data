@@ -1,27 +1,31 @@
 {
   "schema_version": 1,
   "source": "Bling API v3 (OAuth2, somente leitura)",
-  "fetched_at": "2026-12-26T09:49:29.499489-03:00",
+  "fetched_at": "2026-12-26T14:58:27.338639-03:00",
   "poll_interval_seconds": 900,
   "today": {
     "date": "2026-12-26",
-    "orders": 2,
-    "total": 441.53,
-    "ticket_medio": 220.76,
+    "orders": 7,
+    "total": 1163.32,
+    "ticket_medio": 166.19,
     "atendido": {
       "orders": 0,
       "total": 0.0
     },
     "by_situacao": {
       "Em aberto": {
-        "orders": 2,
-        "total": 441.53
+        "orders": 7,
+        "total": 1163.32
       }
     },
     "by_loja": {
       "Mercado Livre — 2ª conta": {
-        "orders": 2,
-        "total": 441.53
+        "orders": 6,
+        "total": 1133.41
+      },
+      "Mercado Livre — conta VYPS": {
+        "orders": 1,
+        "total": 29.91
       }
     }
   },
@@ -49,17 +53,17 @@
   },
   "month_to_date": {
     "period": "2026-12-01..2026-12-26",
-    "orders": 195,
-    "total": 18639.03,
-    "ticket_medio": 95.58,
+    "orders": 200,
+    "total": 19360.82,
+    "ticket_medio": 96.8,
     "atendido": {
       "orders": 152,
       "total": 12932.11
     },
     "by_situacao": {
       "Em aberto": {
-        "orders": 23,
-        "total": 2244.33
+        "orders": 28,
+        "total": 2966.12
       },
       "Atendido": {
         "orders": 152,
@@ -72,12 +76,12 @@
     },
     "by_loja": {
       "Mercado Livre — 2ª conta": {
-        "orders": 78,
-        "total": 7181.19
+        "orders": 82,
+        "total": 7873.07
       },
       "Mercado Livre — conta VYPS": {
-        "orders": 34,
-        "total": 7233.94
+        "orders": 35,
+        "total": 7263.85
       },
       "Shopee": {
         "orders": 81,
@@ -90,6 +94,91 @@
     }
   },
   "last_orders": [
+    {
+      "numero": 2734,
+      "numeroLoja": "2000016869474681",
+      "data": "2026-12-26",
+      "total": 38.0,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — 2ª conta",
+      "visto_em": "2026-12-26T14:58:32.416566-03:00",
+      "itens": [
+        {
+          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+          "codigo": "1810",
+          "quantidade": 1,
+          "valor": 38.0
+        }
+      ]
+    },
+    {
+      "numero": 2733,
+      "numeroLoja": "2000016868823033",
+      "data": "2026-12-26",
+      "total": 29.91,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — conta VYPS",
+      "visto_em": "2026-12-26T14:58:32.416566-03:00",
+      "itens": [
+        {
+          "descricao": "Filtro de Linha com 6 Tomadas Fortrek PST101 cabo de 1 Metro",
+          "codigo": "PST-101",
+          "quantidade": 1,
+          "valor": 29.91
+        }
+      ]
+    },
+    {
+      "numero": 2732,
+      "numeroLoja": "2000016868137677",
+      "data": "2026-12-26",
+      "total": 209.0,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — 2ª conta",
+      "visto_em": "2026-12-26T14:58:32.416566-03:00",
+      "itens": [
+        {
+          "descricao": "Caixa de Som Bluetooth Speaker 20W AIWA SP-01 15h IP65 TWS",
+          "codigo": "AWS-SP-01",
+          "quantidade": 1,
+          "valor": 209.0
+        }
+      ]
+    },
+    {
+      "numero": 2731,
+      "numeroLoja": "2000016867748813",
+      "data": "2026-12-26",
+      "total": 209.0,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — 2ª conta",
+      "visto_em": "2026-12-26T14:58:32.416566-03:00",
+      "itens": [
+        {
+          "descricao": "Caixa de Som Bluetooth Speaker 20W AIWA SP-01 15h IP65 TWS",
+          "codigo": "AWS-SP-01",
+          "quantidade": 1,
+          "valor": 209.0
+        }
+      ]
+    },
+    {
+      "numero": 2730,
+      "numeroLoja": "2000020446676082",
+      "data": "2026-12-26",
+      "total": 235.88,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — 2ª conta",
+      "visto_em": "2026-12-26T14:58:32.416566-03:00",
+      "itens": [
+        {
+          "descricao": "Caixa de Som Bluetooth Speaker 20W AIWA SP-01 15h IP65 TWS",
+          "codigo": "AWS-SP-01",
+          "quantidade": 1,
+          "valor": 209.0
+        }
+      ]
+    },
     {
       "numero": 2729,
       "numeroLoja": "2000016866174693",
@@ -174,94 +263,94 @@
           "valor": 78.91
         }
       ]
-    },
-    {
-      "numero": 2724,
-      "numeroLoja": "2000016843836281",
-      "data": "2026-12-23",
-      "total": 66.63,
-      "situacao": "Em aberto",
-      "loja": "Mercado Livre — 2ª conta",
-      "visto_em": "2026-12-23T21:55:40.542462-03:00",
-      "itens": [
-        {
-          "descricao": "Kit Teclado Mouse com fio Gamer Preto Hoopson TPC-096KP",
-          "codigo": "TPC-096KP",
-          "quantidade": 1,
-          "valor": 66.63
-        }
-      ]
-    },
-    {
-      "numero": 2723,
-      "numeroLoja": "2000020417703058",
-      "data": "2026-12-23",
-      "total": 38.0,
-      "situacao": "Em aberto",
-      "loja": "Mercado Livre — 2ª conta",
-      "visto_em": "2026-12-23T17:45:11.458767-03:00",
-      "itens": [
-        {
-          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
-          "codigo": "1810",
-          "quantidade": 1,
-          "valor": 38.0
-        }
-      ]
-    },
-    {
-      "numero": 2722,
-      "numeroLoja": "2000020416394224",
-      "data": "2026-12-23",
-      "total": 47.99,
-      "situacao": "Em aberto",
-      "loja": "Mercado Livre — 2ª conta",
-      "visto_em": "2026-12-23T17:45:11.458767-03:00",
-      "itens": [
-        {
-          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
-          "codigo": "1810",
-          "quantidade": 1,
-          "valor": 38.0
-        }
-      ]
-    },
-    {
-      "numero": 2721,
-      "numeroLoja": "2000016799718043",
-      "data": "2026-12-23",
-      "total": 76.0,
-      "situacao": "Em aberto",
-      "loja": "Mercado Livre — 2ª conta",
-      "visto_em": "2026-12-23T17:45:11.458767-03:00",
-      "itens": [
-        {
-          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
-          "codigo": "1810",
-          "quantidade": 2,
-          "valor": 38.0
-        }
-      ]
-    },
-    {
-      "numero": 2720,
-      "numeroLoja": "2000020405981186",
-      "data": "2026-12-22",
-      "total": 38.0,
-      "situacao": "Em aberto",
-      "loja": "Mercado Livre — 2ª conta",
-      "visto_em": "2026-12-22T22:27:07.794942-03:00",
-      "itens": [
-        {
-          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
-          "codigo": "1810",
-          "quantidade": 1,
-          "valor": 38.0
-        }
-      ]
     }
   ],
   "feed": [
+    {
+      "numero": 2734,
+      "numeroLoja": "2000016869474681",
+      "data": "2026-12-26",
+      "total": 38.0,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — 2ª conta",
+      "visto_em": "2026-12-26T14:58:32.416566-03:00",
+      "itens": [
+        {
+          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+          "codigo": "1810",
+          "quantidade": 1,
+          "valor": 38.0
+        }
+      ]
+    },
+    {
+      "numero": 2733,
+      "numeroLoja": "2000016868823033",
+      "data": "2026-12-26",
+      "total": 29.91,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — conta VYPS",
+      "visto_em": "2026-12-26T14:58:32.416566-03:00",
+      "itens": [
+        {
+          "descricao": "Filtro de Linha com 6 Tomadas Fortrek PST101 cabo de 1 Metro",
+          "codigo": "PST-101",
+          "quantidade": 1,
+          "valor": 29.91
+        }
+      ]
+    },
+    {
+      "numero": 2732,
+      "numeroLoja": "2000016868137677",
+      "data": "2026-12-26",
+      "total": 209.0,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — 2ª conta",
+      "visto_em": "2026-12-26T14:58:32.416566-03:00",
+      "itens": [
+        {
+          "descricao": "Caixa de Som Bluetooth Speaker 20W AIWA SP-01 15h IP65 TWS",
+          "codigo": "AWS-SP-01",
+          "quantidade": 1,
+          "valor": 209.0
+        }
+      ]
+    },
+    {
+      "numero": 2731,
+      "numeroLoja": "2000016867748813",
+      "data": "2026-12-26",
+      "total": 209.0,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — 2ª conta",
+      "visto_em": "2026-12-26T14:58:32.416566-03:00",
+      "itens": [
+        {
+          "descricao": "Caixa de Som Bluetooth Speaker 20W AIWA SP-01 15h IP65 TWS",
+          "codigo": "AWS-SP-01",
+          "quantidade": 1,
+          "valor": 209.0
+        }
+      ]
+    },
+    {
+      "numero": 2730,
+      "numeroLoja": "2000020446676082",
+      "data": "2026-12-26",
+      "total": 235.88,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — 2ª conta",
+      "visto_em": "2026-12-26T14:58:32.416566-03:00",
+      "itens": [
+        {
+          "descricao": "Caixa de Som Bluetooth Speaker 20W AIWA SP-01 15h IP65 TWS",
+          "codigo": "AWS-SP-01",
+          "quantidade": 1,
+          "valor": 209.0
+        }
+      ]
+    },
     {
       "numero": 2729,
       "numeroLoja": "2000016866174693",
@@ -302,16 +391,40 @@
       {
         "descricao": "Caixa de Som Bluetooth Speaker 20W AIWA SP-01 15h IP65 TWS",
         "codigo": "AWS-SP-01",
-        "quantidade": 2,
-        "valor": 418.0
+        "quantidade": 5,
+        "valor": 1045.0
+      },
+      {
+        "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+        "codigo": "1810",
+        "quantidade": 1,
+        "valor": 38.0
+      },
+      {
+        "descricao": "Filtro de Linha com 6 Tomadas Fortrek PST101 cabo de 1 Metro",
+        "codigo": "PST-101",
+        "quantidade": 1,
+        "valor": 29.91
       }
     ],
     "by_value": [
       {
         "descricao": "Caixa de Som Bluetooth Speaker 20W AIWA SP-01 15h IP65 TWS",
         "codigo": "AWS-SP-01",
-        "quantidade": 2,
-        "valor": 418.0
+        "quantidade": 5,
+        "valor": 1045.0
+      },
+      {
+        "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+        "codigo": "1810",
+        "quantidade": 1,
+        "valor": 38.0
+      },
+      {
+        "descricao": "Filtro de Linha com 6 Tomadas Fortrek PST101 cabo de 1 Metro",
+        "codigo": "PST-101",
+        "quantidade": 1,
+        "valor": 29.91
       }
     ]
   },
@@ -454,10 +567,10 @@
     ],
     "zero_stock_all_products": 91
   },
-  "max_numero": 2729,
+  "max_numero": 2734,
   "last_error": null,
-  "digest": "71d830fea716b945",
-  "poll_count": 168,
+  "digest": "b54e4a67580a3a95",
+  "poll_count": 169,
   "changed": true,
-  "changed_since": "2026-12-26T02:59:51.912506-03:00"
+  "changed_since": "2026-12-26T09:49:29.499489-03:00"
 }
