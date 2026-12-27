@@ -1,19 +1,33 @@
 {
   "schema_version": 1,
   "source": "Bling API v3 (OAuth2, somente leitura)",
-  "fetched_at": "2026-12-27T16:02:45.928266-03:00",
+  "fetched_at": "2026-12-27T19:50:12.082916-03:00",
   "poll_interval_seconds": 900,
   "today": {
     "date": "2026-12-27",
-    "orders": 0,
-    "total": 0.0,
-    "ticket_medio": null,
+    "orders": 4,
+    "total": 733.68,
+    "ticket_medio": 183.42,
     "atendido": {
       "orders": 0,
       "total": 0.0
     },
-    "by_situacao": {},
-    "by_loja": {}
+    "by_situacao": {
+      "Em aberto": {
+        "orders": 4,
+        "total": 733.68
+      }
+    },
+    "by_loja": {
+      "Mercado Livre — 2ª conta": {
+        "orders": 3,
+        "total": 133.98
+      },
+      "Mercado Livre — conta VYPS": {
+        "orders": 1,
+        "total": 599.7
+      }
+    }
   },
   "yesterday": {
     "date": "2026-12-26",
@@ -43,17 +57,17 @@
   },
   "month_to_date": {
     "period": "2026-12-01..2026-12-27",
-    "orders": 203,
-    "total": 19477.97,
-    "ticket_medio": 95.95,
+    "orders": 207,
+    "total": 20211.65,
+    "ticket_medio": 97.64,
     "atendido": {
       "orders": 152,
       "total": 12932.11
     },
     "by_situacao": {
       "Em aberto": {
-        "orders": 30,
-        "total": 3008.31
+        "orders": 34,
+        "total": 3741.99
       },
       "Cancelado": {
         "orders": 21,
@@ -66,12 +80,12 @@
     },
     "by_loja": {
       "Mercado Livre — 2ª conta": {
-        "orders": 85,
-        "total": 7990.22
+        "orders": 88,
+        "total": 8124.2
       },
       "Mercado Livre — conta VYPS": {
-        "orders": 35,
-        "total": 7263.85
+        "orders": 36,
+        "total": 7863.55
       },
       "Shopee": {
         "orders": 81,
@@ -84,6 +98,74 @@
     }
   },
   "last_orders": [
+    {
+      "numero": 2741,
+      "numeroLoja": "2000020468581356",
+      "data": "2026-12-27",
+      "total": 47.99,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — 2ª conta",
+      "visto_em": "2026-12-27T19:50:16.602860-03:00",
+      "itens": [
+        {
+          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+          "codigo": "1810",
+          "quantidade": 1,
+          "valor": 38.0
+        }
+      ]
+    },
+    {
+      "numero": 2740,
+      "numeroLoja": "2000020467910940",
+      "data": "2026-12-27",
+      "total": 47.99,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — 2ª conta",
+      "visto_em": "2026-12-27T19:50:16.602860-03:00",
+      "itens": [
+        {
+          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+          "codigo": "1810",
+          "quantidade": 1,
+          "valor": 38.0
+        }
+      ]
+    },
+    {
+      "numero": 2739,
+      "numeroLoja": "2000016884169915",
+      "data": "2026-12-27",
+      "total": 38.0,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — 2ª conta",
+      "visto_em": "2026-12-27T19:50:16.602860-03:00",
+      "itens": [
+        {
+          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+          "codigo": "1810",
+          "quantidade": 1,
+          "valor": 38.0
+        }
+      ]
+    },
+    {
+      "numero": 2738,
+      "numeroLoja": "2000016883979155",
+      "data": "2026-12-27",
+      "total": 599.7,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — conta VYPS",
+      "visto_em": "2026-12-27T19:50:16.602860-03:00",
+      "itens": [
+        {
+          "descricao": "Camera de Video Wi-Fi Full HD iM3 C Black Intelbras",
+          "codigo": "iM3 C Black",
+          "quantidade": 3,
+          "valor": 199.9
+        }
+      ]
+    },
     {
       "numero": 2737,
       "numeroLoja": "2000016875287625",
@@ -185,80 +267,107 @@
           "valor": 209.0
         }
       ]
-    },
+    }
+  ],
+  "feed": [
     {
-      "numero": 2731,
-      "numeroLoja": "2000016867748813",
-      "data": "2026-12-26",
-      "total": 209.0,
+      "numero": 2741,
+      "numeroLoja": "2000020468581356",
+      "data": "2026-12-27",
+      "total": 47.99,
       "situacao": "Em aberto",
       "loja": "Mercado Livre — 2ª conta",
-      "visto_em": "2026-12-26T14:58:32.416566-03:00",
+      "visto_em": "2026-12-27T19:50:16.602860-03:00",
       "itens": [
         {
-          "descricao": "Caixa de Som Bluetooth Speaker 20W AIWA SP-01 15h IP65 TWS",
-          "codigo": "AWS-SP-01",
+          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+          "codigo": "1810",
           "quantidade": 1,
-          "valor": 209.0
+          "valor": 38.0
         }
       ]
     },
     {
-      "numero": 2730,
-      "numeroLoja": "2000020446676082",
-      "data": "2026-12-26",
-      "total": 235.88,
+      "numero": 2740,
+      "numeroLoja": "2000020467910940",
+      "data": "2026-12-27",
+      "total": 47.99,
       "situacao": "Em aberto",
       "loja": "Mercado Livre — 2ª conta",
-      "visto_em": "2026-12-26T14:58:32.416566-03:00",
+      "visto_em": "2026-12-27T19:50:16.602860-03:00",
       "itens": [
         {
-          "descricao": "Caixa de Som Bluetooth Speaker 20W AIWA SP-01 15h IP65 TWS",
-          "codigo": "AWS-SP-01",
+          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+          "codigo": "1810",
           "quantidade": 1,
-          "valor": 209.0
+          "valor": 38.0
         }
       ]
     },
     {
-      "numero": 2729,
-      "numeroLoja": "2000016866174693",
-      "data": "2026-12-26",
-      "total": 209.0,
+      "numero": 2739,
+      "numeroLoja": "2000016884169915",
+      "data": "2026-12-27",
+      "total": 38.0,
       "situacao": "Em aberto",
       "loja": "Mercado Livre — 2ª conta",
-      "visto_em": "2026-12-26T09:49:33.977387-03:00",
+      "visto_em": "2026-12-27T19:50:16.602860-03:00",
       "itens": [
         {
-          "descricao": "Caixa de Som Bluetooth Speaker 20W AIWA SP-01 15h IP65 TWS",
-          "codigo": "AWS-SP-01",
+          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+          "codigo": "1810",
           "quantidade": 1,
-          "valor": 209.0
+          "valor": 38.0
         }
       ]
     },
     {
-      "numero": 2728,
-      "numeroLoja": "2000016865973693",
-      "data": "2026-12-26",
-      "total": 232.53,
+      "numero": 2738,
+      "numeroLoja": "2000016883979155",
+      "data": "2026-12-27",
+      "total": 599.7,
       "situacao": "Em aberto",
-      "loja": "Mercado Livre — 2ª conta",
-      "visto_em": "2026-12-26T09:49:33.977387-03:00",
+      "loja": "Mercado Livre — conta VYPS",
+      "visto_em": "2026-12-27T19:50:16.602860-03:00",
       "itens": [
         {
-          "descricao": "Caixa de Som Bluetooth Speaker 20W AIWA SP-01 15h IP65 TWS",
-          "codigo": "AWS-SP-01",
-          "quantidade": 1,
-          "valor": 209.0
+          "descricao": "Camera de Video Wi-Fi Full HD iM3 C Black Intelbras",
+          "codigo": "iM3 C Black",
+          "quantidade": 3,
+          "valor": 199.9
         }
       ]
     }
   ],
-  "feed": [],
   "top_products_today": {
-    "by_quantity": [],
-    "by_value": []
+    "by_quantity": [
+      {
+        "descricao": "Camera de Video Wi-Fi Full HD iM3 C Black Intelbras",
+        "codigo": "iM3 C Black",
+        "quantidade": 3,
+        "valor": 599.7
+      },
+      {
+        "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+        "codigo": "1810",
+        "quantidade": 3,
+        "valor": 114.0
+      }
+    ],
+    "by_value": [
+      {
+        "descricao": "Camera de Video Wi-Fi Full HD iM3 C Black Intelbras",
+        "codigo": "iM3 C Black",
+        "quantidade": 3,
+        "valor": 599.7
+      },
+      {
+        "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+        "codigo": "1810",
+        "quantidade": 3,
+        "valor": 114.0
+      }
+    ]
   },
   "stock": {
     "category": "Câmeras (CFTV)",
@@ -399,10 +508,10 @@
     ],
     "zero_stock_all_products": 91
   },
-  "max_numero": 2737,
+  "max_numero": 2741,
   "last_error": null,
-  "digest": "e334cf757b93d598",
-  "poll_count": 174,
-  "changed": false,
-  "changed_since": null
+  "digest": "5918d6b4ba2d1467",
+  "poll_count": 175,
+  "changed": true,
+  "changed_since": "2026-12-27T16:02:45.928266-03:00"
 }
