@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "Bling API v3 (OAuth2, somente leitura)",
-  "fetched_at": "2026-12-27T04:03:10.642665-03:00",
+  "fetched_at": "2026-12-27T11:26:40.894585-03:00",
   "poll_interval_seconds": 900,
   "today": {
     "date": "2026-12-27",
@@ -402,7 +402,7 @@
   "max_numero": 2737,
   "last_error": null,
   "digest": "e334cf757b93d598",
-  "poll_count": 172,
-  "changed": true,
-  "changed_since": "2026-12-26T22:03:07.116242-03:00"
+  "poll_count": 173,
+  "changed": false,
+  "changed_since": null
 }
