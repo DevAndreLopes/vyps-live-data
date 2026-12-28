@@ -1,19 +1,33 @@
 {
   "schema_version": 1,
   "source": "Bling API v3 (OAuth2, somente leitura)",
-  "fetched_at": "2026-12-28T07:26:48.585391-03:00",
+  "fetched_at": "2026-12-28T18:03:05.931649-03:00",
   "poll_interval_seconds": 900,
   "today": {
     "date": "2026-12-28",
-    "orders": 0,
-    "total": 0.0,
-    "ticket_medio": null,
+    "orders": 3,
+    "total": 188.13,
+    "ticket_medio": 62.71,
     "atendido": {
       "orders": 0,
       "total": 0.0
     },
-    "by_situacao": {},
-    "by_loja": {}
+    "by_situacao": {
+      "Em aberto": {
+        "orders": 3,
+        "total": 188.13
+      }
+    },
+    "by_loja": {
+      "Mercado Livre — 2ª conta": {
+        "orders": 2,
+        "total": 102.9
+      },
+      "Mercado Livre — conta VYPS": {
+        "orders": 1,
+        "total": 85.23
+      }
+    }
   },
   "yesterday": {
     "date": "2026-12-27",
@@ -21,13 +35,17 @@
     "total": 923.59,
     "ticket_medio": 184.72,
     "atendido": {
-      "orders": 0,
-      "total": 0.0
+      "orders": 1,
+      "total": 599.7
     },
     "by_situacao": {
       "Em aberto": {
-        "orders": 5,
-        "total": 923.59
+        "orders": 4,
+        "total": 323.89
+      },
+      "Atendido": {
+        "orders": 1,
+        "total": 599.7
       }
     },
     "by_loja": {
@@ -43,35 +61,35 @@
   },
   "month_to_date": {
     "period": "2026-12-01..2026-12-28",
-    "orders": 208,
-    "total": 20401.56,
-    "ticket_medio": 98.08,
+    "orders": 211,
+    "total": 20589.69,
+    "ticket_medio": 97.58,
     "atendido": {
-      "orders": 152,
-      "total": 12932.11
+      "orders": 155,
+      "total": 13861.62
     },
     "by_situacao": {
       "Em aberto": {
         "orders": 35,
-        "total": 3931.9
+        "total": 3190.52
+      },
+      "Atendido": {
+        "orders": 155,
+        "total": 13861.62
       },
       "Cancelado": {
         "orders": 21,
         "total": 3537.55
-      },
-      "Atendido": {
-        "orders": 152,
-        "total": 12932.11
       }
     },
     "by_loja": {
-      "Mercado Livre — conta VYPS": {
-        "orders": 37,
-        "total": 8053.46
-      },
       "Mercado Livre — 2ª conta": {
-        "orders": 88,
-        "total": 8124.2
+        "orders": 90,
+        "total": 8227.1
+      },
+      "Mercado Livre — conta VYPS": {
+        "orders": 38,
+        "total": 8138.69
       },
       "Shopee": {
         "orders": 81,
@@ -84,6 +102,57 @@
     }
   },
   "last_orders": [
+    {
+      "numero": 2745,
+      "numeroLoja": "2000016901056123",
+      "data": "2026-12-28",
+      "total": 38.0,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — 2ª conta",
+      "visto_em": "2026-12-28T18:03:10.859783-03:00",
+      "itens": [
+        {
+          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+          "codigo": "1810",
+          "quantidade": 1,
+          "valor": 38.0
+        }
+      ]
+    },
+    {
+      "numero": 2744,
+      "numeroLoja": "2000020478603190",
+      "data": "2026-12-28",
+      "total": 64.9,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — 2ª conta",
+      "visto_em": "2026-12-28T18:03:10.859783-03:00",
+      "itens": [
+        {
+          "descricao": "Campainha Sem Fio Bivolt 110V 220V 32 Toques ÍPEGA KP-CA321",
+          "codigo": "KP-CA321",
+          "quantidade": 1,
+          "valor": 49.91
+        }
+      ]
+    },
+    {
+      "numero": 2743,
+      "numeroLoja": "2000016894696487",
+      "data": "2026-12-28",
+      "total": 85.23,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — conta VYPS",
+      "visto_em": "2026-12-28T18:03:10.859783-03:00",
+      "itens": [
+        {
+          "descricao": "Suporte de Mesa para Celular com Ajuste Oberon OR-SP44 Cor:Verde",
+          "codigo": "OR-SP44V",
+          "quantidade": 3,
+          "valor": 28.41
+        }
+      ]
+    },
     {
       "numero": 2742,
       "numeroLoja": "2000020471635972",
@@ -157,7 +226,7 @@
       "numeroLoja": "2000016883979155",
       "data": "2026-12-27",
       "total": 599.7,
-      "situacao": "Em aberto",
+      "situacao": "Atendido",
       "loja": "Mercado Livre — conta VYPS",
       "visto_em": "2026-12-27T19:50:16.602860-03:00",
       "itens": [
@@ -202,15 +271,17 @@
           "valor": 38.0
         }
       ]
-    },
+    }
+  ],
+  "feed": [
     {
-      "numero": 2735,
-      "numeroLoja": "2000016871212509",
-      "data": "2026-12-26",
+      "numero": 2745,
+      "numeroLoja": "2000016901056123",
+      "data": "2026-12-28",
       "total": 38.0,
       "situacao": "Em aberto",
       "loja": "Mercado Livre — 2ª conta",
-      "visto_em": "2026-12-26T18:37:38.000910-03:00",
+      "visto_em": "2026-12-28T18:03:10.859783-03:00",
       "itens": [
         {
           "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
@@ -221,44 +292,81 @@
       ]
     },
     {
-      "numero": 2734,
-      "numeroLoja": "2000016869474681",
-      "data": "2026-12-26",
-      "total": 38.0,
+      "numero": 2744,
+      "numeroLoja": "2000020478603190",
+      "data": "2026-12-28",
+      "total": 64.9,
       "situacao": "Em aberto",
       "loja": "Mercado Livre — 2ª conta",
-      "visto_em": "2026-12-26T14:58:32.416566-03:00",
+      "visto_em": "2026-12-28T18:03:10.859783-03:00",
       "itens": [
         {
-          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
-          "codigo": "1810",
+          "descricao": "Campainha Sem Fio Bivolt 110V 220V 32 Toques ÍPEGA KP-CA321",
+          "codigo": "KP-CA321",
           "quantidade": 1,
-          "valor": 38.0
+          "valor": 49.91
         }
       ]
     },
     {
-      "numero": 2733,
-      "numeroLoja": "2000016868823033",
-      "data": "2026-12-26",
-      "total": 29.91,
+      "numero": 2743,
+      "numeroLoja": "2000016894696487",
+      "data": "2026-12-28",
+      "total": 85.23,
       "situacao": "Em aberto",
       "loja": "Mercado Livre — conta VYPS",
-      "visto_em": "2026-12-26T14:58:32.416566-03:00",
+      "visto_em": "2026-12-28T18:03:10.859783-03:00",
       "itens": [
         {
-          "descricao": "Filtro de Linha com 6 Tomadas Fortrek PST101 cabo de 1 Metro",
-          "codigo": "PST-101",
-          "quantidade": 1,
-          "valor": 29.91
+          "descricao": "Suporte de Mesa para Celular com Ajuste Oberon OR-SP44 Cor:Verde",
+          "codigo": "OR-SP44V",
+          "quantidade": 3,
+          "valor": 28.41
         }
       ]
     }
   ],
-  "feed": [],
   "top_products_today": {
-    "by_quantity": [],
-    "by_value": []
+    "by_quantity": [
+      {
+        "descricao": "Suporte de Mesa para Celular com Ajuste Oberon OR-SP44 Cor:Verde",
+        "codigo": "OR-SP44V",
+        "quantidade": 3,
+        "valor": 85.23
+      },
+      {
+        "descricao": "Campainha Sem Fio Bivolt 110V 220V 32 Toques ÍPEGA KP-CA321",
+        "codigo": "KP-CA321",
+        "quantidade": 1,
+        "valor": 49.91
+      },
+      {
+        "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+        "codigo": "1810",
+        "quantidade": 1,
+        "valor": 38.0
+      }
+    ],
+    "by_value": [
+      {
+        "descricao": "Suporte de Mesa para Celular com Ajuste Oberon OR-SP44 Cor:Verde",
+        "codigo": "OR-SP44V",
+        "quantidade": 3,
+        "valor": 85.23
+      },
+      {
+        "descricao": "Campainha Sem Fio Bivolt 110V 220V 32 Toques ÍPEGA KP-CA321",
+        "codigo": "KP-CA321",
+        "quantidade": 1,
+        "valor": 49.91
+      },
+      {
+        "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+        "codigo": "1810",
+        "quantidade": 1,
+        "valor": 38.0
+      }
+    ]
   },
   "stock": {
     "category": "Câmeras (CFTV)",
@@ -397,12 +505,12 @@
         "saldo": 1
       }
     ],
-    "zero_stock_all_products": 91
+    "zero_stock_all_products": 93
   },
-  "max_numero": 2742,
+  "max_numero": 2745,
   "last_error": null,
-  "digest": "c771d4f3ba3dc75e",
-  "poll_count": 177,
+  "digest": "4e9f6abe71beb62e",
+  "poll_count": 178,
   "changed": true,
-  "changed_since": "2026-12-27T23:44:35.634890-03:00"
+  "changed_since": "2026-12-28T07:26:48.585391-03:00"
 }
