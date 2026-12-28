@@ -1,9 +1,21 @@
 {
   "schema_version": 1,
   "source": "Bling API v3 (OAuth2, somente leitura)",
-  "fetched_at": "2026-12-27T23:44:35.634890-03:00",
+  "fetched_at": "2026-12-28T07:26:48.585391-03:00",
   "poll_interval_seconds": 900,
   "today": {
+    "date": "2026-12-28",
+    "orders": 0,
+    "total": 0.0,
+    "ticket_medio": null,
+    "atendido": {
+      "orders": 0,
+      "total": 0.0
+    },
+    "by_situacao": {},
+    "by_loja": {}
+  },
+  "yesterday": {
     "date": "2026-12-27",
     "orders": 5,
     "total": 923.59,
@@ -29,34 +41,8 @@
       }
     }
   },
-  "yesterday": {
-    "date": "2026-12-26",
-    "orders": 10,
-    "total": 1280.47,
-    "ticket_medio": 128.05,
-    "atendido": {
-      "orders": 0,
-      "total": 0.0
-    },
-    "by_situacao": {
-      "Em aberto": {
-        "orders": 10,
-        "total": 1280.47
-      }
-    },
-    "by_loja": {
-      "Mercado Livre — 2ª conta": {
-        "orders": 9,
-        "total": 1250.56
-      },
-      "Mercado Livre — conta VYPS": {
-        "orders": 1,
-        "total": 29.91
-      }
-    }
-  },
   "month_to_date": {
-    "period": "2026-12-01..2026-12-27",
+    "period": "2026-12-01..2026-12-28",
     "orders": 208,
     "total": 20401.56,
     "ticket_medio": 98.08,
@@ -269,122 +255,10 @@
       ]
     }
   ],
-  "feed": [
-    {
-      "numero": 2742,
-      "numeroLoja": "2000020471635972",
-      "data": "2026-12-27",
-      "total": 189.91,
-      "situacao": "Em aberto",
-      "loja": "Mercado Livre — conta VYPS",
-      "visto_em": "2026-12-27T23:44:40.461924-03:00",
-      "itens": [
-        {
-          "descricao": "Camera de Video Wi-Fi Full HD iM3 C Black Intelbras",
-          "codigo": "iM3 C Black",
-          "quantidade": 1,
-          "valor": 199.9
-        }
-      ]
-    },
-    {
-      "numero": 2741,
-      "numeroLoja": "2000020468581356",
-      "data": "2026-12-27",
-      "total": 47.99,
-      "situacao": "Em aberto",
-      "loja": "Mercado Livre — 2ª conta",
-      "visto_em": "2026-12-27T19:50:16.602860-03:00",
-      "itens": [
-        {
-          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
-          "codigo": "1810",
-          "quantidade": 1,
-          "valor": 38.0
-        }
-      ]
-    },
-    {
-      "numero": 2740,
-      "numeroLoja": "2000020467910940",
-      "data": "2026-12-27",
-      "total": 47.99,
-      "situacao": "Em aberto",
-      "loja": "Mercado Livre — 2ª conta",
-      "visto_em": "2026-12-27T19:50:16.602860-03:00",
-      "itens": [
-        {
-          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
-          "codigo": "1810",
-          "quantidade": 1,
-          "valor": 38.0
-        }
-      ]
-    },
-    {
-      "numero": 2739,
-      "numeroLoja": "2000016884169915",
-      "data": "2026-12-27",
-      "total": 38.0,
-      "situacao": "Em aberto",
-      "loja": "Mercado Livre — 2ª conta",
-      "visto_em": "2026-12-27T19:50:16.602860-03:00",
-      "itens": [
-        {
-          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
-          "codigo": "1810",
-          "quantidade": 1,
-          "valor": 38.0
-        }
-      ]
-    },
-    {
-      "numero": 2738,
-      "numeroLoja": "2000016883979155",
-      "data": "2026-12-27",
-      "total": 599.7,
-      "situacao": "Em aberto",
-      "loja": "Mercado Livre — conta VYPS",
-      "visto_em": "2026-12-27T19:50:16.602860-03:00",
-      "itens": [
-        {
-          "descricao": "Camera de Video Wi-Fi Full HD iM3 C Black Intelbras",
-          "codigo": "iM3 C Black",
-          "quantidade": 3,
-          "valor": 199.9
-        }
-      ]
-    }
-  ],
+  "feed": [],
   "top_products_today": {
-    "by_quantity": [
-      {
-        "descricao": "Camera de Video Wi-Fi Full HD iM3 C Black Intelbras",
-        "codigo": "iM3 C Black",
-        "quantidade": 4,
-        "valor": 799.6
-      },
-      {
-        "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
-        "codigo": "1810",
-        "quantidade": 3,
-        "valor": 114.0
-      }
-    ],
-    "by_value": [
-      {
-        "descricao": "Camera de Video Wi-Fi Full HD iM3 C Black Intelbras",
-        "codigo": "iM3 C Black",
-        "quantidade": 4,
-        "valor": 799.6
-      },
-      {
-        "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
-        "codigo": "1810",
-        "quantidade": 3,
-        "valor": 114.0
-      }
-    ]
+    "by_quantity": [],
+    "by_value": []
   },
   "stock": {
     "category": "Câmeras (CFTV)",
@@ -527,8 +401,8 @@
   },
   "max_numero": 2742,
   "last_error": null,
-  "digest": "cd1cd6bdb05dca5a",
-  "poll_count": 176,
+  "digest": "c771d4f3ba3dc75e",
+  "poll_count": 177,
   "changed": true,
-  "changed_since": "2026-12-27T19:50:12.082916-03:00"
+  "changed_since": "2026-12-27T23:44:35.634890-03:00"
 }
