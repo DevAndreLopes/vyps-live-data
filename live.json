@@ -1,31 +1,31 @@
 {
   "schema_version": 1,
   "source": "Bling API v3 (OAuth2, somente leitura)",
-  "fetched_at": "2026-12-27T19:50:12.082916-03:00",
+  "fetched_at": "2026-12-27T23:44:35.634890-03:00",
   "poll_interval_seconds": 900,
   "today": {
     "date": "2026-12-27",
-    "orders": 4,
-    "total": 733.68,
-    "ticket_medio": 183.42,
+    "orders": 5,
+    "total": 923.59,
+    "ticket_medio": 184.72,
     "atendido": {
       "orders": 0,
       "total": 0.0
     },
     "by_situacao": {
       "Em aberto": {
-        "orders": 4,
-        "total": 733.68
+        "orders": 5,
+        "total": 923.59
       }
     },
     "by_loja": {
+      "Mercado Livre — conta VYPS": {
+        "orders": 2,
+        "total": 789.61
+      },
       "Mercado Livre — 2ª conta": {
         "orders": 3,
         "total": 133.98
-      },
-      "Mercado Livre — conta VYPS": {
-        "orders": 1,
-        "total": 599.7
       }
     }
   },
@@ -57,17 +57,17 @@
   },
   "month_to_date": {
     "period": "2026-12-01..2026-12-27",
-    "orders": 207,
-    "total": 20211.65,
-    "ticket_medio": 97.64,
+    "orders": 208,
+    "total": 20401.56,
+    "ticket_medio": 98.08,
     "atendido": {
       "orders": 152,
       "total": 12932.11
     },
     "by_situacao": {
       "Em aberto": {
-        "orders": 34,
-        "total": 3741.99
+        "orders": 35,
+        "total": 3931.9
       },
       "Cancelado": {
         "orders": 21,
@@ -79,13 +79,13 @@
       }
     },
     "by_loja": {
+      "Mercado Livre — conta VYPS": {
+        "orders": 37,
+        "total": 8053.46
+      },
       "Mercado Livre — 2ª conta": {
         "orders": 88,
         "total": 8124.2
-      },
-      "Mercado Livre — conta VYPS": {
-        "orders": 36,
-        "total": 7863.55
       },
       "Shopee": {
         "orders": 81,
@@ -98,6 +98,23 @@
     }
   },
   "last_orders": [
+    {
+      "numero": 2742,
+      "numeroLoja": "2000020471635972",
+      "data": "2026-12-27",
+      "total": 189.91,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — conta VYPS",
+      "visto_em": "2026-12-27T23:44:40.461924-03:00",
+      "itens": [
+        {
+          "descricao": "Camera de Video Wi-Fi Full HD iM3 C Black Intelbras",
+          "codigo": "iM3 C Black",
+          "quantidade": 1,
+          "valor": 199.9
+        }
+      ]
+    },
     {
       "numero": 2741,
       "numeroLoja": "2000020468581356",
@@ -250,26 +267,26 @@
           "valor": 29.91
         }
       ]
-    },
-    {
-      "numero": 2732,
-      "numeroLoja": "2000016868137677",
-      "data": "2026-12-26",
-      "total": 209.0,
-      "situacao": "Em aberto",
-      "loja": "Mercado Livre — 2ª conta",
-      "visto_em": "2026-12-26T14:58:32.416566-03:00",
-      "itens": [
-        {
-          "descricao": "Caixa de Som Bluetooth Speaker 20W AIWA SP-01 15h IP65 TWS",
-          "codigo": "AWS-SP-01",
-          "quantidade": 1,
-          "valor": 209.0
-        }
-      ]
     }
   ],
   "feed": [
+    {
+      "numero": 2742,
+      "numeroLoja": "2000020471635972",
+      "data": "2026-12-27",
+      "total": 189.91,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — conta VYPS",
+      "visto_em": "2026-12-27T23:44:40.461924-03:00",
+      "itens": [
+        {
+          "descricao": "Camera de Video Wi-Fi Full HD iM3 C Black Intelbras",
+          "codigo": "iM3 C Black",
+          "quantidade": 1,
+          "valor": 199.9
+        }
+      ]
+    },
     {
       "numero": 2741,
       "numeroLoja": "2000020468581356",
@@ -344,8 +361,8 @@
       {
         "descricao": "Camera de Video Wi-Fi Full HD iM3 C Black Intelbras",
         "codigo": "iM3 C Black",
-        "quantidade": 3,
-        "valor": 599.7
+        "quantidade": 4,
+        "valor": 799.6
       },
       {
         "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
@@ -358,8 +375,8 @@
       {
         "descricao": "Camera de Video Wi-Fi Full HD iM3 C Black Intelbras",
         "codigo": "iM3 C Black",
-        "quantidade": 3,
-        "valor": 599.7
+        "quantidade": 4,
+        "valor": 799.6
       },
       {
         "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
@@ -508,10 +525,10 @@
     ],
     "zero_stock_all_products": 91
   },
-  "max_numero": 2741,
+  "max_numero": 2742,
   "last_error": null,
-  "digest": "5918d6b4ba2d1467",
-  "poll_count": 175,
+  "digest": "cd1cd6bdb05dca5a",
+  "poll_count": 176,
   "changed": true,
-  "changed_since": "2026-12-27T16:02:45.928266-03:00"
+  "changed_since": "2026-12-27T19:50:12.082916-03:00"
 }
