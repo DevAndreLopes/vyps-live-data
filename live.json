@@ -1,19 +1,37 @@
 {
   "schema_version": 1,
   "source": "Bling API v3 (OAuth2, somente leitura)",
-  "fetched_at": "2026-12-29T08:43:23.859061-03:00",
+  "fetched_at": "2026-12-29T16:12:56.790909-03:00",
   "poll_interval_seconds": 900,
   "today": {
     "date": "2026-12-29",
-    "orders": 0,
-    "total": 0.0,
-    "ticket_medio": null,
+    "orders": 2,
+    "total": 147.9,
+    "ticket_medio": 73.95,
     "atendido": {
       "orders": 0,
       "total": 0.0
     },
-    "by_situacao": {},
-    "by_loja": {}
+    "by_situacao": {
+      "Em aberto": {
+        "orders": 1,
+        "total": 38.0
+      },
+      "Cancelado": {
+        "orders": 1,
+        "total": 109.9
+      }
+    },
+    "by_loja": {
+      "Mercado Livre — 2ª conta": {
+        "orders": 1,
+        "total": 38.0
+      },
+      "Mercado Livre — conta VYPS": {
+        "orders": 1,
+        "total": 109.9
+      }
+    }
   },
   "yesterday": {
     "date": "2026-12-28",
@@ -43,35 +61,35 @@
   },
   "month_to_date": {
     "period": "2026-12-01..2026-12-29",
-    "orders": 212,
-    "total": 20628.84,
-    "ticket_medio": 97.31,
+    "orders": 214,
+    "total": 20776.74,
+    "ticket_medio": 97.09,
     "atendido": {
-      "orders": 155,
-      "total": 13861.62
+      "orders": 154,
+      "total": 13823.62
     },
     "by_situacao": {
       "Em aberto": {
-        "orders": 36,
-        "total": 3229.67
-      },
-      "Atendido": {
-        "orders": 155,
-        "total": 13861.62
+        "orders": 37,
+        "total": 3267.67
       },
       "Cancelado": {
-        "orders": 21,
-        "total": 3537.55
+        "orders": 23,
+        "total": 3685.45
+      },
+      "Atendido": {
+        "orders": 154,
+        "total": 13823.62
       }
     },
     "by_loja": {
       "Mercado Livre — 2ª conta": {
-        "orders": 91,
-        "total": 8266.25
+        "orders": 92,
+        "total": 8304.25
       },
       "Mercado Livre — conta VYPS": {
-        "orders": 38,
-        "total": 8138.69
+        "orders": 39,
+        "total": 8248.59
       },
       "Shopee": {
         "orders": 81,
@@ -84,6 +102,40 @@
     }
   },
   "last_orders": [
+    {
+      "numero": 2748,
+      "numeroLoja": "2000016916161137",
+      "data": "2026-12-29",
+      "total": 38.0,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — 2ª conta",
+      "visto_em": "2026-12-29T16:13:00.927417-03:00",
+      "itens": [
+        {
+          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+          "codigo": "1810",
+          "quantidade": 1,
+          "valor": 38.0
+        }
+      ]
+    },
+    {
+      "numero": 2747,
+      "numeroLoja": "2000020496759948",
+      "data": "2026-12-29",
+      "total": 109.9,
+      "situacao": "Cancelado",
+      "loja": "Mercado Livre — conta VYPS",
+      "visto_em": "2026-12-29T16:13:00.927417-03:00",
+      "itens": [
+        {
+          "descricao": "Câmera de Segurança CFTV Bullet Hilook THC-B120-PIC(2.8mm)",
+          "codigo": "THC-B120-PIC(2.8mm)",
+          "quantidade": 1,
+          "valor": 109.9
+        }
+      ]
+    },
     {
       "numero": 2746,
       "numeroLoja": "2000020489356512",
@@ -219,46 +271,73 @@
           "valor": 38.0
         }
       ]
-    },
+    }
+  ],
+  "feed": [
     {
-      "numero": 2738,
-      "numeroLoja": "2000016883979155",
-      "data": "2026-12-27",
-      "total": 599.7,
-      "situacao": "Atendido",
-      "loja": "Mercado Livre — conta VYPS",
-      "visto_em": "2026-12-27T19:50:16.602860-03:00",
+      "numero": 2748,
+      "numeroLoja": "2000016916161137",
+      "data": "2026-12-29",
+      "total": 38.0,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — 2ª conta",
+      "visto_em": "2026-12-29T16:13:00.927417-03:00",
       "itens": [
         {
-          "descricao": "Camera de Video Wi-Fi Full HD iM3 C Black Intelbras",
-          "codigo": "iM3 C Black",
-          "quantidade": 3,
-          "valor": 199.9
+          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+          "codigo": "1810",
+          "quantidade": 1,
+          "valor": 38.0
         }
       ]
     },
     {
-      "numero": 2737,
-      "numeroLoja": "2000016875287625",
-      "data": "2026-12-26",
-      "total": 33.16,
-      "situacao": "Em aberto",
-      "loja": "Mercado Livre — 2ª conta",
-      "visto_em": "2026-12-26T22:03:13.436546-03:00",
+      "numero": 2747,
+      "numeroLoja": "2000020496759948",
+      "data": "2026-12-29",
+      "total": 109.9,
+      "situacao": "Cancelado",
+      "loja": "Mercado Livre — conta VYPS",
+      "visto_em": "2026-12-29T16:13:00.927417-03:00",
       "itens": [
         {
-          "descricao": "Cabo Conversor Hdmi para VGA Fêmea com Áudio Exbom CC-HVA100",
-          "codigo": "CC-HVA100",
+          "descricao": "Câmera de Segurança CFTV Bullet Hilook THC-B120-PIC(2.8mm)",
+          "codigo": "THC-B120-PIC(2.8mm)",
           "quantidade": 1,
-          "valor": 33.16
+          "valor": 109.9
         }
       ]
     }
   ],
-  "feed": [],
   "top_products_today": {
-    "by_quantity": [],
-    "by_value": []
+    "by_quantity": [
+      {
+        "descricao": "Câmera de Segurança CFTV Bullet Hilook THC-B120-PIC(2.8mm)",
+        "codigo": "THC-B120-PIC(2.8mm)",
+        "quantidade": 1,
+        "valor": 109.9
+      },
+      {
+        "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+        "codigo": "1810",
+        "quantidade": 1,
+        "valor": 38.0
+      }
+    ],
+    "by_value": [
+      {
+        "descricao": "Câmera de Segurança CFTV Bullet Hilook THC-B120-PIC(2.8mm)",
+        "codigo": "THC-B120-PIC(2.8mm)",
+        "quantidade": 1,
+        "valor": 109.9
+      },
+      {
+        "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+        "codigo": "1810",
+        "quantidade": 1,
+        "valor": 38.0
+      }
+    ]
   },
   "stock": {
     "category": "Câmeras (CFTV)",
@@ -399,10 +478,10 @@
     ],
     "zero_stock_all_products": 94
   },
-  "max_numero": 2746,
+  "max_numero": 2748,
   "last_error": null,
-  "digest": "50b722e48e8f2427",
-  "poll_count": 180,
-  "changed": false,
-  "changed_since": null
+  "digest": "ef20488aaae9f451",
+  "poll_count": 181,
+  "changed": true,
+  "changed_since": "2026-12-29T08:43:23.859061-03:00"
 }
