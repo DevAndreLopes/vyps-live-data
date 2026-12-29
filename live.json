@@ -1,27 +1,39 @@
 {
   "schema_version": 1,
   "source": "Bling API v3 (OAuth2, somente leitura)",
-  "fetched_at": "2026-12-28T18:03:05.931649-03:00",
+  "fetched_at": "2026-12-29T00:36:41.275760-03:00",
   "poll_interval_seconds": 900,
   "today": {
+    "date": "2026-12-29",
+    "orders": 0,
+    "total": 0.0,
+    "ticket_medio": null,
+    "atendido": {
+      "orders": 0,
+      "total": 0.0
+    },
+    "by_situacao": {},
+    "by_loja": {}
+  },
+  "yesterday": {
     "date": "2026-12-28",
-    "orders": 3,
-    "total": 188.13,
-    "ticket_medio": 62.71,
+    "orders": 4,
+    "total": 227.28,
+    "ticket_medio": 56.82,
     "atendido": {
       "orders": 0,
       "total": 0.0
     },
     "by_situacao": {
       "Em aberto": {
-        "orders": 3,
-        "total": 188.13
+        "orders": 4,
+        "total": 227.28
       }
     },
     "by_loja": {
       "Mercado Livre — 2ª conta": {
-        "orders": 2,
-        "total": 102.9
+        "orders": 3,
+        "total": 142.05
       },
       "Mercado Livre — conta VYPS": {
         "orders": 1,
@@ -29,49 +41,19 @@
       }
     }
   },
-  "yesterday": {
-    "date": "2026-12-27",
-    "orders": 5,
-    "total": 923.59,
-    "ticket_medio": 184.72,
-    "atendido": {
-      "orders": 1,
-      "total": 599.7
-    },
-    "by_situacao": {
-      "Em aberto": {
-        "orders": 4,
-        "total": 323.89
-      },
-      "Atendido": {
-        "orders": 1,
-        "total": 599.7
-      }
-    },
-    "by_loja": {
-      "Mercado Livre — conta VYPS": {
-        "orders": 2,
-        "total": 789.61
-      },
-      "Mercado Livre — 2ª conta": {
-        "orders": 3,
-        "total": 133.98
-      }
-    }
-  },
   "month_to_date": {
-    "period": "2026-12-01..2026-12-28",
-    "orders": 211,
-    "total": 20589.69,
-    "ticket_medio": 97.58,
+    "period": "2026-12-01..2026-12-29",
+    "orders": 212,
+    "total": 20628.84,
+    "ticket_medio": 97.31,
     "atendido": {
       "orders": 155,
       "total": 13861.62
     },
     "by_situacao": {
       "Em aberto": {
-        "orders": 35,
-        "total": 3190.52
+        "orders": 36,
+        "total": 3229.67
       },
       "Atendido": {
         "orders": 155,
@@ -84,8 +66,8 @@
     },
     "by_loja": {
       "Mercado Livre — 2ª conta": {
-        "orders": 90,
-        "total": 8227.1
+        "orders": 91,
+        "total": 8266.25
       },
       "Mercado Livre — conta VYPS": {
         "orders": 38,
@@ -102,6 +84,23 @@
     }
   },
   "last_orders": [
+    {
+      "numero": 2746,
+      "numeroLoja": "2000020489356512",
+      "data": "2026-12-28",
+      "total": 39.15,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — 2ª conta",
+      "visto_em": "2026-12-29T00:36:45.637529-03:00",
+      "itens": [
+        {
+          "descricao": "Cabo Conversor Hdmi para VGA Fêmea com Áudio Exbom CC-HVA100",
+          "codigo": "CC-HVA100",
+          "quantidade": 1,
+          "valor": 33.16
+        }
+      ]
+    },
     {
       "numero": 2745,
       "numeroLoja": "2000016901056123",
@@ -254,119 +253,12 @@
           "valor": 33.16
         }
       ]
-    },
-    {
-      "numero": 2736,
-      "numeroLoja": "2000020454381934",
-      "data": "2026-12-26",
-      "total": 45.99,
-      "situacao": "Em aberto",
-      "loja": "Mercado Livre — 2ª conta",
-      "visto_em": "2026-12-26T22:03:13.436546-03:00",
-      "itens": [
-        {
-          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
-          "codigo": "1810",
-          "quantidade": 1,
-          "valor": 38.0
-        }
-      ]
     }
   ],
-  "feed": [
-    {
-      "numero": 2745,
-      "numeroLoja": "2000016901056123",
-      "data": "2026-12-28",
-      "total": 38.0,
-      "situacao": "Em aberto",
-      "loja": "Mercado Livre — 2ª conta",
-      "visto_em": "2026-12-28T18:03:10.859783-03:00",
-      "itens": [
-        {
-          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
-          "codigo": "1810",
-          "quantidade": 1,
-          "valor": 38.0
-        }
-      ]
-    },
-    {
-      "numero": 2744,
-      "numeroLoja": "2000020478603190",
-      "data": "2026-12-28",
-      "total": 64.9,
-      "situacao": "Em aberto",
-      "loja": "Mercado Livre — 2ª conta",
-      "visto_em": "2026-12-28T18:03:10.859783-03:00",
-      "itens": [
-        {
-          "descricao": "Campainha Sem Fio Bivolt 110V 220V 32 Toques ÍPEGA KP-CA321",
-          "codigo": "KP-CA321",
-          "quantidade": 1,
-          "valor": 49.91
-        }
-      ]
-    },
-    {
-      "numero": 2743,
-      "numeroLoja": "2000016894696487",
-      "data": "2026-12-28",
-      "total": 85.23,
-      "situacao": "Em aberto",
-      "loja": "Mercado Livre — conta VYPS",
-      "visto_em": "2026-12-28T18:03:10.859783-03:00",
-      "itens": [
-        {
-          "descricao": "Suporte de Mesa para Celular com Ajuste Oberon OR-SP44 Cor:Verde",
-          "codigo": "OR-SP44V",
-          "quantidade": 3,
-          "valor": 28.41
-        }
-      ]
-    }
-  ],
+  "feed": [],
   "top_products_today": {
-    "by_quantity": [
-      {
-        "descricao": "Suporte de Mesa para Celular com Ajuste Oberon OR-SP44 Cor:Verde",
-        "codigo": "OR-SP44V",
-        "quantidade": 3,
-        "valor": 85.23
-      },
-      {
-        "descricao": "Campainha Sem Fio Bivolt 110V 220V 32 Toques ÍPEGA KP-CA321",
-        "codigo": "KP-CA321",
-        "quantidade": 1,
-        "valor": 49.91
-      },
-      {
-        "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
-        "codigo": "1810",
-        "quantidade": 1,
-        "valor": 38.0
-      }
-    ],
-    "by_value": [
-      {
-        "descricao": "Suporte de Mesa para Celular com Ajuste Oberon OR-SP44 Cor:Verde",
-        "codigo": "OR-SP44V",
-        "quantidade": 3,
-        "valor": 85.23
-      },
-      {
-        "descricao": "Campainha Sem Fio Bivolt 110V 220V 32 Toques ÍPEGA KP-CA321",
-        "codigo": "KP-CA321",
-        "quantidade": 1,
-        "valor": 49.91
-      },
-      {
-        "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
-        "codigo": "1810",
-        "quantidade": 1,
-        "valor": 38.0
-      }
-    ]
+    "by_quantity": [],
+    "by_value": []
   },
   "stock": {
     "category": "Câmeras (CFTV)",
@@ -505,12 +397,12 @@
         "saldo": 1
       }
     ],
-    "zero_stock_all_products": 93
+    "zero_stock_all_products": 94
   },
-  "max_numero": 2745,
+  "max_numero": 2746,
   "last_error": null,
-  "digest": "4e9f6abe71beb62e",
-  "poll_count": 178,
+  "digest": "50b722e48e8f2427",
+  "poll_count": 179,
   "changed": true,
-  "changed_since": "2026-12-28T07:26:48.585391-03:00"
+  "changed_since": "2026-12-28T18:03:05.931649-03:00"
 }
