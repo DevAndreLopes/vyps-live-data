@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
   "source": "Bling API v3 (OAuth2, somente leitura)",
-  "fetched_at": "2026-12-29T16:12:56.790909-03:00",
+  "fetched_at": "2026-12-29T21:45:07.338429-03:00",
   "poll_interval_seconds": 900,
   "today": {
     "date": "2026-12-29",
-    "orders": 2,
-    "total": 147.9,
-    "ticket_medio": 73.95,
+    "orders": 5,
+    "total": 866.89,
+    "ticket_medio": 173.38,
     "atendido": {
       "orders": 0,
       "total": 0.0
     },
     "by_situacao": {
       "Em aberto": {
-        "orders": 1,
-        "total": 38.0
+        "orders": 4,
+        "total": 756.99
       },
       "Cancelado": {
         "orders": 1,
@@ -24,12 +24,12 @@
     },
     "by_loja": {
       "Mercado Livre — 2ª conta": {
-        "orders": 1,
-        "total": 38.0
+        "orders": 3,
+        "total": 275.99
       },
       "Mercado Livre — conta VYPS": {
-        "orders": 1,
-        "total": 109.9
+        "orders": 2,
+        "total": 590.9
       }
     }
   },
@@ -39,13 +39,21 @@
     "total": 227.28,
     "ticket_medio": 56.82,
     "atendido": {
-      "orders": 0,
-      "total": 0.0
+      "orders": 2,
+      "total": 150.13
     },
     "by_situacao": {
+      "Cancelado": {
+        "orders": 1,
+        "total": 39.15
+      },
       "Em aberto": {
-        "orders": 4,
-        "total": 227.28
+        "orders": 1,
+        "total": 38.0
+      },
+      "Atendido": {
+        "orders": 2,
+        "total": 150.13
       }
     },
     "by_loja": {
@@ -61,35 +69,35 @@
   },
   "month_to_date": {
     "period": "2026-12-01..2026-12-29",
-    "orders": 214,
-    "total": 20776.74,
-    "ticket_medio": 97.09,
+    "orders": 217,
+    "total": 21495.73,
+    "ticket_medio": 99.06,
     "atendido": {
-      "orders": 154,
-      "total": 13823.62
+      "orders": 178,
+      "total": 16000.56
     },
     "by_situacao": {
       "Em aberto": {
-        "orders": 37,
-        "total": 3267.67
+        "orders": 14,
+        "total": 1683.62
       },
       "Cancelado": {
-        "orders": 23,
-        "total": 3685.45
+        "orders": 25,
+        "total": 3811.55
       },
       "Atendido": {
-        "orders": 154,
-        "total": 13823.62
+        "orders": 178,
+        "total": 16000.56
       }
     },
     "by_loja": {
       "Mercado Livre — 2ª conta": {
-        "orders": 92,
-        "total": 8304.25
+        "orders": 94,
+        "total": 8542.24
       },
       "Mercado Livre — conta VYPS": {
-        "orders": 39,
-        "total": 8248.59
+        "orders": 40,
+        "total": 8729.59
       },
       "Shopee": {
         "orders": 81,
@@ -102,6 +110,57 @@
     }
   },
   "last_orders": [
+    {
+      "numero": 2751,
+      "numeroLoja": "2000020502790928",
+      "data": "2026-12-29",
+      "total": 47.99,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — 2ª conta",
+      "visto_em": "2026-12-29T21:45:12.296322-03:00",
+      "itens": [
+        {
+          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+          "codigo": "1810",
+          "quantidade": 1,
+          "valor": 38.0
+        }
+      ]
+    },
+    {
+      "numero": 2750,
+      "numeroLoja": "2000016917696067",
+      "data": "2026-12-29",
+      "total": 190.0,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — 2ª conta",
+      "visto_em": "2026-12-29T21:45:12.296322-03:00",
+      "itens": [
+        {
+          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+          "codigo": "1810",
+          "quantidade": 5,
+          "valor": 38.0
+        }
+      ]
+    },
+    {
+      "numero": 2749,
+      "numeroLoja": "2000016916493609",
+      "data": "2026-12-29",
+      "total": 481.0,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — conta VYPS",
+      "visto_em": "2026-12-29T21:45:12.296322-03:00",
+      "itens": [
+        {
+          "descricao": "NVR Gravador de Video 8 canais Hikvision DS-7108NI-Q1/M",
+          "codigo": "DS-7108NI-Q1",
+          "quantidade": 1,
+          "valor": 481.0
+        }
+      ]
+    },
     {
       "numero": 2748,
       "numeroLoja": "2000016916161137",
@@ -141,7 +200,7 @@
       "numeroLoja": "2000020489356512",
       "data": "2026-12-28",
       "total": 39.15,
-      "situacao": "Em aberto",
+      "situacao": "Cancelado",
       "loja": "Mercado Livre — 2ª conta",
       "visto_em": "2026-12-29T00:36:45.637529-03:00",
       "itens": [
@@ -175,7 +234,7 @@
       "numeroLoja": "2000020478603190",
       "data": "2026-12-28",
       "total": 64.9,
-      "situacao": "Em aberto",
+      "situacao": "Atendido",
       "loja": "Mercado Livre — 2ª conta",
       "visto_em": "2026-12-28T18:03:10.859783-03:00",
       "itens": [
@@ -192,7 +251,7 @@
       "numeroLoja": "2000016894696487",
       "data": "2026-12-28",
       "total": 85.23,
-      "situacao": "Em aberto",
+      "situacao": "Atendido",
       "loja": "Mercado Livre — conta VYPS",
       "visto_em": "2026-12-28T18:03:10.859783-03:00",
       "itens": [
@@ -209,7 +268,7 @@
       "numeroLoja": "2000020471635972",
       "data": "2026-12-27",
       "total": 189.91,
-      "situacao": "Em aberto",
+      "situacao": "Atendido",
       "loja": "Mercado Livre — conta VYPS",
       "visto_em": "2026-12-27T23:44:40.461924-03:00",
       "itens": [
@@ -220,60 +279,60 @@
           "valor": 199.9
         }
       ]
-    },
-    {
-      "numero": 2741,
-      "numeroLoja": "2000020468581356",
-      "data": "2026-12-27",
-      "total": 47.99,
-      "situacao": "Em aberto",
-      "loja": "Mercado Livre — 2ª conta",
-      "visto_em": "2026-12-27T19:50:16.602860-03:00",
-      "itens": [
-        {
-          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
-          "codigo": "1810",
-          "quantidade": 1,
-          "valor": 38.0
-        }
-      ]
-    },
-    {
-      "numero": 2740,
-      "numeroLoja": "2000020467910940",
-      "data": "2026-12-27",
-      "total": 47.99,
-      "situacao": "Em aberto",
-      "loja": "Mercado Livre — 2ª conta",
-      "visto_em": "2026-12-27T19:50:16.602860-03:00",
-      "itens": [
-        {
-          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
-          "codigo": "1810",
-          "quantidade": 1,
-          "valor": 38.0
-        }
-      ]
-    },
-    {
-      "numero": 2739,
-      "numeroLoja": "2000016884169915",
-      "data": "2026-12-27",
-      "total": 38.0,
-      "situacao": "Em aberto",
-      "loja": "Mercado Livre — 2ª conta",
-      "visto_em": "2026-12-27T19:50:16.602860-03:00",
-      "itens": [
-        {
-          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
-          "codigo": "1810",
-          "quantidade": 1,
-          "valor": 38.0
-        }
-      ]
     }
   ],
   "feed": [
+    {
+      "numero": 2751,
+      "numeroLoja": "2000020502790928",
+      "data": "2026-12-29",
+      "total": 47.99,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — 2ª conta",
+      "visto_em": "2026-12-29T21:45:12.296322-03:00",
+      "itens": [
+        {
+          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+          "codigo": "1810",
+          "quantidade": 1,
+          "valor": 38.0
+        }
+      ]
+    },
+    {
+      "numero": 2750,
+      "numeroLoja": "2000016917696067",
+      "data": "2026-12-29",
+      "total": 190.0,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — 2ª conta",
+      "visto_em": "2026-12-29T21:45:12.296322-03:00",
+      "itens": [
+        {
+          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+          "codigo": "1810",
+          "quantidade": 5,
+          "valor": 38.0
+        }
+      ]
+    },
+    {
+      "numero": 2749,
+      "numeroLoja": "2000016916493609",
+      "data": "2026-12-29",
+      "total": 481.0,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — conta VYPS",
+      "visto_em": "2026-12-29T21:45:12.296322-03:00",
+      "itens": [
+        {
+          "descricao": "NVR Gravador de Video 8 canais Hikvision DS-7108NI-Q1/M",
+          "codigo": "DS-7108NI-Q1",
+          "quantidade": 1,
+          "valor": 481.0
+        }
+      ]
+    },
     {
       "numero": 2748,
       "numeroLoja": "2000016916161137",
@@ -312,30 +371,42 @@
   "top_products_today": {
     "by_quantity": [
       {
+        "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+        "codigo": "1810",
+        "quantidade": 7,
+        "valor": 266.0
+      },
+      {
+        "descricao": "NVR Gravador de Video 8 canais Hikvision DS-7108NI-Q1/M",
+        "codigo": "DS-7108NI-Q1",
+        "quantidade": 1,
+        "valor": 481.0
+      },
+      {
         "descricao": "Câmera de Segurança CFTV Bullet Hilook THC-B120-PIC(2.8mm)",
         "codigo": "THC-B120-PIC(2.8mm)",
         "quantidade": 1,
         "valor": 109.9
-      },
-      {
-        "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
-        "codigo": "1810",
-        "quantidade": 1,
-        "valor": 38.0
       }
     ],
     "by_value": [
       {
-        "descricao": "Câmera de Segurança CFTV Bullet Hilook THC-B120-PIC(2.8mm)",
-        "codigo": "THC-B120-PIC(2.8mm)",
+        "descricao": "NVR Gravador de Video 8 canais Hikvision DS-7108NI-Q1/M",
+        "codigo": "DS-7108NI-Q1",
         "quantidade": 1,
-        "valor": 109.9
+        "valor": 481.0
       },
       {
         "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
         "codigo": "1810",
+        "quantidade": 7,
+        "valor": 266.0
+      },
+      {
+        "descricao": "Câmera de Segurança CFTV Bullet Hilook THC-B120-PIC(2.8mm)",
+        "codigo": "THC-B120-PIC(2.8mm)",
         "quantidade": 1,
-        "valor": 38.0
+        "valor": 109.9
       }
     ]
   },
@@ -343,8 +414,8 @@
     "category": "Câmeras (CFTV)",
     "category_id": 6051314,
     "total": 29,
-    "zero_stock": 14,
-    "low_stock_1_5": 7,
+    "zero_stock": 15,
+    "low_stock_1_5": 6,
     "in_stock": 8,
     "zero_stock_items": [
       {
@@ -369,6 +440,12 @@
         "nome": "Camera de Segurança IP Wifi Full HD 3MP Ipega KP-CA211",
         "codigo": "KP-CA211",
         "preco": 159.91,
+        "saldo": 0
+      },
+      {
+        "nome": "NVR Gravador de Video 8 canais Hikvision DS-7108NI-Q1/M",
+        "codigo": "DS-7108NI-Q1",
+        "preco": 799.91,
         "saldo": 0
       },
       {
@@ -458,12 +535,6 @@
         "saldo": 1
       },
       {
-        "nome": "NVR Gravador de Video 8 canais Hikvision DS-7108NI-Q1/M",
-        "codigo": "DS-7108NI-Q1",
-        "preco": 799.91,
-        "saldo": 2
-      },
-      {
         "nome": "NVR Gravador de Vídeo em Rede com IA Avigilon AINVR-VAL-12TB",
         "codigo": "AINVR-VAL-12TB",
         "preco": 99999.91,
@@ -478,10 +549,10 @@
     ],
     "zero_stock_all_products": 94
   },
-  "max_numero": 2748,
+  "max_numero": 2751,
   "last_error": null,
-  "digest": "ef20488aaae9f451",
-  "poll_count": 181,
+  "digest": "d1c659f58414d112",
+  "poll_count": 182,
   "changed": true,
-  "changed_since": "2026-12-29T08:43:23.859061-03:00"
+  "changed_since": "2026-12-29T16:12:56.790909-03:00"
 }
