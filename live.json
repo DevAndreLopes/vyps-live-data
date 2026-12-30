@@ -1,19 +1,29 @@
 {
   "schema_version": 1,
   "source": "Bling API v3 (OAuth2, somente leitura)",
-  "fetched_at": "2026-12-30T04:22:40.946634-03:00",
+  "fetched_at": "2026-12-30T12:30:24.315087-03:00",
   "poll_interval_seconds": 900,
   "today": {
     "date": "2026-12-30",
-    "orders": 0,
-    "total": 0.0,
-    "ticket_medio": null,
+    "orders": 2,
+    "total": 882.18,
+    "ticket_medio": 441.09,
     "atendido": {
       "orders": 0,
       "total": 0.0
     },
-    "by_situacao": {},
-    "by_loja": {}
+    "by_situacao": {
+      "Em aberto": {
+        "orders": 2,
+        "total": 882.18
+      }
+    },
+    "by_loja": {
+      "Mercado Livre — 2ª conta": {
+        "orders": 2,
+        "total": 882.18
+      }
+    }
   },
   "yesterday": {
     "date": "2026-12-29",
@@ -26,12 +36,12 @@
     },
     "by_situacao": {
       "Em aberto": {
-        "orders": 4,
-        "total": 756.99
+        "orders": 3,
+        "total": 275.99
       },
       "Cancelado": {
-        "orders": 1,
-        "total": 109.9
+        "orders": 2,
+        "total": 590.9
       }
     },
     "by_loja": {
@@ -47,21 +57,21 @@
   },
   "month_to_date": {
     "period": "2026-12-01..2026-12-30",
-    "orders": 217,
-    "total": 21495.73,
-    "ticket_medio": 99.06,
+    "orders": 219,
+    "total": 22377.91,
+    "ticket_medio": 102.18,
     "atendido": {
       "orders": 178,
       "total": 16000.56
     },
     "by_situacao": {
       "Em aberto": {
-        "orders": 14,
-        "total": 1683.62
+        "orders": 15,
+        "total": 2084.8
       },
       "Cancelado": {
-        "orders": 25,
-        "total": 3811.55
+        "orders": 26,
+        "total": 4292.55
       },
       "Atendido": {
         "orders": 178,
@@ -70,8 +80,8 @@
     },
     "by_loja": {
       "Mercado Livre — 2ª conta": {
-        "orders": 94,
-        "total": 8542.24
+        "orders": 96,
+        "total": 9424.42
       },
       "Mercado Livre — conta VYPS": {
         "orders": 40,
@@ -88,6 +98,40 @@
     }
   },
   "last_orders": [
+    {
+      "numero": 2753,
+      "numeroLoja": "2000020511480922",
+      "data": "2026-12-30",
+      "total": 834.19,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — 2ª conta",
+      "visto_em": "2026-12-30T12:30:28.685834-03:00",
+      "itens": [
+        {
+          "descricao": "Camera IP Dome Hikvision 4MP Acusense 2.8 DS-2CD2143G2-LIS2U",
+          "codigo": "DS-2CD2143G2-LIS2U",
+          "quantidade": 1,
+          "valor": 834.19
+        }
+      ]
+    },
+    {
+      "numero": 2752,
+      "numeroLoja": "2000020511209636",
+      "data": "2026-12-30",
+      "total": 47.99,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — 2ª conta",
+      "visto_em": "2026-12-30T12:30:28.685834-03:00",
+      "itens": [
+        {
+          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+          "codigo": "1810",
+          "quantidade": 1,
+          "valor": 38.0
+        }
+      ]
+    },
     {
       "numero": 2751,
       "numeroLoja": "2000020502790928",
@@ -127,7 +171,7 @@
       "numeroLoja": "2000016916493609",
       "data": "2026-12-29",
       "total": 481.0,
-      "situacao": "Em aberto",
+      "situacao": "Cancelado",
       "loja": "Mercado Livre — conta VYPS",
       "visto_em": "2026-12-29T21:45:12.296322-03:00",
       "itens": [
@@ -223,46 +267,73 @@
           "valor": 49.91
         }
       ]
-    },
+    }
+  ],
+  "feed": [
     {
-      "numero": 2743,
-      "numeroLoja": "2000016894696487",
-      "data": "2026-12-28",
-      "total": 85.23,
-      "situacao": "Atendido",
-      "loja": "Mercado Livre — conta VYPS",
-      "visto_em": "2026-12-28T18:03:10.859783-03:00",
+      "numero": 2753,
+      "numeroLoja": "2000020511480922",
+      "data": "2026-12-30",
+      "total": 834.19,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — 2ª conta",
+      "visto_em": "2026-12-30T12:30:28.685834-03:00",
       "itens": [
         {
-          "descricao": "Suporte de Mesa para Celular com Ajuste Oberon OR-SP44 Cor:Verde",
-          "codigo": "OR-SP44V",
-          "quantidade": 3,
-          "valor": 28.41
+          "descricao": "Camera IP Dome Hikvision 4MP Acusense 2.8 DS-2CD2143G2-LIS2U",
+          "codigo": "DS-2CD2143G2-LIS2U",
+          "quantidade": 1,
+          "valor": 834.19
         }
       ]
     },
     {
-      "numero": 2742,
-      "numeroLoja": "2000020471635972",
-      "data": "2026-12-27",
-      "total": 189.91,
-      "situacao": "Atendido",
-      "loja": "Mercado Livre — conta VYPS",
-      "visto_em": "2026-12-27T23:44:40.461924-03:00",
+      "numero": 2752,
+      "numeroLoja": "2000020511209636",
+      "data": "2026-12-30",
+      "total": 47.99,
+      "situacao": "Em aberto",
+      "loja": "Mercado Livre — 2ª conta",
+      "visto_em": "2026-12-30T12:30:28.685834-03:00",
       "itens": [
         {
-          "descricao": "Camera de Video Wi-Fi Full HD iM3 C Black Intelbras",
-          "codigo": "iM3 C Black",
+          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+          "codigo": "1810",
           "quantidade": 1,
-          "valor": 199.9
+          "valor": 38.0
         }
       ]
     }
   ],
-  "feed": [],
   "top_products_today": {
-    "by_quantity": [],
-    "by_value": []
+    "by_quantity": [
+      {
+        "descricao": "Camera IP Dome Hikvision 4MP Acusense 2.8 DS-2CD2143G2-LIS2U",
+        "codigo": "DS-2CD2143G2-LIS2U",
+        "quantidade": 1,
+        "valor": 834.19
+      },
+      {
+        "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+        "codigo": "1810",
+        "quantidade": 1,
+        "valor": 38.0
+      }
+    ],
+    "by_value": [
+      {
+        "descricao": "Camera IP Dome Hikvision 4MP Acusense 2.8 DS-2CD2143G2-LIS2U",
+        "codigo": "DS-2CD2143G2-LIS2U",
+        "quantidade": 1,
+        "valor": 834.19
+      },
+      {
+        "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
+        "codigo": "1810",
+        "quantidade": 1,
+        "valor": 38.0
+      }
+    ]
   },
   "stock": {
     "category": "Câmeras (CFTV)",
@@ -291,15 +362,15 @@
         "saldo": 0
       },
       {
-        "nome": "Camera de Segurança IP Wifi Full HD 3MP Ipega KP-CA211",
-        "codigo": "KP-CA211",
-        "preco": 159.91,
+        "nome": "Camera IP Dome Hikvision 4MP Acusense 2.8 DS-2CD2143G2-LIS2U",
+        "codigo": "DS-2CD2143G2-LIS2U",
+        "preco": 1499.91,
         "saldo": 0
       },
       {
-        "nome": "NVR Gravador de Video 8 canais Hikvision DS-7108NI-Q1/M",
-        "codigo": "DS-7108NI-Q1",
-        "preco": 799.91,
+        "nome": "Camera de Segurança IP Wifi Full HD 3MP Ipega KP-CA211",
+        "codigo": "KP-CA211",
+        "preco": 159.91,
         "saldo": 0
       },
       {
@@ -383,9 +454,9 @@
         "saldo": 5
       },
       {
-        "nome": "Camera IP Dome Hikvision 4MP Acusense 2.8 DS-2CD2143G2-LIS2U",
-        "codigo": "DS-2CD2143G2-LIS2U",
-        "preco": 1499.91,
+        "nome": "NVR Gravador de Video 8 canais Hikvision DS-7108NI-Q1/M",
+        "codigo": "DS-7108NI-Q1",
+        "preco": 799.91,
         "saldo": 1
       },
       {
@@ -403,10 +474,10 @@
     ],
     "zero_stock_all_products": 94
   },
-  "max_numero": 2751,
+  "max_numero": 2753,
   "last_error": null,
-  "digest": "1a2cbab4ccf5e0c8",
-  "poll_count": 183,
+  "digest": "47f4a0b84c2a9f82",
+  "poll_count": 184,
   "changed": true,
-  "changed_since": "2026-12-29T21:45:07.338429-03:00"
+  "changed_since": "2026-12-30T04:22:40.946634-03:00"
 }
