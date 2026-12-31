@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "Bling API v3 (OAuth2, somente leitura)",
-  "fetched_at": "2026-12-31T06:10:45.787996-03:00",
+  "fetched_at": "2026-12-31T14:16:23.493327-03:00",
   "poll_interval_seconds": 900,
   "today": {
     "date": "2026-12-31",
@@ -21,17 +21,17 @@
     "total": 920.18,
     "ticket_medio": 306.73,
     "atendido": {
-      "orders": 1,
-      "total": 834.19
+      "orders": 2,
+      "total": 882.18
     },
     "by_situacao": {
       "Em aberto": {
-        "orders": 2,
-        "total": 85.99
+        "orders": 1,
+        "total": 38.0
       },
       "Atendido": {
-        "orders": 1,
-        "total": 834.19
+        "orders": 2,
+        "total": 882.18
       }
     },
     "by_loja": {
@@ -47,17 +47,17 @@
     "total": 22415.91,
     "ticket_medio": 101.89,
     "atendido": {
-      "orders": 182,
-      "total": 17554.33
+      "orders": 186,
+      "total": 17745.22
     },
     "by_situacao": {
       "Em aberto": {
-        "orders": 11,
-        "total": 527.12
+        "orders": 7,
+        "total": 336.23
       },
       "Atendido": {
-        "orders": 182,
-        "total": 17554.33
+        "orders": 186,
+        "total": 17745.22
       },
       "Cancelado": {
         "orders": 27,
@@ -123,7 +123,7 @@
       "numeroLoja": "2000020511209636",
       "data": "2026-12-30",
       "total": 47.99,
-      "situacao": "Em aberto",
+      "situacao": "Atendido",
       "loja": "Mercado Livre — 2ª conta",
       "visto_em": "2026-12-30T12:30:28.685834-03:00",
       "itens": [
@@ -140,7 +140,7 @@
       "numeroLoja": "2000020502790928",
       "data": "2026-12-29",
       "total": 47.99,
-      "situacao": "Em aberto",
+      "situacao": "Atendido",
       "loja": "Mercado Livre — 2ª conta",
       "visto_em": "2026-12-29T21:45:12.296322-03:00",
       "itens": [
@@ -401,8 +401,8 @@
   },
   "max_numero": 2754,
   "last_error": null,
-  "digest": "e6ba5313dd909b6e",
-  "poll_count": 187,
+  "digest": "21ce9a5f53dcfd27",
+  "poll_count": 188,
   "changed": true,
-  "changed_since": "2026-12-30T22:58:57.854460-03:00"
+  "changed_since": "2026-12-31T06:10:45.787996-03:00"
 }
