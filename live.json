@@ -1,9 +1,21 @@
 {
   "schema_version": 1,
   "source": "Bling API v3 (OAuth2, somente leitura)",
-  "fetched_at": "2026-12-30T22:58:57.854460-03:00",
+  "fetched_at": "2026-12-31T06:10:45.787996-03:00",
   "poll_interval_seconds": 900,
   "today": {
+    "date": "2026-12-31",
+    "orders": 0,
+    "total": 0.0,
+    "ticket_medio": null,
+    "atendido": {
+      "orders": 0,
+      "total": 0.0
+    },
+    "by_situacao": {},
+    "by_loja": {}
+  },
+  "yesterday": {
     "date": "2026-12-30",
     "orders": 3,
     "total": 920.18,
@@ -29,42 +41,8 @@
       }
     }
   },
-  "yesterday": {
-    "date": "2026-12-29",
-    "orders": 5,
-    "total": 866.89,
-    "ticket_medio": 173.38,
-    "atendido": {
-      "orders": 1,
-      "total": 190.0
-    },
-    "by_situacao": {
-      "Em aberto": {
-        "orders": 2,
-        "total": 85.99
-      },
-      "Atendido": {
-        "orders": 1,
-        "total": 190.0
-      },
-      "Cancelado": {
-        "orders": 2,
-        "total": 590.9
-      }
-    },
-    "by_loja": {
-      "Mercado Livre — 2ª conta": {
-        "orders": 3,
-        "total": 275.99
-      },
-      "Mercado Livre — conta VYPS": {
-        "orders": 2,
-        "total": 590.9
-      }
-    }
-  },
   "month_to_date": {
-    "period": "2026-12-01..2026-12-30",
+    "period": "2026-12-01..2026-12-31",
     "orders": 220,
     "total": 22415.91,
     "ticket_medio": 101.89,
@@ -277,88 +255,10 @@
       ]
     }
   ],
-  "feed": [
-    {
-      "numero": 2754,
-      "numeroLoja": "2000016931129985",
-      "data": "2026-12-30",
-      "total": 38.0,
-      "situacao": "Em aberto",
-      "loja": "Mercado Livre — 2ª conta",
-      "visto_em": "2026-12-30T18:36:31.493895-03:00",
-      "itens": [
-        {
-          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
-          "codigo": "1810",
-          "quantidade": 1,
-          "valor": 38.0
-        }
-      ]
-    },
-    {
-      "numero": 2753,
-      "numeroLoja": "2000020511480922",
-      "data": "2026-12-30",
-      "total": 834.19,
-      "situacao": "Atendido",
-      "loja": "Mercado Livre — 2ª conta",
-      "visto_em": "2026-12-30T12:30:28.685834-03:00",
-      "itens": [
-        {
-          "descricao": "Camera IP Dome Hikvision 4MP Acusense 2.8 DS-2CD2143G2-LIS2U",
-          "codigo": "DS-2CD2143G2-LIS2U",
-          "quantidade": 1,
-          "valor": 834.19
-        }
-      ]
-    },
-    {
-      "numero": 2752,
-      "numeroLoja": "2000020511209636",
-      "data": "2026-12-30",
-      "total": 47.99,
-      "situacao": "Em aberto",
-      "loja": "Mercado Livre — 2ª conta",
-      "visto_em": "2026-12-30T12:30:28.685834-03:00",
-      "itens": [
-        {
-          "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
-          "codigo": "1810",
-          "quantidade": 1,
-          "valor": 38.0
-        }
-      ]
-    }
-  ],
+  "feed": [],
   "top_products_today": {
-    "by_quantity": [
-      {
-        "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
-        "codigo": "1810",
-        "quantidade": 2,
-        "valor": 76.0
-      },
-      {
-        "descricao": "Camera IP Dome Hikvision 4MP Acusense 2.8 DS-2CD2143G2-LIS2U",
-        "codigo": "DS-2CD2143G2-LIS2U",
-        "quantidade": 1,
-        "valor": 834.19
-      }
-    ],
-    "by_value": [
-      {
-        "descricao": "Camera IP Dome Hikvision 4MP Acusense 2.8 DS-2CD2143G2-LIS2U",
-        "codigo": "DS-2CD2143G2-LIS2U",
-        "quantidade": 1,
-        "valor": 834.19
-      },
-      {
-        "descricao": "Teclado Numérico USB R8 com teclas, Home, Tab, Email e Calc",
-        "codigo": "1810",
-        "quantidade": 2,
-        "valor": 76.0
-      }
-    ]
+    "by_quantity": [],
+    "by_value": []
   },
   "stock": {
     "category": "Câmeras (CFTV)",
@@ -501,8 +401,8 @@
   },
   "max_numero": 2754,
   "last_error": null,
-  "digest": "aff4d0ff8d5f91a2",
-  "poll_count": 186,
-  "changed": false,
-  "changed_since": null
+  "digest": "e6ba5313dd909b6e",
+  "poll_count": 187,
+  "changed": true,
+  "changed_since": "2026-12-30T22:58:57.854460-03:00"
 }
