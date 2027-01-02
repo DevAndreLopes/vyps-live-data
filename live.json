@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "source": "Bling API v3 (OAuth2, somente leitura)",
-  "fetched_at": "2027-01-01T21:32:56.046200-03:00",
+  "fetched_at": "2027-01-02T03:59:38.261343-03:00",
   "poll_interval_seconds": 900,
   "today": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "orders": 0,
     "total": 0.0,
     "ticket_medio": null,
@@ -16,29 +16,19 @@
     "by_loja": {}
   },
   "yesterday": {
-    "date": "2026-12-31",
-    "orders": 1,
-    "total": 481.0,
-    "ticket_medio": 481.0,
+    "date": "2027-01-01",
+    "orders": 0,
+    "total": 0.0,
+    "ticket_medio": null,
     "atendido": {
       "orders": 0,
       "total": 0.0
     },
-    "by_situacao": {
-      "Em aberto": {
-        "orders": 1,
-        "total": 481.0
-      }
-    },
-    "by_loja": {
-      "Mercado Livre — conta VYPS": {
-        "orders": 1,
-        "total": 481.0
-      }
-    }
+    "by_situacao": {},
+    "by_loja": {}
   },
   "month_to_date": {
-    "period": "2027-01-01..2027-01-01",
+    "period": "2027-01-01..2027-01-02",
     "orders": 0,
     "total": 0.0,
     "ticket_medio": null,
@@ -196,8 +186,8 @@
   },
   "max_numero": 0,
   "last_error": null,
-  "digest": "6eb7b78fb1043cb5",
-  "poll_count": 193,
-  "changed": false,
-  "changed_since": null
+  "digest": "36f5f82c7da84c0e",
+  "poll_count": 194,
+  "changed": true,
+  "changed_since": "2027-01-01T21:32:56.046200-03:00"
 }
